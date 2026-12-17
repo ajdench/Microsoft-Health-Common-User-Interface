@@ -1527,3 +1527,9 @@
 - Selected the released Zensical, Graphify, design, managed service, proposal, provenance and verification components. Preserved the existing repository and reader routes. The deployment paths, source corpus, colours and companion projects remain project-owned. Excluded upstream wiki content, deployment and maintainer-only registry.
 - Installed the frozen dependency graphs with Health CUI package identity. Checked Node 24.22.3, npm 11.21.3, CPython 3.12.16 and uv 0.13.8. The root npm and Python audits returned no known issues. These results concern the new primary renderer only.
 - The legacy preview remains online during preparation. Full qualification requires the new renderer, live service, browser and provenance checks.
+
+## 2026-12-17 16:55 UTC — Prepared the managed preview and verification controls
+
+- Adapted the released launchd, response, provenance, Jujutsu phase and proposal controls to Health CUI. The 57 local fixtures passed. Registered the project under health-cui-wiki on 127.0.0.1 port 8247 after checking and stopping the temporary server created for this project. The LaunchAgent reports registered, installed, loaded and healthy with its own marker.
+- A first strict Zensical build rendered 284 Markdown routes. The native bundle passed its checksum check and all 68 numeric citations matched the 15 citation-bearing pages and the original source rows. The first lifecycle test run required a Git-backed verifier. Replaced the archive-only verifier context with the same immutable Git tag, then reran all seven selected lifecycle and report cases successfully.
+- The production graph and visual browser checks remain in progress. The profile declaration is a migration candidate pending final proof.
