@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/pacharanero/nhs-cui",
+  "revision": "fd6833b95e8461832f2b46bca33783759ee20cc1",
+  "retrieved_on": "2026-12-17",
+  "source_category": "Independent archive restoration",
+  "trust_note": "Describes recovery and shared development. The original PDFs outrank transcriptions. Rights vary by document.",
+  "files": [
+    {
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/README.md",
+      "local_path": "raw/sources/references/nhs-cui-restoration/README.md",
+      "sha256": "cc3a00c835919566dca8310634f98bf9d91756acaa0cf04b4b846a04ebf9decd",
+      "bytes": 3476,
+      "git_blob": "7586d6a5417b126aec144085c5a2e7ca8ce461c5"
+    },
+    {
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/preservation.md",
+      "local_path": "raw/sources/references/nhs-cui-restoration/docs/preservation.md",
+      "sha256": "d15884b66589df7a381ee12385ea7679f87fa88f1aadb3eef3b6fdf6b9aa014e",
+      "bytes": 3873,
+      "git_blob": "0e9fb6f18cf8bfaf16e087a0c9cbff768d295fc7"
+    },
+    {
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/pdfs/_link-manifest.json",
+      "local_path": "raw/sources/references/nhs-cui-restoration/docs/pdfs/_link-manifest.json",
+      "sha256": "1009eccb461c7324f1913deaa7c1028e059467254caff109958aed3249728fe4",
+      "bytes": 24353,
+      "git_blob": "813aad601bf0ee388d9e0d710357ea8efd8af246"
+    }
+  ]
+}

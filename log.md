@@ -1481,3 +1481,10 @@
 - Outputs created: `initialTasks` is now empty by default; the e2e test asserts no initial task list, then adds a task to keep the task-row shell contract covered; design documentation notes that task rows are clinician-entered rather than seeded.
 - Verification: `npm test`, `npm run build`, and `npm run e2e` pass in `prototypes/ehr-shadcn-pwa`.
 - Unresolved issues: none for default task removal.
+
+## 2026-12-17 16:32 UTC — Compared two CUI repositories and qualified the Standard target
+
+- Compared the 2016 NHS capture and ZIP members with pacharanero/nhs-cui at fd6833b95e8461832f2b46bca33783759ee20cc1 and giussepe198/common-user-interface at e110b278cb7663bc6ffba12c279e2fa1049b84f2.
+- Added immutable repository records, manifests, three source notes and 18 distinct guidance PDFs with explicit OGL statements. Checked Git blobs and SHA-256. Preserved the existing raw tree. Three further files have no explicit licence statement and four project exclusions remain outside this acquisition.
+- Verified DenchCo v0.1.0-rc.21 at 11fd468cd82fdf69942c82bdee0f9bcdea552483, including immutable release and successful Verify run 48583215489. Recorded selection and the released OKF source lock in config. The starting commit dac4df1ae273673e3916075976c2fe08f165f9cd had no Standard manifest or prior pin. A repeated online planning request hit HTTP 403, so the dry-run plan used the already verified revision explicitly.
+- The two sites share restored content. Duplicate banner downloads and different publication series require separate handling in the inventory. No clinical validation or upstream deployment was attempted.

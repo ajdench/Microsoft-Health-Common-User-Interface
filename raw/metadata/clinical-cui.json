@@ -1,0 +1,100 @@
+{
+  "repository": "https://github.com/giussepe198/common-user-interface",
+  "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "retrieved_on": "2026-12-17",
+  "source_category": "Independent implementation and guidance index",
+  "trust_note": "Version-specific project documentation. Claims of coverage are untested. Apache-2.0 applies to the React material. Historical documents have separate terms.",
+  "files": [
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/README.md",
+      "local_path": "raw/sources/references/clinical-cui/README.md",
+      "sha256": "cb6982714ed201d5291910f81bd979e8b38635367dc3b064d9de25c87266ce19",
+      "bytes": 7305,
+      "git_blob": "06ab6c4e595e8fd9095e01e57f57a5850c6828b5"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/LICENSE",
+      "local_path": "raw/sources/references/clinical-cui/LICENSE",
+      "sha256": "a5e9f9b1575301c7a7a03508fdaa2e05a918cc17fd21c6e898096a96d6a34f61",
+      "bytes": 9142,
+      "git_blob": "edc24fd6e14090696ed6e30031e2ab346733e898"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/NOTICE.md",
+      "local_path": "raw/sources/references/clinical-cui/NOTICE.md",
+      "sha256": "6369489c964c6f8f40e22a9a43f0645bbdc187c218812cbfe3a4d42c99880e4d",
+      "bytes": 5108,
+      "git_blob": "59ad12760c7a4b3aabceffec3f8f18d99a587933"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/source-manifest.json",
+      "local_path": "raw/sources/references/clinical-cui/docs/source-manifest.json",
+      "sha256": "9c2d612c06d0679fad74743c56f4f18cf46eb60dce9ad9dceb724b33c43170e0",
+      "bytes": 411223,
+      "git_blob": "c5e5e4c60c7bef083fa4ce1023f4277720f75ae7"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/preservation.md",
+      "local_path": "raw/sources/references/clinical-cui/docs/preservation.md",
+      "sha256": "a65940b926f77dc74a299014f3d59e3814a4f746a2a432b8ce1d79eac87b0630",
+      "bytes": 4095,
+      "git_blob": "6d82c54e51cf32c5a073420b265bbf733380302e"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/links.json",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-documents/links.json",
+      "sha256": "aa1c580318fd895ccae2540fd5006e60a4e6483ecbd623ffaf2d6960f80467e9",
+      "bytes": 11487,
+      "git_blob": "d1cdcb6709225155e5eb5dfa890c3131cedb30ba"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/manifest.json",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-documents/manifest.json",
+      "sha256": "71d6e58f35fb987a1bd7357947942dd8c3e9ed099732f1e103c10df1b48539d5",
+      "bytes": 24171,
+      "git_blob": "b3668999fe2c45ef19ccda3dead775ade211e086"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/package.json",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/package.json",
+      "sha256": "9ceead45754059da1ef29c9b0eb40fa0d7cfdc2ccc7a8e7812bee84881a40c7e",
+      "bytes": 1089,
+      "git_blob": "6fa5f08b287e4fcb4d308fcc2a92f5dcf948aba2"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/README.md",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/README.md",
+      "sha256": "0f88daae821c1d0b5be40741e1548293f1b0f9afe89681520be93a0cadf145ac",
+      "bytes": 12874,
+      "git_blob": "711571a5fed9c1342727a737402dfd01c4c6fa00"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/DECISIONS.md",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/DECISIONS.md",
+      "sha256": "1cc7af8065909df0a1007b8cc9fb97bd1415e5e7bd28da41ddfb09777c547193",
+      "bytes": 25659,
+      "git_blob": "ed21eb166371fae3c6d8a3df7b3ffc2ba465f8d9"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientBanner/README.md",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientBanner/README.md",
+      "sha256": "c3c604ede2daa46ee4bc9519081b40e39ce850b65953b38e2a7406a4730fda3a",
+      "bytes": 13366,
+      "git_blob": "fb44f2e1bb18f6dbd76bebf187771f92cedec416"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/MedicationLine/README.md",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/MedicationLine/README.md",
+      "sha256": "206f529ffeb1cfbb02676794275d58295b163a6006de59eaf4ea39380dd4dcc9",
+      "bytes": 8024,
+      "git_blob": "4a1e7e6d7572810195440d5b2c9c88c69df9cd40"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/README.md",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/README.md",
+      "sha256": "f109c4fcf7dfcaa76141ead7e7f5609b43f47bc6a409b51b7e941a2a829f088c",
+      "bytes": 2239,
+      "git_blob": "01f3ec65ff07e0a870c92c1c67f0d00b5646dfc0"
+    }
+  ]
+}

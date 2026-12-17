@@ -1,0 +1,655 @@
+{
+  "retrieved_on": "2026-12-17",
+  "scope": "Measured at the pinned commits. Paths are repository-relative. Hash records include unretained files and do not imply permission to redistribute.",
+  "restoration": {
+    "repository": "https://github.com/pacharanero/nhs-cui",
+    "revision": "fd6833b95e8461832f2b46bca33783759ee20cc1",
+    "files": [
+      {
+        "path": "docs/pdfs/abbreviations-and-acronyms/abbracs.pdf",
+        "sha256": "15a694b3cc8f8335cb2fa26c4bdb0e0aba6da542164750dd6fa98bd35ff80aad",
+        "bytes": 579322,
+        "transcription": "docs/guidance/abbreviations-and-acronyms/abbracs.md",
+        "transcription_sha256": "caf9ac702a8ea4d89372ec6bed824c291fa2141ab79600261c5bf1bbeaa3eb24"
+      },
+      {
+        "path": "docs/pdfs/abbreviations-and-acronyms/abbracsfree.pdf",
+        "sha256": "5d7305ce59f1cac003c079f7e7dabfff84a26e69be6f31ed89dcf25b633e8539",
+        "bytes": 400129,
+        "transcription": "docs/guidance/abbreviations-and-acronyms/abbracsfree.md",
+        "transcription_sha256": "fc7cbe3c5b4e84bbd5d4112e06fecb238a1fe44c5813a2cc4db6d952a772997c"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/advdrugrisks.pdf",
+        "sha256": "b57e78443648cf8babf8ddf7e1a7564f01890025f51fae5f32f1a36a8d2fe521",
+        "bytes": 1710522,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/advdrugrisks.md",
+        "transcription_sha256": "561e401f35eaa7f22b68e4ea09431cf1471fc390105ef042b03d3bab230fe5df"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/clinicalnoting.pdf",
+        "sha256": "04b057afbc5ad2dbb9b64825daf238c7d6ab2c70e57b9227b6d7850a3019ac65",
+        "bytes": 4694776,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/clinicalnoting.md",
+        "transcription_sha256": "dcaa7a83a718094f5b0c52f3f687ad4d990920f5856c5f93f07431701fc64b19"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/clinicalstatements.pdf",
+        "sha256": "b680534d34962e484b480a2d65458fbcd6c3fa168ceb7f3a18e75ecab282c2c1",
+        "bytes": 2315887,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/clinicalstatements.md",
+        "transcription_sha256": "843d5c1e6f989c75faee5c9d5664224c9695a4da73f8e9e0fe740c6b6c109a4b"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/disambig.pdf",
+        "sha256": "d68a28464dd4576587453770c3be35a027c47a71233f48658210c5d6900da1d2",
+        "bytes": 301755,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/disambig.md",
+        "transcription_sha256": "bcaff03ab6914318cae9e25e6d0fb964df1f141a7b6e361265936d74d60726d3"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/dispgraphs.pdf",
+        "sha256": "624e6ee9092d6dd2a44ae0e77306298e883fd7a12f109911c19753a38342383d",
+        "bytes": 3171647,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/dispgraphs.md",
+        "transcription_sha256": "48b9fa515d5867c24970e3093f3e3038a7c9a97542ef1348a0b8030b2f618221"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/displaystandards.pdf",
+        "sha256": "1fc0b197ff3b6000cbfee937c8f877e968bcc897e94a623cb2c4b609d7e25677",
+        "bytes": 1141737,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/displaystandards.md",
+        "transcription_sha256": "2bb6f5ad2c8275dc80839b087d7e43ca6f914dd1c67a4cdc54e20db066ba7715"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/notinggraphics.pdf",
+        "sha256": "dc3954a2284b287002c1f20864b5d01d3a5f9d731b856575562ee6d6c31c3b0f",
+        "bytes": 1135831,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/notinggraphics.md",
+        "transcription_sha256": "b951b30d9762a205990048c462883ce68c5e8e728c9b08009d6d1d521d32a646"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/recdrugrisk.pdf",
+        "sha256": "c03453e0a4c156554d33914c3585c373f4d448059c3e4d646f6eb4abe24d90ec",
+        "bytes": 4399664,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/recdrugrisk.md",
+        "transcription_sha256": "4cf5dc597464c0d52b179d56f1bfd42780f57fa3b6574587d33853a2f4b7a0a3"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/termelab.pdf",
+        "sha256": "cbe8f9d51a4873b404b8774d0a457b65b7640cea31e57a444ca5720cf9d90fd5",
+        "bytes": 1267609,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/termelab.md",
+        "transcription_sha256": "dc835854412ba3ad29ca3acd16ae29f24728a86d3c590c42e98792f53b842805"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/termmatching.pdf",
+        "sha256": "e205e699f2eae9ce8b9a657198a9d812b6687bbcb22ffa4668d61bcc4f4f6959",
+        "bytes": 2194798,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/termmatching.md",
+        "transcription_sha256": "72b780fc6daf6bc529b86217b686da9a2e97c527323f68409763ab7de79268a3"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/termpostcoord.pdf",
+        "sha256": "fa5b7a9ba1747826eb571c394593903697512499946ad131582ceffdc44f7b3d",
+        "bytes": 1518937,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/termpostcoord.md",
+        "transcription_sha256": "e3d15d2e0941c37af6702db44a487dd0c9f4226ac8a00843693137a9fa86ff1b"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/truncation.pdf",
+        "sha256": "e86ea6c1e7d92d662e3eacb8526757b7704e2e386e12d099d76e17f8c3a65470",
+        "bytes": 2684441,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/truncation.md",
+        "transcription_sha256": "13ae3d03678b538ba7dff8514940333b5849d05667c9c08ce02398266d04e97e"
+      },
+      {
+        "path": "docs/pdfs/clinical-noting-and-terminology/usingtemplates.pdf",
+        "sha256": "ebae6d013f1bfa2e7be555b2f23910b6e3fc98ebeae409ef7476842faa3bd5fc",
+        "bytes": 4777038,
+        "transcription": "docs/guidance/clinical-noting-and-terminology/usingtemplates.md",
+        "transcription_sha256": "483777cad6c044a83feb3005fd6d1523597c7dd19e39883c1aaeddf9e16d0092"
+      },
+      {
+        "path": "docs/pdfs/consistent-navigation/alertsymbdes.pdf",
+        "sha256": "909da2bb6c12e6232501d4ab1befa09985bcf77c38d913f09647a3cc2807c677",
+        "bytes": 1415427,
+        "transcription": "docs/guidance/consistent-navigation/alertsymbdes.md",
+        "transcription_sha256": "8918ca9268366baa16a30877702e46087dcf6736b66b5722a8d1f083db67c90d"
+      },
+      {
+        "path": "docs/pdfs/consistent-navigation/filtering.pdf",
+        "sha256": "1743c3f66ae4bb6f74423436156684515c490671cef52bd6dcdfc7ce48008ab7",
+        "bytes": 4133644,
+        "transcription": "docs/guidance/consistent-navigation/filtering.md",
+        "transcription_sha256": "17c1c702cff60fbdce92c2a615e30126f0fff078502a6034862268fa6f942a19"
+      },
+      {
+        "path": "docs/pdfs/consistent-navigation/iconssymb.pdf",
+        "sha256": "d6b4c0c52c2147afa57923f3e19e25cfd1c2f10cba6b2ff014a630936a17a924",
+        "bytes": 990189,
+        "transcription": "docs/guidance/consistent-navigation/iconssymb.md",
+        "transcription_sha256": "1f8a7ef0ebf5074435972a3be5e5a316353d3414fafa9512c882fa29de527cf4"
+      },
+      {
+        "path": "docs/pdfs/consistent-navigation/keyshorts.pdf",
+        "sha256": "6ee3764da54b03137bf9fcc8f8278fbd8b8415325e3480dd1db69160ded75e62",
+        "bytes": 1057659,
+        "transcription": "docs/guidance/consistent-navigation/keyshorts.md",
+        "transcription_sha256": "e5ebbc9d1a905e4d00bbba3cb5004f08dea05ca2995c8127f9686ef7aaa465b0"
+      },
+      {
+        "path": "docs/pdfs/decision-support/carepathways.pdf",
+        "sha256": "ecf40c209e28a022edcda71d4e56d92e19fcb1b2a7f22e1f6df2384acfbde28d",
+        "bytes": 894031,
+        "transcription": "docs/guidance/decision-support/carepathways.md",
+        "transcription_sha256": "3a7852bdcbb3d666645c1c035ade3730ebfdfb819e806733d451c9706f169850"
+      },
+      {
+        "path": "docs/pdfs/decision-support/decsupport.pdf",
+        "sha256": "4797c4a3e7d046d33d86bb832277e7ffab27df6f7b016b7e09aa4836123f6351",
+        "bytes": 1592002,
+        "transcription": "docs/guidance/decision-support/decsupport.md",
+        "transcription_sha256": "57230ff77cc678dc8dc88651b4b323b08dcd6cdedcf523fa7c250b0e9cdc3a3b"
+      },
+      {
+        "path": "docs/pdfs/handover/cuidesignguide.pdf",
+        "sha256": "b8e87e2539a8a7aa4577216f7a3270b1f81ed8a6a07aa0942c33977dd32e8d8b",
+        "bytes": 622138,
+        "transcription": "docs/guidance/handover/cuidesignguide.md",
+        "transcription_sha256": "ef9ffc394a12e41249fba28286c0ede1d8636875f27587a5eb7eb2be115776f0"
+      },
+      {
+        "path": "docs/pdfs/handover/handoverintro.pdf",
+        "sha256": "bf2a8bbe5d683f07cb28e3ab6f64b9b3a04070c1781574d7c63e9a61e0b7422e",
+        "bytes": 689185,
+        "transcription": "docs/guidance/handover/handoverintro.md",
+        "transcription_sha256": "337355e7b210dc033e5c2aa790f5e14adcba208bfa07f170723271e358b2e549"
+      },
+      {
+        "path": "docs/pdfs/handover/handpresintro.pdf",
+        "sha256": "dcceec8b99b007fa4861cf45f351e6769e4f2c5c12e48ef67f3bc1d1f9833540",
+        "bytes": 348023,
+        "transcription": "docs/guidance/handover/handpresintro.md",
+        "transcription_sha256": "0a0184ca3eea91d4016765022e8d4113563e60253fe1ac0207cab8d51fc3d25e"
+      },
+      {
+        "path": "docs/pdfs/medications-management/drugadmin.pdf",
+        "sha256": "2e8f1adfdeeeb30f04a754e622f439a7b497dda21c7b48d52a13e6221a08eb75",
+        "bytes": 5612151,
+        "transcription": "docs/guidance/medications-management/drugadmin.md",
+        "transcription_sha256": "70f41444f8ba6e69922b3a94e6e0a8fee6a71a12004c35b70ef11d95bcd6d608"
+      },
+      {
+        "path": "docs/pdfs/medications-management/medline.pdf",
+        "sha256": "5109fd10c2a19a5be062cbea87993cb969c801f368ac67fd43bcb186217e8c0a",
+        "bytes": 1086055,
+        "transcription": "docs/guidance/medications-management/medline.md",
+        "transcription_sha256": "f0cef705e9cb49a38955c88f43977ab61748d6e1512b13b303f464fd45a7706b"
+      },
+      {
+        "path": "docs/pdfs/medications-management/medlineqig.pdf",
+        "sha256": "093fe61de06630dc16ffe53a4ceaab542ebf98a7e0dcc6a4c19649557726425b",
+        "bytes": 441666,
+        "transcription": "docs/guidance/medications-management/medlineqig.md",
+        "transcription_sha256": "9622d669235e64439907b457b403092f2fe7558c0257b53b09ce43ec15aaa109"
+      },
+      {
+        "path": "docs/pdfs/medications-management/medlist.pdf",
+        "sha256": "d04c964c103c798d1ee5168b09a7d9b039ee2b9998646f848d55863a222e6727",
+        "bytes": 1898564,
+        "transcription": "docs/guidance/medications-management/medlist.md",
+        "transcription_sha256": "4d03f360cb203195e34027e9795be5e77ba6f5cdef89c280d7b7c6e67c0b029e"
+      },
+      {
+        "path": "docs/pdfs/medications-management/medlistqig.pdf",
+        "sha256": "08ce2f70ab7d166ee988cbdd2809f2272e02057cd3ef3d5fc1cc24146d6f5517",
+        "bytes": 718936,
+        "transcription": "docs/guidance/medications-management/medlistqig.md",
+        "transcription_sha256": "971255fcead54b40d8262ab8364121ed0211809f7a04298eca259415012be8cc"
+      },
+      {
+        "path": "docs/pdfs/medications-management/searchpres.pdf",
+        "sha256": "0c8164fbb6825a67b93b7323d5131f06a97de4b90c14b1333a44ea0641921b4a",
+        "bytes": 4152253,
+        "transcription": "docs/guidance/medications-management/searchpres.md",
+        "transcription_sha256": "cf2183239aff7c538ad5ab461b066bb3e2b9f34120dd7fdf77e6f1f4cec41ac4"
+      },
+      {
+        "path": "docs/pdfs/medications-management/timelineview.pdf",
+        "sha256": "13be648df280774ad2d442efe9980cf28ada53f91aa2322f57fd65b7a4d5ab21",
+        "bytes": 6239584,
+        "transcription": "docs/guidance/medications-management/timelineview.md",
+        "transcription_sha256": "c1ec7814fe6148cd656738c7fd95473c522efc0d76c300d0830b15167e06e533"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/address.pdf",
+        "sha256": "a5cb16fd4ac4e70f22325066cf6724628dd1c0b7f65795d7b34fa15726ac2b55",
+        "bytes": 1484290,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/address.md",
+        "transcription_sha256": "dc3074d10654afe50a5628e787943bfba828592e0b36392af57abb52c33e38d9"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/addressqig.pdf",
+        "sha256": "735ef651ff66579c9cb9764232fc783621ac0886a5eae915658dd7fe25a759ea",
+        "bytes": 428317,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/addressqig.md",
+        "transcription_sha256": "09057edc82ecedef3c0c8c78c29c3a7255021809c4d33019616fca55a6a215db"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/datedisplay.pdf",
+        "sha256": "f3e53aefe3535256cbfe28e50095eb6af7522bad017e6a28e052139087512f4d",
+        "bytes": 655007,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/datedisplay.md",
+        "transcription_sha256": "8e2ec51a9f5857e71eae8c37542560f60de9f595c08451a956c94c64640cdf98"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/datetime.pdf",
+        "sha256": "ab587aa4d268dea1cc2d9631924d76bcef413dd4da85dc0c598693157a9521ae",
+        "bytes": 900360,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/datetime.md",
+        "transcription_sha256": "2ac5291ea41ba2ab3d61eae02b64be30729cddad144f0cfadcb7182c41167306"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/datetimedispqig.pdf",
+        "sha256": "f9312d8c9a8bb79833f24ae9ef4f1d160a63b8f6d103bb1660aef5f182fa52a3",
+        "bytes": 329615,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/datetimedispqig.md",
+        "transcription_sha256": "aee6f39c08f9e4e7e6923bcd429b8ba5cc7c89721160a487e8eba3c9d2a8d9ba"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/datetimeqig.pdf",
+        "sha256": "47f8c53b4e2b3d5c55b3ad25e87adf4f39979571da33b0d0a266bf61069ed820",
+        "bytes": 419837,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/datetimeqig.md",
+        "transcription_sha256": "dc66b7da24fb4d423a15d3b4355f0db750908c71750ab700ce1e47486f865f10"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/inputdisplay.pdf",
+        "sha256": "32c2de6b979af0dd2fee11e9e34e8ac3933fb2b20e45c1502ccd49c9d2027b7d",
+        "bytes": 643162,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/inputdisplay.md",
+        "transcription_sha256": "0fe86e482262b558262fa9d67f8d171585fcaa7538a4e43f59801bb5f7f11b64"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/inputdisplayqig.pdf",
+        "sha256": "b3e93088870c30958a14c07d45b1a001c64f62875697301ce29cf8aa8cdb814e",
+        "bytes": 309124,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/inputdisplayqig.md",
+        "transcription_sha256": "19d1697e792b5723337a138677cf31c9d46694da76f474282fb87fad3fb12db3"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/micropatban.pdf",
+        "sha256": "ab65987b7549ada734e0873a44b21304ff03b748da74ea85958c15d98dbdbc5a",
+        "bytes": 1412636,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/micropatban.md",
+        "transcription_sha256": "3bca94521dc3eb13584a7eed602bf99b5e58933de4600d42e5278b124234ef27"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/patben-2.pdf",
+        "sha256": "11e0e40bf21c9d587ed527c06798f2e900d955f428eb6e47cf7326a102d371f4",
+        "bytes": 1564629,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/patben-2.md",
+        "transcription_sha256": "9a64089d554d42cd7682c44823b995b0a35de6c40320cbdd1a0390f39c956fff"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/patben.pdf",
+        "sha256": "11e0e40bf21c9d587ed527c06798f2e900d955f428eb6e47cf7326a102d371f4",
+        "bytes": 1564629,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/patben.md",
+        "transcription_sha256": "99199e05be7b37047ea20d1f0c700a76fd3e57f5eb6583a866b536e2ea3382ba"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/patlistview.pdf",
+        "sha256": "be0b7c634f5e5718031feb7fefe21b0f4ce60ab4eec1d14245703b7cc0a639b1",
+        "bytes": 5450830,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/patlistview.md",
+        "transcription_sha256": "d28781d82335489877ca5f333a56d97585c188bb99c1e6a3519c9c6b0efcb369"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/patnamedisp.pdf",
+        "sha256": "328800782bc54d33c57ce9567d34a818c4d6ca0cc979801e66209482c1790c95",
+        "bytes": 1360260,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/patnamedisp.md",
+        "transcription_sha256": "8a7e3fefe1ac336c7a1f46a44d0cc5f1bc3d2c9210301ec1310d64d0d842ec9f"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/patnamedispqig.pdf",
+        "sha256": "fe3f0b6fb4cf76b2277031c98e505b27fe1d8cb2f44e74d5a58a829cc6dfec82",
+        "bytes": 438173,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/patnamedispqig.md",
+        "transcription_sha256": "252959ec8c9f27ba530040d625d9e5d2bc497fe0a228f4e1b4cc73115c153903"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/sex.pdf",
+        "sha256": "eafa87b2b2550375b7a6dcabcd1c0f9837fc544adb443ff6b82a3b614758a9d5",
+        "bytes": 1360454,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/sex.md",
+        "transcription_sha256": "a86db30ddf27f503420ed4edd1571817c40209891d80a7cf57fd938ce065bad5"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/sexqig.pdf",
+        "sha256": "9c1245fd725713c28b3710b09befc46c9ea6e0667666971899790f6af83b6095",
+        "bytes": 355391,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/sexqig.md",
+        "transcription_sha256": "5c619f740d0a35a8e9aa82ce668e115af7190c6fbc45f76be13231ef208c7eab"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/tele.pdf",
+        "sha256": "7e030ea96016288e452c6e38ede1c02caa26bbd5771b3c9f74913f47f106c60c",
+        "bytes": 847235,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/tele.md",
+        "transcription_sha256": "e08a9ba139f7ab36ad1474cf37a42145b147cfaad10127422fff5a2e93143f9e"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/teleqig.pdf",
+        "sha256": "be09659c75ee4fdeb8d81363cfd0d6ae1d85de3a0d8e9f75d753ea9b5759fa26",
+        "bytes": 536215,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/teleqig.md",
+        "transcription_sha256": "ea6eb9ab328678218f1079a06e7f8ab3d54fd24f26daa68e49620aa922af8b2a"
+      },
+      {
+        "path": "docs/pdfs/patient-identification-and-information-entry-and-display/timedisplay.pdf",
+        "sha256": "aa484954b8e9ca9286e7b941f6e2b8724081b284cf6f283a6188338919620af4",
+        "bytes": 715455,
+        "transcription": "docs/guidance/patient-identification-and-information-entry-and-display/timedisplay.md",
+        "transcription_sha256": "dcde72bc37c5c51318d2f97e61cf7e9d00993244c5e797c6d9fd0fa143fa41e5"
+      }
+    ],
+    "png_count": 2420
+  },
+  "implementation": {
+    "repository": "https://github.com/giussepe198/common-user-interface",
+    "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+    "files": [
+      {
+        "path": "nhs-cui-documents/patident.zip",
+        "sha256": "d33db4fea2ca0a760b28b10e8be6a75f87ef0f0cd2327557a51e60880ed138ed",
+        "bytes": 17487550,
+        "git_blob": "75ccbe1bdc31e7f1f08557b00c9911e3d0d259cf"
+      },
+      {
+        "path": "nhs-cui-documents/tele.pdf",
+        "sha256": "7e030ea96016288e452c6e38ede1c02caa26bbd5771b3c9f74913f47f106c60c",
+        "bytes": 847235,
+        "git_blob": "4067445256e90140fee2b8fc22d8d958ab9aced9"
+      },
+      {
+        "path": "nhs-cui-documents/inputdisplay.pdf",
+        "sha256": "32c2de6b979af0dd2fee11e9e34e8ac3933fb2b20e45c1502ccd49c9d2027b7d",
+        "bytes": 643162,
+        "git_blob": "86c22489e5558ce69bb2585db9b6c8283a2553dd"
+      },
+      {
+        "path": "nhs-cui-documents/sex.pdf",
+        "sha256": "eafa87b2b2550375b7a6dcabcd1c0f9837fc544adb443ff6b82a3b614758a9d5",
+        "bytes": 1360454,
+        "git_blob": "449e2599d34338196d974b536892329d1b6e3fa5"
+      },
+      {
+        "path": "nhs-cui-documents/address.pdf",
+        "sha256": "a5cb16fd4ac4e70f22325066cf6724628dd1c0b7f65795d7b34fa15726ac2b55",
+        "bytes": 1484290,
+        "git_blob": "ca4656504cf044bb3774c1492053b08a0224e7b9"
+      },
+      {
+        "path": "nhs-cui-documents/datetime.pdf",
+        "sha256": "ab587aa4d268dea1cc2d9631924d76bcef413dd4da85dc0c598693157a9521ae",
+        "bytes": 900360,
+        "git_blob": "cc6502edb79a5fa63d133f44699edad60fb137f7"
+      },
+      {
+        "path": "nhs-cui-documents/datedisplay.pdf",
+        "sha256": "f3e53aefe3535256cbfe28e50095eb6af7522bad017e6a28e052139087512f4d",
+        "bytes": 655007,
+        "git_blob": "ef3d656a8aa964f71c9da8e1e69a09285991d07f"
+      },
+      {
+        "path": "nhs-cui-documents/timedisplay.pdf",
+        "sha256": "aa484954b8e9ca9286e7b941f6e2b8724081b284cf6f283a6188338919620af4",
+        "bytes": 715455,
+        "git_blob": "2edab4fb3b76058673a5edf0bc2cf2edf994f313"
+      },
+      {
+        "path": "nhs-cui-documents/patnamedisp.pdf",
+        "sha256": "328800782bc54d33c57ce9567d34a818c4d6ca0cc979801e66209482c1790c95",
+        "bytes": 1360260,
+        "git_blob": "57f2a82a6d163fa54a9f32cc29eefd0fbff00123"
+      },
+      {
+        "path": "nhs-cui-documents/patben.pdf",
+        "sha256": "11e0e40bf21c9d587ed527c06798f2e900d955f428eb6e47cf7326a102d371f4",
+        "bytes": 1564629,
+        "git_blob": "62095c69c69c39a8543e386d3600a3e877d9469f"
+      },
+      {
+        "path": "nhs-cui-documents/teleqig.pdf",
+        "sha256": "be09659c75ee4fdeb8d81363cfd0d6ae1d85de3a0d8e9f75d753ea9b5759fa26",
+        "bytes": 536215,
+        "git_blob": "b514e51c939b60ba9946dbdfb6e2502994ae6dee"
+      },
+      {
+        "path": "nhs-cui-documents/inputdisplayqig.pdf",
+        "sha256": "b3e93088870c30958a14c07d45b1a001c64f62875697301ce29cf8aa8cdb814e",
+        "bytes": 309124,
+        "git_blob": "8619b46306a9d9b77373534523b8fe9be00bd7c3"
+      },
+      {
+        "path": "nhs-cui-documents/sexqig.pdf",
+        "sha256": "9c1245fd725713c28b3710b09befc46c9ea6e0667666971899790f6af83b6095",
+        "bytes": 355391,
+        "git_blob": "426281da7aca2a2c1e99f0faa9cc1019dcbdf90d"
+      },
+      {
+        "path": "nhs-cui-documents/addressqig.pdf",
+        "sha256": "735ef651ff66579c9cb9764232fc783621ac0886a5eae915658dd7fe25a759ea",
+        "bytes": 428317,
+        "git_blob": "353830960f5a48ea7a8b239429c8d676faa65647"
+      },
+      {
+        "path": "nhs-cui-documents/datetimeqig.pdf",
+        "sha256": "47f8c53b4e2b3d5c55b3ad25e87adf4f39979571da33b0d0a266bf61069ed820",
+        "bytes": 419837,
+        "git_blob": "6918f80f799ec97510a6e7430259d5902616df5e"
+      },
+      {
+        "path": "nhs-cui-documents/datetimedispqig.pdf",
+        "sha256": "f9312d8c9a8bb79833f24ae9ef4f1d160a63b8f6d103bb1660aef5f182fa52a3",
+        "bytes": 329615,
+        "git_blob": "1a6efa20ed3682289b3da7fe5a6d9048495ae44c"
+      },
+      {
+        "path": "nhs-cui-documents/patnamedispqig.pdf",
+        "sha256": "fe3f0b6fb4cf76b2277031c98e505b27fe1d8cb2f44e74d5a58a829cc6dfec82",
+        "bytes": 438173,
+        "git_blob": "4496cd4c58a898dd525fdf8dc3a144d2cdfd94ee"
+      },
+      {
+        "path": "nhs-cui-documents/micropatban.pdf",
+        "sha256": "ab65987b7549ada734e0873a44b21304ff03b748da74ea85958c15d98dbdbc5a",
+        "bytes": 1412636,
+        "git_blob": "bdd51304cf95866cea1d2d268550882c1d8f317c"
+      },
+      {
+        "path": "nhs-cui-documents/patlistview.pdf",
+        "sha256": "be0b7c634f5e5718031feb7fefe21b0f4ce60ab4eec1d14245703b7cc0a639b1",
+        "bytes": 5450830,
+        "git_blob": "781c5d83a5426643b9bfe7aa49d5e830c52b7a00"
+      },
+      {
+        "path": "nhs-cui-documents/drugadmin.pdf",
+        "sha256": "2e8f1adfdeeeb30f04a754e622f439a7b497dda21c7b48d52a13e6221a08eb75",
+        "bytes": 5612151,
+        "git_blob": "4f852f2f8d3c487f23f725898a2c92d72de4a0c0"
+      },
+      {
+        "path": "nhs-cui-documents/medlist.pdf",
+        "sha256": "d04c964c103c798d1ee5168b09a7d9b039ee2b9998646f848d55863a222e6727",
+        "bytes": 1898564,
+        "git_blob": "8ff18e85be4f2a9a0c920bb20de1ceae71a9599b"
+      },
+      {
+        "path": "nhs-cui-documents/medline.pdf",
+        "sha256": "5109fd10c2a19a5be062cbea87993cb969c801f368ac67fd43bcb186217e8c0a",
+        "bytes": 1086055,
+        "git_blob": "ce6427b3fcd3b931ae95a7f56da73ad3fe32a984"
+      },
+      {
+        "path": "nhs-cui-documents/searchpres.pdf",
+        "sha256": "0c8164fbb6825a67b93b7323d5131f06a97de4b90c14b1333a44ea0641921b4a",
+        "bytes": 4152253,
+        "git_blob": "831a1c4a37446fbb620585f40b2ee583bcc9637b"
+      },
+      {
+        "path": "nhs-cui-documents/timelineview.pdf",
+        "sha256": "13be648df280774ad2d442efe9980cf28ada53f91aa2322f57fd65b7a4d5ab21",
+        "bytes": 6239584,
+        "git_blob": "af5437dd2cfe630da323e799675a218d0b14fb6d"
+      },
+      {
+        "path": "nhs-cui-documents/medlineqig.pdf",
+        "sha256": "093fe61de06630dc16ffe53a4ceaab542ebf98a7e0dcc6a4c19649557726425b",
+        "bytes": 441666,
+        "git_blob": "56526d28c8fe98b78b49aec4e97dc751ffd2b1f2"
+      },
+      {
+        "path": "nhs-cui-documents/medlistqig.pdf",
+        "sha256": "08ce2f70ab7d166ee988cbdd2809f2272e02057cd3ef3d5fc1cc24146d6f5517",
+        "bytes": 718936,
+        "git_blob": "fc75a89c5c3f2cd80b5a79d593494bdcbfe15515"
+      },
+      {
+        "path": "nhs-cui-documents/recdrugrisk.pdf",
+        "sha256": "c03453e0a4c156554d33914c3585c373f4d448059c3e4d646f6eb4abe24d90ec",
+        "bytes": 4399664,
+        "git_blob": "78ffd17ac039f228b1086982995d2764a447f749"
+      },
+      {
+        "path": "nhs-cui-documents/dispgraphs.pdf",
+        "sha256": "624e6ee9092d6dd2a44ae0e77306298e883fd7a12f109911c19753a38342383d",
+        "bytes": 3171647,
+        "git_blob": "64c3cd8c004fce756f4a8c5965d246b0e540769e"
+      },
+      {
+        "path": "nhs-cui-documents/notinggraphics.pdf",
+        "sha256": "dc3954a2284b287002c1f20864b5d01d3a5f9d731b856575562ee6d6c31c3b0f",
+        "bytes": 1135831,
+        "git_blob": "ec41ff862b8d626250d3082d8c00da9a5a372825"
+      },
+      {
+        "path": "nhs-cui-documents/displaystandards.pdf",
+        "sha256": "1fc0b197ff3b6000cbfee937c8f877e968bcc897e94a623cb2c4b609d7e25677",
+        "bytes": 1141737,
+        "git_blob": "cee9c16fff40390b006bc1bd89048fd406f6d62a"
+      },
+      {
+        "path": "nhs-cui-documents/termelab.pdf",
+        "sha256": "cbe8f9d51a4873b404b8774d0a457b65b7640cea31e57a444ca5720cf9d90fd5",
+        "bytes": 1267609,
+        "git_blob": "e134f6897e0dcad85747041a2788f5742c77f704"
+      },
+      {
+        "path": "nhs-cui-documents/termmatching.pdf",
+        "sha256": "e205e699f2eae9ce8b9a657198a9d812b6687bbcb22ffa4668d61bcc4f4f6959",
+        "bytes": 2194798,
+        "git_blob": "061c0b246639035f808db223616002b4474ed2e1"
+      },
+      {
+        "path": "nhs-cui-documents/termpostcoord.pdf",
+        "sha256": "fa5b7a9ba1747826eb571c394593903697512499946ad131582ceffdc44f7b3d",
+        "bytes": 1518937,
+        "git_blob": "04bc003a2547bfa979f11b4f50402dc8d2d974f4"
+      },
+      {
+        "path": "nhs-cui-documents/clinicalstatements.pdf",
+        "sha256": "b680534d34962e484b480a2d65458fbcd6c3fa168ceb7f3a18e75ecab282c2c1",
+        "bytes": 2315887,
+        "git_blob": "6d46e076a67d4b0a2912a3bb1fd0b2a6f3297ef7"
+      },
+      {
+        "path": "nhs-cui-documents/usingtemplates.pdf",
+        "sha256": "ebae6d013f1bfa2e7be555b2f23910b6e3fc98ebeae409ef7476842faa3bd5fc",
+        "bytes": 4777038,
+        "git_blob": "6595ecd77739d271da2a944eeb453ca9999f4568"
+      },
+      {
+        "path": "nhs-cui-documents/truncation.pdf",
+        "sha256": "e86ea6c1e7d92d662e3eacb8526757b7704e2e386e12d099d76e17f8c3a65470",
+        "bytes": 2684441,
+        "git_blob": "907f662d9caae7410cb47d9aff09709c51efad60"
+      },
+      {
+        "path": "nhs-cui-documents/clinicalnoting.pdf",
+        "sha256": "04b057afbc5ad2dbb9b64825daf238c7d6ab2c70e57b9227b6d7850a3019ac65",
+        "bytes": 4694776,
+        "git_blob": "6c6283e3c6fb9f3d7c33d151d7b8ea3c09e778aa"
+      },
+      {
+        "path": "nhs-cui-documents/handpresintro.pdf",
+        "sha256": "dcceec8b99b007fa4861cf45f351e6769e4f2c5c12e48ef67f3bc1d1f9833540",
+        "bytes": 348023,
+        "git_blob": "8ab6fe85b690aa51a59c3a3d4055642dda6944f3"
+      },
+      {
+        "path": "nhs-cui-documents/handoverintro.pdf",
+        "sha256": "bf2a8bbe5d683f07cb28e3ab6f64b9b3a04070c1781574d7c63e9a61e0b7422e",
+        "bytes": 689185,
+        "git_blob": "0304be8206ada5047e686d9ff44af5f2fe7cdc98"
+      },
+      {
+        "path": "nhs-cui-documents/filtering.pdf",
+        "sha256": "1743c3f66ae4bb6f74423436156684515c490671cef52bd6dcdfc7ce48008ab7",
+        "bytes": 4133644,
+        "git_blob": "3862464e06ad979e96214616e9babbe5070cccbe"
+      },
+      {
+        "path": "nhs-cui-documents/iconssymb.pdf",
+        "sha256": "d6b4c0c52c2147afa57923f3e19e25cfd1c2f10cba6b2ff014a630936a17a924",
+        "bytes": 990189,
+        "git_blob": "6066208e365a38f9ecf980dd0784655808415596"
+      },
+      {
+        "path": "nhs-cui-documents/keyshorts.pdf",
+        "sha256": "6ee3764da54b03137bf9fcc8f8278fbd8b8415325e3480dd1db69160ded75e62",
+        "bytes": 1057659,
+        "git_blob": "2ea3e092d7550d440ff17151383e5a3a4b9ea305"
+      },
+      {
+        "path": "nhs-cui-documents/alertsymbdes.pdf",
+        "sha256": "909da2bb6c12e6232501d4ab1befa09985bcf77c38d913f09647a3cc2807c677",
+        "bytes": 1415427,
+        "git_blob": "12118ab9b62b425ec204a241c53fecc4a3de1626"
+      },
+      {
+        "path": "nhs-cui-documents/abbracsfree.pdf",
+        "sha256": "5d7305ce59f1cac003c079f7e7dabfff84a26e69be6f31ed89dcf25b633e8539",
+        "bytes": 400129,
+        "git_blob": "b2ad390b3d7c5398d105b1ac29d3541a2d573d00"
+      },
+      {
+        "path": "nhs-cui-documents/abbracs.pdf",
+        "sha256": "15a694b3cc8f8335cb2fa26c4bdb0e0aba6da542164750dd6fa98bd35ff80aad",
+        "bytes": 579322,
+        "git_blob": "6f29838a2391b4bd6cbdb5f32ee9aa4d89411034"
+      },
+      {
+        "path": "nhs-cui-documents/decsupportsumm.ppt",
+        "sha256": "f16611a28c12bb808f00767231d67e56abeddc1cf6f20d4d1a20105073578d22",
+        "bytes": 1475584,
+        "git_blob": "3c627524ce4d0660e23c3a464329439fb15c8b13"
+      },
+      {
+        "path": "nhs-cui-documents/decsupport.pdf",
+        "sha256": "4797c4a3e7d046d33d86bb832277e7ffab27df6f7b016b7e09aa4836123f6351",
+        "bytes": 1592002,
+        "git_blob": "3fb6352f336176caba5687e39cecc10848a46230"
+      },
+      {
+        "path": "nhs-cui-documents/cd_impsnomd_ehs.pdf",
+        "sha256": "c5eff787c22354b1876403ce9e0456cf1bdb78415f04ddba4cb840538526b726",
+        "bytes": 830923,
+        "git_blob": "ffd5794eaa8f54a6eac1e3f99c84d64cfc14cad1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "repository": "https://github.com/giussepe198/common-user-interface",
+  "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "retrieved_on": "2026-12-17",
+  "source_category": "Historical NHS guidance via an independent mirror",
+  "trust_note": "Verified against the Git blob, restoration PDF and illustrated-site manifest. Document wording and dates outrank the catalogue. Text extraction can lose tables. No claim of current applicability.",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Logos and third-party rights excluded.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "files": [
+    {
+      "title": "Drug administration (PDF, 5.4MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/drugadmin.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/drugadmin.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/drugadmin.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/drugadmin.pdf",
+      "sha256": "2e8f1adfdeeeb30f04a754e622f439a7b497dda21c7b48d52a13e6221a08eb75",
+      "bytes": 5612151,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Medications list (PDF, 1.8MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/medlist.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/medlist.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/medlist.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/medlist.pdf",
+      "sha256": "d04c964c103c798d1ee5168b09a7d9b039ee2b9998646f848d55863a222e6727",
+      "bytes": 1898564,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Medications line (PDF, 1.0MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/medline.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/medline.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/medline.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/medline.pdf",
+      "sha256": "5109fd10c2a19a5be062cbea87993cb969c801f368ac67fd43bcb186217e8c0a",
+      "bytes": 1086055,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Search and prescribe (PDF, 4.0MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/searchpres.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/searchpres.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/searchpres.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/searchpres.pdf",
+      "sha256": "0c8164fbb6825a67b93b7323d5131f06a97de4b90c14b1333a44ea0641921b4a",
+      "bytes": 4152253,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Timeline view (PDF, 6.0MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/timelineview.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/timelineview.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/timelineview.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/timelineview.pdf",
+      "sha256": "13be648df280774ad2d442efe9980cf28ada53f91aa2322f57fd65b7a4d5ab21",
+      "bytes": 6239584,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Recording adverse drug reaction risks (PDF, 4.2MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/recdrugrisk.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/recdrugrisk.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/recdrugrisk.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/recdrugrisk.pdf",
+      "sha256": "c03453e0a4c156554d33914c3585c373f4d448059c3e4d646f6eb4abe24d90ec",
+      "bytes": 4399664,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Displaying graphs and tables (PDF, 3.0MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/dispgraphs.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/dispgraphs.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/dispgraphs.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/dispgraphs.pdf",
+      "sha256": "624e6ee9092d6dd2a44ae0e77306298e883fd7a12f109911c19753a38342383d",
+      "bytes": 3171647,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Terminology – Display standards for coded information (PDF, 1.1MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/displaystandards.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/displaystandards.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/displaystandards.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/displaystandards.pdf",
+      "sha256": "1fc0b197ff3b6000cbfee937c8f877e968bcc897e94a623cb2c4b609d7e25677",
+      "bytes": 1141737,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Terminology – Elaboration (PDF, 1.2MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/termelab.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/termelab.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/termelab.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/termelab.pdf",
+      "sha256": "cbe8f9d51a4873b404b8774d0a457b65b7640cea31e57a444ca5720cf9d90fd5",
+      "bytes": 1267609,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Terminology – Matching (PDF, 2.1MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/termmatching.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/termmatching.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/termmatching.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/termmatching.pdf",
+      "sha256": "e205e699f2eae9ce8b9a657198a9d812b6687bbcb22ffa4668d61bcc4f4f6959",
+      "bytes": 2194798,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Noting using templates consultation document (PDF, 4.6MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/usingtemplates.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/usingtemplates.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/usingtemplates.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/usingtemplates.pdf",
+      "sha256": "ebae6d013f1bfa2e7be555b2f23910b6e3fc98ebeae409ef7476842faa3bd5fc",
+      "bytes": 4777038,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Clinical noting in forms – admissions clerking (PDF, 4.5MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/clinicalnoting.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/clinicalnoting.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/clinicalnoting.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/clinicalnoting.pdf",
+      "sha256": "04b057afbc5ad2dbb9b64825daf238c7d6ab2c70e57b9227b6d7850a3019ac65",
+      "bytes": 4694776,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Filtering, sorting and grouping (PDF, 3.9MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/filtering.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/filtering.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/filtering.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/filtering.pdf",
+      "sha256": "1743c3f66ae4bb6f74423436156684515c490671cef52bd6dcdfc7ce48008ab7",
+      "bytes": 4133644,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Icons and symbology (PDF, 967.0kB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/iconssymb.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/iconssymb.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/iconssymb.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/iconssymb.pdf",
+      "sha256": "d6b4c0c52c2147afa57923f3e19e25cfd1c2f10cba6b2ff014a630936a17a924",
+      "bytes": 990189,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Alert symbol design (PDF, 1.3MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/alertsymbdes.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/alertsymbdes.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/alertsymbdes.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/alertsymbdes.pdf",
+      "sha256": "909da2bb6c12e6232501d4ab1befa09985bcf77c38d913f09647a3cc2807c677",
+      "bytes": 1415427,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Abbreviations and accronyms in free text (PDF, 390.8kB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/abbracsfree.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/abbracsfree.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/abbracsfree.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/abbracsfree.pdf",
+      "sha256": "5d7305ce59f1cac003c079f7e7dabfff84a26e69be6f31ed89dcf25b633e8539",
+      "bytes": 400129,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Abbreviations and accronyms (PDF, 565.7kB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/abbracs.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/abbracs.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/abbracs.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/abbracs.pdf",
+      "sha256": "15a694b3cc8f8335cb2fa26c4bdb0e0aba6da542164750dd6fa98bd35ff80aad",
+      "bytes": 579322,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    },
+    {
+      "title": "Decision support (PDF, 1.5MB)",
+      "original_url": "http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+      "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+      "retrieval_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-documents/decsupport.pdf",
+      "local_path": "raw/sources/design-guidance/nhs-cui-restored/decsupport.pdf",
+      "sha256": "4797c4a3e7d046d33d86bb832277e7ffab27df6f7b016b7e09aa4836123f6351",
+      "bytes": 1592002,
+      "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+      "licence": "Open Government Licence (statement in the document)"
+    }
+  ]
+}
