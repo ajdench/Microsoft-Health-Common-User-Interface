@@ -1488,3 +1488,9 @@
 - Added immutable repository records, manifests, three source notes and 18 distinct guidance PDFs with explicit OGL statements. Checked Git blobs and SHA-256. Preserved the existing raw tree. Three further files have no explicit licence statement and four project exclusions remain outside this acquisition.
 - Verified DenchCo v0.1.0-rc.21 at 11fd468cd82fdf69942c82bdee0f9bcdea552483, including immutable release and successful Verify run 48583215489. Recorded selection and the released OKF source lock in config. The starting commit dac4df1ae273673e3916075976c2fe08f165f9cd had no Standard manifest or prior pin. A repeated online planning request hit HTTP 403, so the dry-run plan used the already verified revision explicitly.
 - The two sites share restored content. Duplicate banner downloads and different publication series require separate handling in the inventory. No clinical validation or upstream deployment was attempted.
+
+## 2026-12-17 16:34 UTC — Reconciled downloads and generated page-level text
+
+- Used the pinned comparison manifest, captured site and document indexes, original 2016 downloads, ZIP members and 18 additional NHS PDFs. Verified all 45 PDF and Markdown pairs and 2,302 image hashes against the checked-out restoration.
+- Added scripts/build_cui_comparison.py, a file comparison under derived/inventories, and 18 paired text and Markdown derivatives under nhs-cui-restored. Poppler 26.03.0 regeneration passed --check.
+- The inventory identifies 46 of 49 unique restoration PDFs in the local NHS holdings. The other three have inventory records only. Text extraction can lose layout, graphics and cell order.
