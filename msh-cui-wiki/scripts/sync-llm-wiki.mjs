@@ -311,9 +311,10 @@ async function rewriteMarkdownLinks(content, sourceRelativePath, linkedArtifacts
       }
 
       // The graph lives on the primary site, including when the alternate is built in a subpath.
-      if (rewrittenTarget === 'zensical/graph/index.md') {
-        rewrittenTarget = astroBasePath === '/' ? 'http://127.0.0.1:8247/graph/'
-          : astroBasePath.replace(/starlight_wiki\/$/, 'mkdocs_wiki/graph/');
+      if (rewrittenTarget.endsWith('zensical/graph/index.md') || rewrittenTarget.endsWith('zensical/llm-wiki/standard-proposals.md')) {
+        const primaryRoute = rewrittenTarget.endsWith('graph/index.md') ? 'graph/' : 'llm-wiki/standard-proposals/';
+        rewrittenTarget = astroBasePath === '/' ? 'http://127.0.0.1:8247/' + primaryRoute
+          : astroBasePath.replace(/starlight_wiki\/$/, 'mkdocs_wiki/' + primaryRoute);
       }
       if (!isExternalTarget(rewrittenTarget) && !rewrittenTarget.startsWith('/') && !rewrittenTarget.startsWith('#')) {
         const { pathPart, suffix: targetSuffix } = splitLinkTarget(rewrittenTarget);

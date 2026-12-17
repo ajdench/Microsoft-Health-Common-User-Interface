@@ -1,5 +1,21 @@
 # Health CUI adoption record
 
+## Zensical and Standard Production
+
+On 17 December 2026 the project moved from the Human and Agent profile at `c394f3ed0bc37cff5e09b122a72bcc2c085c6843` to Standard Production on the same qualified release. The earlier Material record below is historical. This migration preserves the source tree, access dates, existing routes, base URL and citations. No governing question has been declared.
+
+| Component | Production contract |
+| --- | --- |
+| Renderer | Zensical 0.1.3 and Zensical UI 0.0.43. Check the upstream JavaScript checksum on every build. Keep the blue theme and Wide default. |
+| Knowledge | `wiki/` remains the OKF bundle. Graphify 0.9.118 reads the bounded, typed Markdown and navigation. Both graph views use one versioned dataset. Mermaid and graph libraries are local. |
+| Service | The macOS LaunchAgent for `health-cui-wiki` serves `site/` on loopback port 8247. A full local build stages the new output in `site-local/`. |
+| Tooling | Node 24.22.3, npm 11.21.3, uv 0.13.8, Python 3.12.16 and Jujutsu 0.45.1. The two release locks change only consumer identity and root npm licensing metadata. |
+| Evidence | Run `npm run verify`. The receipt records the input fingerprint, proof gates and maintainer provenance. The release reporter validates it against the selected profile. Live registration is a local check. |
+| Delivery | Retain the Pages route and alternate Starlight and demo projects. The primary audits exclude the two independent apps. The earlier Starlight findings remain open. |
+| Recovery | Use reviewed reversals of the production checkpoints to restore the prior adapters and locks. Preserve intervening knowledge and history. Stop the project service before restoring the former foreground preview. |
+
+The adapted scripts, theme files, tooling schemas and tests use the released Standard under the MIT notice at `tools/denchco-standard.LICENSE`. The design validator carries its own upstream licence and provenance under `tools/design-md/`. None of these grants rights over the historical guidance.
+
 ## Baseline and release
 
 The prior revision is `dac4df1ae273673e3916075976c2fe08f165f9cd`. It contained a colocated Git and Jujutsu repository, Markdown, MkDocs Material, Astro/Starlight and a Pages bundle. It had no DenchCo declaration. The initial stack check reported `STACK-INSTALLED`. The release resolver selected [v0.1.0-rc.21](https://github.com/denchco/knowledge-base-wiki-standard/releases/tag/v0.1.0-rc.21) at `11fd468cd82fdf69942c82bdee0f9bcdea552483` on 17 December 2026. See `standard-release.json` for the immutable release, tag resolution and successful main-branch verification. This evidence dates the release. It cannot establish the current state of this consumer.

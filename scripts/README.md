@@ -1,12 +1,12 @@
-# Scripts
+# Wiki maintenance
 
-Optional helper scripts can go here, for example:
-- `fetch_toolkit.sh`
-- `download_guidance.py`
-- `extract_pdf_text.py`
-- `build_manifest.py`
+Use the [repository guide](../README.md) to select the reference tools. Run `npm run build` to project the existing sources into `docs/`, build local dependencies, publish the graph and generate Zensical and Markdown output. The generated folders can be rebuilt from the tracked corpus and pinned tools.
 
-Keep scripts idempotent where possible.
+- `sync_zensical.py` resolves repository paths, mirrors JSON records and copies the site assets.
+- `graphify-update.py` processes the typed bundle and navigation. `publish-graphify-assets.mjs` prepares both graph views.
+- `publish-local.mjs` verifies the native renderer, adds Markdown alternates and refreshes the local site.
+- `verify_wiki.py` runs the Standard Production proof gates. `npm run jj:phase -- -m "Summary"` includes these checks.
+- `build_github_pages_bundle.sh` prepares an isolated Pages bundle. It does not deploy.
 
 ## NHS guidance comparison
 

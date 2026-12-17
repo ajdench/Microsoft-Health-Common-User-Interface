@@ -1540,3 +1540,9 @@
 - The second strict build emitted 284 articles plus the error page. The native Zensical bundle checksum matched the qualified release. Both engines passed search, navigation and citation checks on the desktop and phone. The 2D and 3D maps derive from the same 193 records and 754 links. The graph input and browser fixtures cover missing views and invalid source relationships.
 - The first rebuild cleared the served directory during rendering. Local builds now target site-local/ first and update site/ only after strict compilation, runtime inspection and Markdown generation. The existing managed preview continues to own port 8247.
 - Kept the GitHub Pages wiki at the original mkdocs_wiki/ path for bookmarks. The independent bundle now builds into output/pages/. No deployment was performed. Remaining work includes final build qualification, visual fixtures and the production receipt.
+
+## 2026-12-17 17:02 UTC — Aligned the wiki and its operating guide with Standard Production
+
+- Updated the operating records, evidence matrix, reader guide and installation instructions to describe Zensical and the managed local service. Removed the replaced Material build configuration, dependencies and adapter. Historical log entries and the legacy public URL remain intact.
+- The managed site's search and all 68 source references passed Chromium and WebKit on desktop and mobile. Both graph views passed search, interaction and rendering checks in both engines at both sizes. The production proof runner now checks the exact release, locks, runtime, source data, visual behaviour, graph, provenance, service identity and proposal lifecycle.
+- The complete production receipt and the isolated Pages build remain to be checked. The independent Starlight dependency audit remains outside the primary profile.

@@ -4,7 +4,7 @@ standard:
   version: 0.1.0-candidate
   source: https://github.com/denchco/knowledge-base-wiki-standard
   revision: 11fd468cd82fdf69942c82bdee0f9bcdea552483
-profile: human-and-agent
+profile: standard-production
 okf_version: "0.2"
 roles:
   okf_bundle: wiki
@@ -15,6 +15,7 @@ roles:
   validation_queue: wiki/validation-queue.md
   research_log: log.md
   project_status: wiki/overview/research-scope-status.md
+  design_contract: DESIGN.md
   authoring_policy: AUTHORING.md
   source_policy: SOURCE_POLICY.md
   security_policy: SECURITY.md
@@ -22,6 +23,13 @@ capabilities:
   standard_release_tag: v0.1.0-rc.21
   evidence_governance: true
   human_wiki: true
+  human_renderer: zensical
+  graphify: true
+  local_browser_runtimes: true
+  browser_verification: true
+  local_service: macos-launchd
+  jujutsu: true
+  standard_change_intake: true
   llm_wiki: true
   human_wiki_url: http://127.0.0.1:8247/
   source_citation_style: numeric-superscript

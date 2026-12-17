@@ -17,7 +17,7 @@ This matrix links material claims to sources and records how far each claim can 
 | The 2015 [Medication Line edition](source-notes/nhs-cui-restored-guidance.md) and the 2008 toolkit copy both say 2.0.0.0. | [SRC-005](sources.md#src-005), [SRC-019](sources.md#src-019) | Edition check | [Seven statements](entities/medication-and-prescribing-rules.md) match in wording and priority. We have not compared every page. |
 | The [decision support baseline](guidance-domains/alerts-and-decision-support.md) calls its status guidance initial and low confidence. | [SRC-005](sources.md#src-005) | Section 2.1.1.5 | The authors still anticipated usability testing and safety assessment. |
 | [Three React controls](mappings/clinical-cui-react.md) cite historical rules or sections and add implementation choices. | [SRC-004](sources.md#src-004), [SRC-005](sources.md#src-005), [SRC-006](sources.md#src-006) | Author descriptions compared with the PDFs | No independent runtime checks, endorsement or claim of clinical suitability. |
-| The [wiki guide](llm-wiki.md) uses a portable Markdown bundle with the Human and Agent profile. | [SRC-001](sources.md#src-001), [SRC-002](sources.md#src-002) | Repository policy | Scope covers this knowledge base. The Standard supplies no clinical evidence. |
+| The [wiki guide](llm-wiki.md) uses a portable Markdown bundle with the Standard Production profile. | [SRC-001](sources.md#src-001), [SRC-002](sources.md#src-002) | Repository policy | Scope covers this knowledge base. The Standard supplies no clinical evidence. |
 
 ## Programme and guidance
 

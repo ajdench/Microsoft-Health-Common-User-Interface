@@ -135,10 +135,14 @@ Keep the pinned immutable release until an update is authorised. Verify its publ
 
 ### Development response navigation
 
-Use live absolute HTTP(S) URLs under `capabilities.human_wiki_url` for Human and LLM Wiki navigation. Check the served build and HTTP 200 for each displayed route in the current turn. File paths, editor links and repository-relative links cannot substitute for Wiki navigation. Report unavailable routes. Check captured Markdown, HTML and plain links with the pinned Standard’s `response:links:check` command and the configured base URL. The current foreground preview has no persistent service identity. A managed preview requires a matching service identity and `--managed-live`.
+Use live absolute HTTP(S) URLs under `capabilities.human_wiki_url` for Human and LLM Wiki navigation. Check the served build and HTTP 200 for each displayed route in the current turn. File paths, editor links and repository-relative links cannot substitute for Wiki navigation. Report unavailable routes. Check captured Markdown, HTML and plain links with the pinned Standard’s `response:links:check` command and the configured base URL. Use `npm run service:status` to verify the exact registration, job and identity marker. Pass `--managed-live` when checking response URLs. Never use a different listener as the registered preview.
 
 ### Completion
 
-Run `python3 scripts/verify_wiki.py` in the documented environment. Inspect Git and Jujutsu status. Log and checkpoint every file-changing turn, including any failed or unrun required check in the commit and response. Avoid empty commits.
+Read `DESIGN.md` for renderer changes. Inspect `graphify-out/graph.json` and `GRAPH_REPORT.md` when available to find related evidence. Add new reader pages to `zensical.toml` and maintain contextual links. Rebuild with `npm run build`. Keep the service address, appearance preferences, source identities and narrative qualifications intact.
+
+For proposals, use `zensical/llm-wiki/standard-proposals.md`. Keep proposal records in `standard-proposals/` separate from subject evidence. Never publish or adopt a change on the strength of a proposal alone.
+
+Use `npm run jj:phase -- -m "Describe the change"` before the final response on every file-changing turn. This runs `npm run verify`, checks maintainer provenance, inspects Git and Jujutsu state and records the result. Log and checkpoint every file-changing turn, including any failed or unrun required check in the commit and response. Avoid empty commits.
 
 At the end of every development cycle assess the continuing subject, evidence and content maturity. Prioritise subject content and evidence after addressing any failed or unrun required check. Review the validation queue, status and handoff evidence. Recommend no more than three bounded items, using the fields `Proposed update:`, `Why it matters:` and `Done when:`. These are suggestions, not continuation authority. Exclude completed tasks and parked work without a fresh trigger. Keep `blocked_by`, `reopen_when` and `last_checked` for parked rows. When none qualifies, use “No further grounded content update is available.”

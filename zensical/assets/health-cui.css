@@ -1,0 +1,14 @@
+/* With the native book icon, the distance from the logo to the
+   left edge of the article is 10.5rem at the desktop breakpoint. */
+@media screen and (min-width: 76.25em) {
+  body[data-md-color-scheme] {
+    --header-title-content-rail-offset: 10.5rem;
+  }
+}
+
+/* At tablet widths the drawer and the title sit together. */
+@media screen and (min-width: 60em) and (max-width: 76.249em) {
+  body[data-md-color-scheme] {
+    --header-title-content-rail-offset: .6rem;
+  }
+}
