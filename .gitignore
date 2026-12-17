@@ -7,3 +7,17 @@ mkdocs-material/docs/
 site/
 output/verification/
 scripts/__pycache__/
+
+# Zensical projection, build and local tools
+/docs/
+/node_modules/
+/tools/design-md/node_modules/
+/.venv/
+/.cache/
+/graphify-out/
+/GRAPH_REPORT.md
+/site-local/
+/zensical.local.toml
+/zensical.appearance.toml
+/output/standard-proposals/
+/output/pages/

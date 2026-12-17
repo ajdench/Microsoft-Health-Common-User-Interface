@@ -1,0 +1,80 @@
+{
+  "name": "health-cui-wiki",
+  "version": "0.1.0-candidate",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": "24.22.3",
+    "npm": "11.21.3"
+  },
+  "scripts": {
+    "prepare:runtime": "node scripts/sync-runtime-assets.mjs",
+    "browser:install": "playwright install chromium webkit",
+    "browser:install:ci": "playwright install --with-deps chromium webkit",
+    "design:lint": "node scripts/design-validator.mjs lint DESIGN.md",
+    "graph:publish": "node scripts/publish-graphify-assets.mjs",
+    "check:graphify": "node scripts/check-graphify-assets.mjs",
+    "check:citations-built": "npm run check:toolchain && PYTHONDONTWRITEBYTECODE=1 uv run python scripts/check_rendered_source_citations.py --output output/verification/citations.json",
+    "response:links:check": "node scripts/development-response-links.mjs",
+    "check:provenance": "node scripts/check-provenance-mode.mjs",
+    "audit:node": "npm audit --audit-level=moderate",
+    "audit:python": "npm run check:toolchain && uv run pip-audit --local",
+    "standard:proposal": "node scripts/standard-proposal-cli.mjs",
+    "service:register": "node scripts/dev-service.mjs register",
+    "service:install": "node scripts/dev-service.mjs install",
+    "service:start": "node scripts/dev-service.mjs start",
+    "service:stop": "node scripts/dev-service.mjs stop",
+    "service:status": "node scripts/dev-service.mjs status",
+    "service:preview": "node scripts/dev-service.mjs preview",
+    "service:restart": "node scripts/dev-service.mjs restart",
+    "service:list": "node scripts/dev-service.mjs list",
+    "service:uninstall": "node scripts/dev-service.mjs uninstall",
+    "jj:status": "jj status",
+    "jj:phase": "node scripts/jj-phase.mjs",
+    "check:runtime": "node scripts/sync-runtime-assets.mjs --check",
+    "check:toolchain": "node scripts/check-reference-toolchain.mjs",
+    "check:renderer": "node scripts/check-zensical-runtime.mjs",
+    "prepare:local-config": "node scripts/prepare-local-zensical-config.mjs",
+    "prepare:appearance": "node scripts/prepare-wiki-appearance.mjs",
+    "response:next-steps:check": "node scripts/development-next-steps.mjs",
+    "graph:schema": "node scripts/graph-schema-discovery.mjs",
+    "sync": "uv run --frozen python scripts/sync_zensical.py",
+    "graph:update": "uv run --no-sync python -I -B scripts/graphify-update.py && npm run graph:publish",
+    "build": "npm run check:toolchain && npm run sync && npm run prepare:runtime && npm run prepare:appearance && npm run graph:update && npm run build:site",
+    "build:site": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=scripts uv run --frozen zensical build -f zensical.appearance.toml --strict && npm run check:renderer",
+    "dev": "node scripts/serve-built-site.mjs",
+    "verify": "uv run --frozen python scripts/verify_wiki.py",
+    "check:browser": "node scripts/check_wiki_browser.mjs",
+    "check:graph-browser": "node scripts/check-graph-browser.mjs",
+    "check:appearance-browser": "node scripts/check-cui-appearance.mjs",
+    "conformance:validate": "node .local/standard-rc21/scripts/conformance-cli.mjs validate",
+    "conformance:export-okf": "node .local/standard-rc21/scripts/conformance-cli.mjs export-okf",
+    "standard:stack": "node .local/standard-rc21/scripts/standard-stack-cli.mjs"
+  },
+  "codexDevServer": {
+    "serviceId": "health-cui-wiki",
+    "host": "127.0.0.1",
+    "port": 8247,
+    "command": "npm run dev",
+    "healthPath": "/assets/service-identity.json"
+  },
+  "devDependencies": {
+    "3d-force-graph": "1.80.1",
+    "@denchco/design-md-validator": "file:tools/design-md",
+    "@playwright/test": "1.65.0",
+    "ajv": "8.20.0",
+    "dompurify": "3.5.0",
+    "esbuild": "0.28.2",
+    "katex": "0.19.1",
+    "mermaid": "12.4.1",
+    "vis-network": "10.1.2",
+    "yaml": "2.9.1"
+  },
+  "packageManager": "npm@11.21.3",
+  "overrides": {
+    "mermaid@12.4.1": {
+      "katex": "$katex"
+    }
+  }
+}

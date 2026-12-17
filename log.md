@@ -1520,3 +1520,10 @@
 - Added scripts/verify_wiki.py for strict validation, byte-exact export, policy and evidence checks, reproduction of the recovery inventory and extracts, local HTTP checks, both browser engines and the release’s receipt and report builder. The command fingerprints canonical inputs and keeps generated reports outside the corpus.
 - The full candidate report passed 14 applicable requirements and identified the two remaining question controls as inapplicable. Validated 96 bundle files, 19 matrix claims, 40 register rows and 68 reader citations on 15 routes. Reviewed the 62 bundle-external links against the full repository. Existing raw files remain unchanged.
 - Recorded the adoption and environment in config/migration.md. A final run verifies this logged tree. The optional Astro audit and the open content comparison in VAL-008 remain separate from the selected profile. No remote changes were made.
+
+## 2026-12-17 16:52 UTC — Qualified the Standard Production migration
+
+- Starting revision c394f3ed0bc37cff5e09b122a72bcc2c085c6843 used the Human and Agent profile. Rechecked the declared DenchCo release v0.1.0-rc.21 against the immutable tag, exact commit 11fd468cd82fdf69942c82bdee0f9bcdea552483 and successful trusted Verify run. The stack check returned same.
+- Selected the released Zensical, Graphify, design, managed service, proposal, provenance and verification components. Preserved the existing repository and reader routes. The deployment paths, source corpus, colours and companion projects remain project-owned. Excluded upstream wiki content, deployment and maintainer-only registry.
+- Installed the frozen dependency graphs with Health CUI package identity. Checked Node 24.22.3, npm 11.21.3, CPython 3.12.16 and uv 0.13.8. The root npm and Python audits returned no known issues. These results concern the new primary renderer only.
+- The legacy preview remains online during preparation. Full qualification requires the new renderer, live service, browser and provenance checks.
