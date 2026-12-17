@@ -12,6 +12,21 @@ Read the [programme overview](overview/health-cui-overview.md) for the history. 
 - [Archived guidance](concepts/design-guidance.md) and [three documented React controls](mappings/clinical-cui-react.md).
 - [Toolkit controls](concepts/toolkit-controls.md) and [modern equivalents](modern-equivalents/README.md).
 
+## From evidence to readers
+
+This wiki keeps a single set of Markdown pages. The reading views and graph use the same links and source records.
+
+```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 40}}}%%
+flowchart TD
+    accTitle: Health CUI evidence flow
+    accDescr: Original sources inform the maintained Markdown. The reader wiki, agent guide and graph draw on the same pages.
+    A[Original sources] --> B[Health CUI Markdown]
+    B --> C[Human]
+    B --> D[Agent]
+    B --> E[Graph]
+```
+
 ## Check the evidence
 
 - Trace a claim through the [evidence matrix](evidence-matrix.md) to the [source register](sources.md).

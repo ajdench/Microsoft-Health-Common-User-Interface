@@ -1,0 +1,379 @@
+[project]
+site_name = "Health CUI"
+site_description = "Microsoft Health Common User Interface guidance, archival evidence and modern design comparisons."
+site_url = "http://127.0.0.1:8247/"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["assets/graph.css", "assets/content.css", "assets/layout-width.css", "assets/theme.css", "assets/health-cui.css"]
+extra_javascript = ["assets/vendor/mermaid.min.js", "assets/mermaid-adapter.js", "assets/wiki.js", "assets/layout-width.js"]
+nav = [
+  {"Start here" = "index.md"},
+  {"Read the evidence" = [
+    {"Knowledge bundle" = "wiki/index.md"},
+    "wiki/evidence-matrix.md",
+    "wiki/sources.md",
+    "wiki/validation-queue.md"
+  ]},
+  {"Knowledge graph" = [
+    "graph/index.md",
+    "graph/two-dimensional.md",
+    "graph/three-dimensional.md"
+  ]},
+  {"Health CUI" = [
+    {"Overview" = [
+      "wiki/overview/adoption-retirement-and-afterlife.md",
+      "wiki/overview/archive-limits-and-dead-ends.md",
+      "wiki/overview/health-cui-overview.md",
+      "wiki/overview/history-and-context.md",
+      "wiki/overview/research-scope-status.md",
+      "wiki/overview/viewable-ui-examples.md"
+    ]},
+    {"Chronology" = [
+      "wiki/chronology/health-cui-chronology.md"
+    ]},
+    {"Concepts" = [
+      "wiki/concepts/design-guidance.md",
+      "wiki/concepts/patient-safety.md",
+      "wiki/concepts/toolkit-controls.md",
+      "wiki/concepts/user-centred-design.md"
+    ]},
+    {"Guidance domains" = [
+      "wiki/guidance-domains/alerts-and-decision-support.md",
+      "wiki/guidance-domains/layout-navigation.md",
+      "wiki/guidance-domains/medication.md",
+      "wiki/guidance-domains/patient-identification.md"
+    ]},
+    {"Controls" = [
+      "wiki/controls/toolkit-control-inventory.md"
+    ]},
+    {"Rules and workflows" = [
+      "wiki/entities/alert-review-and-decision-support-workflow.md",
+      "wiki/entities/alerting-and-decision-support-patterns.md",
+      "wiki/entities/alerting-checklist.md",
+      "wiki/entities/clinical-data-manipulation-patterns.md",
+      "wiki/entities/clinical-data-review-workflow.md",
+      "wiki/entities/clinical-data-state-rules.md",
+      "wiki/entities/clinical-table-state-checklist.md",
+      "wiki/entities/decision-support-rules.md",
+      "wiki/entities/formal-cui-standards-family.md",
+      "wiki/entities/medication-and-prescribing-rules.md",
+      "wiki/entities/medication-line-checklist.md",
+      "wiki/entities/medication-patterns.md",
+      "wiki/entities/medication-review-and-prescribing-workflow.md",
+      "wiki/entities/patient-banner-checklist.md",
+      "wiki/entities/patient-context-patterns.md",
+      "wiki/entities/patient-context-rules.md",
+      "wiki/entities/single-patient-record-workflow.md",
+      "wiki/entities/standards-to-guidance-crosswalk.md",
+      "wiki/entities/supplier-adoption-evidence-matrix.md"
+    ]}
+  ]},
+  {"Modern applications" = [
+    {"Mappings" = [
+      "wiki/mappings/clinical-cui-react.md",
+      "wiki/mappings/current-relevance-matrix.md",
+      "wiki/mappings/health-cui-to-component-contracts.md",
+      "wiki/mappings/health-cui-to-design-system-principles.md",
+      "wiki/mappings/health-cui-to-design-tokens.md",
+      "wiki/mappings/health-cui-to-governance-rules.md",
+      "wiki/mappings/health-cui-to-modern-web-ui.md",
+      "wiki/mappings/health-cui-to-page-templates.md",
+      "wiki/mappings/health-cui-to-react-radix-shadcn.md"
+    ]},
+    {"Modern equivalents" = [
+      "wiki/modern-equivalents/index.md",
+      "wiki/modern-equivalents/interoperability-and-clinical-workflow-standards.md",
+      "wiki/modern-equivalents/modern-equivalence-matrix.md",
+      "wiki/modern-equivalents/nhs-design-systems-and-clinical-safety.md",
+      "wiki/modern-equivalents/open-clinical-ui-systems.md"
+    ]},
+    {"Companion web app" = [
+      "wiki/companion-web-app-stack/index.md",
+      "wiki/companion-web-app-stack/design-md-ui-standard.md",
+      "wiki/companion-web-app-stack/ehr-prototype-spacing-governance.md",
+      "wiki/companion-web-app-stack/ehr-shadcn-v2-prototype.md",
+      "wiki/companion-web-app-stack/ehr-ui-stack-adr.md",
+      "wiki/companion-web-app-stack/inline-clinical-coding-for-consultations.md",
+      "wiki/companion-web-app-stack/offline-first-pwa-stack-recommendation.md",
+      "wiki/companion-web-app-stack/prototype-vertical-slice-spec.md"
+    ]}
+  ]},
+  {"Source material" = [
+    {"Source notes" = [
+      "wiki/source-notes/bundled-design-guidance-corpus.md",
+      "wiki/source-notes/civica-care-records-cui-reference.md",
+      "wiki/source-notes/clinical-cui.md",
+      "wiki/source-notes/codeplex-archive-mscui.md",
+      "wiki/source-notes/cui-caps-compliance-artefacts.md",
+      "wiki/source-notes/cui-distribution-mechanism-user-guide.md",
+      "wiki/source-notes/cui-isb-archive-2015.md",
+      "wiki/source-notes/cui-programme-site-archive-2012.md",
+      "wiki/source-notes/design-guidance-exploration-decision-support.md",
+      "wiki/source-notes/design-guidance-filtering-sorting-and-grouping.md",
+      "wiki/source-notes/design-guidance-medication-line.md",
+      "wiki/source-notes/design-guidance-patient-banner.md",
+      "wiki/source-notes/design-guidance-search-and-prescribe.md",
+      "wiki/source-notes/design-md-format-specification.md",
+      "wiki/source-notes/digital-health-cui-launch-2007.md",
+      "wiki/source-notes/emis-careworks-and-ilink-2009.md",
+      "wiki/source-notes/emis-commitment-2007.md",
+      "wiki/source-notes/hci-modelling-cui-and-nhs-design-system-2024.md",
+      "wiki/source-notes/indra-valencia-abucasis-2012.md",
+      "wiki/source-notes/isb-1500-1508-archive-branch.md",
+      "wiki/source-notes/microsoft-health-cui-launch-2007.md",
+      "wiki/source-notes/microsoft-health-cui-v1-3-2008.md",
+      "wiki/source-notes/modern-equivalents-source-set-2026.md",
+      "wiki/source-notes/nhs-archived-user-interface-guidance-2016.md",
+      "wiki/source-notes/nhs-cui-restoration.md",
+      "wiki/source-notes/nhs-cui-restored-guidance.md",
+      "wiki/source-notes/nhs-digital-cui-deprecation-notice-2019.md",
+      "wiki/source-notes/nhs-digital-withdrawal-blog-2019.md",
+      "wiki/source-notes/nhs-follow-on-cui-references-2015.md",
+      "wiki/source-notes/nhs-standards-directory-common-user-interface-standards.md",
+      "wiki/source-notes/patient-journey-demonstrator-2008.md",
+      "wiki/source-notes/showcase-and-demonstrators-remnants.md",
+      "wiki/source-notes/system-c-medway-sigma-cui-adoption.md",
+      "wiki/source-notes/toolkit-mirror-mscui.md"
+    ]},
+    {"Inventories" = [
+      "derived/inventories/archive-support-inventory.md",
+      "derived/inventories/cui-repository-comparison.md",
+      "derived/inventories/guidance-document-inventory.md",
+      "derived/inventories/patident-zip-inventory.md",
+      "derived/inventories/reference-context-inventory.md",
+      "derived/inventories/source-inventory.md",
+      "derived/inventories/toolkit-file-inventory.md"
+    ]},
+    {"NHS editions" = [
+      "derived/normalized-markdown/nhs-cui-restored/abbracs.md",
+      "derived/normalized-markdown/nhs-cui-restored/abbracsfree.md",
+      "derived/normalized-markdown/nhs-cui-restored/alertsymbdes.md",
+      "derived/normalized-markdown/nhs-cui-restored/clinicalnoting.md",
+      "derived/normalized-markdown/nhs-cui-restored/decsupport.md",
+      "derived/normalized-markdown/nhs-cui-restored/dispgraphs.md",
+      "derived/normalized-markdown/nhs-cui-restored/displaystandards.md",
+      "derived/normalized-markdown/nhs-cui-restored/drugadmin.md",
+      "derived/normalized-markdown/nhs-cui-restored/filtering.md",
+      "derived/normalized-markdown/nhs-cui-restored/iconssymb.md",
+      "derived/normalized-markdown/nhs-cui-restored/medline.md",
+      "derived/normalized-markdown/nhs-cui-restored/medlist.md",
+      "derived/normalized-markdown/nhs-cui-restored/recdrugrisk.md",
+      "derived/normalized-markdown/nhs-cui-restored/searchpres.md",
+      "derived/normalized-markdown/nhs-cui-restored/termelab.md",
+      "derived/normalized-markdown/nhs-cui-restored/termmatching.md",
+      "derived/normalized-markdown/nhs-cui-restored/timelineview.md",
+      "derived/normalized-markdown/nhs-cui-restored/usingtemplates.md"
+    ]},
+    {"Toolkit guidance" = [
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-address-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-calendar-date-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-date-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-free-text-date-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-medication-line-basics.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-medication-line-details.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-non-uk-address-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-banner-default-view.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-banner-expanded.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-banner-for-deceased-patients.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-banner-format.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-identification-number-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-name-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-patient-name-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-sex-and-current-gender-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-sex-and-current-gender-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-telephone-number-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-time-display.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-time-input-duration.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-time-input.md",
+      "derived/normalized-markdown/design-guidance/crib-sheet-for-uk-address-input.md",
+      "derived/normalized-markdown/design-guidance/design-groundwork-exploration-display-of-clinical-statements.md",
+      "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md",
+      "derived/normalized-markdown/design-guidance/design-groundwork-exploration-truncation-of-clinical-terms.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-accessibility-checklist.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-accessibility-principles.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-address-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-date-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-displaying-adverse-drug-reaction-risks.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-email-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-exploration-abbreviations-and-acronyms-in-free-text.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-exploration-abbreviations-and-acronyms.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-exploration-alert-symbol-design.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-exploration-icons-and-symbology.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-find-a-patient.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-medication-line.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-medications-list.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-medications-views.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-micro-patient-banner.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-patient-identification-number-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-patient-name-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-recording-adverse-drug-reaction-risks.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-sex-and-current-gender-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-telephone-number-input-and-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-terminology-display-standards-for-coded-information.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-terminology-elaboration.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-time-display.md",
+      "derived/normalized-markdown/design-guidance/design-guidance-timeline-view.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-addressqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-carepathways.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-cuidesignguide.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-datetimedispqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-datetimeqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-disambig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-handoverintro.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-handpresintro.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-inputdisplayqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-keyshorts.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-medlineqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-medlistqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-notinggraphics.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-patnamedispqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-sexqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-teleqig.md",
+      "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-termpostcoord.md"
+    ]},
+    {"Archive support" = [
+      "derived/normalized-markdown/archive-support/2012-cui-home.md",
+      "derived/normalized-markdown/archive-support/2012-cui-register.md",
+      "derived/normalized-markdown/archive-support/cuicompliance-checklist.md",
+      "derived/normalized-markdown/archive-support/cuicompliance-pack.md",
+      "derived/normalized-markdown/archive-support/cuifullapproach.md",
+      "derived/normalized-markdown/archive-support/cuifullsafetycase.md",
+      "derived/normalized-markdown/archive-support/cuifullsubmission.md",
+      "derived/normalized-markdown/archive-support/decsupportsumm-strings.md",
+      "derived/normalized-markdown/archive-support/forgot-password.md",
+      "derived/normalized-markdown/archive-support/isb-132-address-input-and-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-132-address-input-and-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-132-address-input-and-display.md",
+      "derived/normalized-markdown/archive-support/isb-133-date-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-133-date-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-133-date-display.md",
+      "derived/normalized-markdown/archive-support/isb-134-sex-and-current-gender-input-and-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-134-sex-and-current-gender-input-and-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-134-sex-and-current-gender-input-and-display.md",
+      "derived/normalized-markdown/archive-support/isb-135-nhs-number-input-and-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-135-nhs-number-input-and-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-135-nhs-number-input-and-display.md",
+      "derived/normalized-markdown/archive-support/isb-136-patient-banner-docs.md",
+      "derived/normalized-markdown/archive-support/isb-136-patient-banner-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-136-patient-banner.md",
+      "derived/normalized-markdown/archive-support/isb-137-patient-name-input-and-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-137-patient-name-input-and-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-137-patient-name-input-and-display.md",
+      "derived/normalized-markdown/archive-support/isb-138-telephone-number-input-and-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-138-telephone-number-input-and-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-138-telephone-number-input-and-display.md",
+      "derived/normalized-markdown/archive-support/isb-139-time-display-docs.md",
+      "derived/normalized-markdown/archive-support/isb-139-time-display-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-139-time-display.md",
+      "derived/normalized-markdown/archive-support/isb-141-date-and-time-input-docs.md",
+      "derived/normalized-markdown/archive-support/isb-141-date-and-time-input-dscn.md",
+      "derived/normalized-markdown/archive-support/isb-141-date-and-time-input.md",
+      "derived/normalized-markdown/archive-support/nhs-cui-distribution-mechanism-user-guide.md",
+      "derived/normalized-markdown/archive-support/privacy.md",
+      "derived/normalized-markdown/archive-support/sign-in-help.md"
+    ]},
+    {"Reference context" = [
+      "derived/normalized-markdown/reference-context/civica-care-records-product-page.md",
+      "derived/normalized-markdown/reference-context/codeplexarchive-mscui-license.md",
+      "derived/normalized-markdown/reference-context/codeplexarchive-mscui-releases.md",
+      "derived/normalized-markdown/reference-context/codeplexarchive-mscui-tree.md",
+      "derived/normalized-markdown/reference-context/codeplexarchive-mscui.md",
+      "derived/normalized-markdown/reference-context/digitalhealth-aintree-system-c-2009.md",
+      "derived/normalized-markdown/reference-context/digitalhealth-emis-commits-to-cui-2007.md",
+      "derived/normalized-markdown/reference-context/digitalhealth-microsoft-launches-cui-internationally-2007.md",
+      "derived/normalized-markdown/reference-context/digitalhealth-microsoft-recognises-emis-careworks-2009.md",
+      "derived/normalized-markdown/reference-context/epaccs-recommended-it-system-requirements-v1-5.md",
+      "derived/normalized-markdown/reference-context/govloop-patient-journey-showcases-tweet-2010.md",
+      "derived/normalized-markdown/reference-context/indra-valencia-abucasis-2012.md",
+      "derived/normalized-markdown/reference-context/investegate-system-c-final-results-2008.md",
+      "derived/normalized-markdown/reference-context/palliative-care-co-ordination-core-content-requirements-specification.md",
+      "derived/normalized-markdown/reference-context/portico-microsoft-health-patient-journey-demonstrator-2008.md",
+      "derived/normalized-markdown/reference-context/pubmed-hci-modelling-digital-health-technologies.md",
+      "derived/normalized-markdown/reference-context/pubmed-microsoft-health-patient-journey-demonstrator.md",
+      "derived/normalized-markdown/reference-context/telerik-pjd-primarycare-reference-2010.md"
+    ]},
+    {"Metadata" = [
+      "raw/metadata/clinical-cui.md",
+      "raw/metadata/cui-programme-distribution-archive.md",
+      "raw/metadata/design-guidance-bundled-from-toolkit.md",
+      "raw/metadata/design-md-format-specification.md",
+      "raw/metadata/isb-1500-1508-archive-branch.md",
+      "raw/metadata/microsoft-source-2007-health-cui-launch.md",
+      "raw/metadata/microsoft-source-2008-health-cui-v1-3.md",
+      "raw/metadata/modern-equivalents-source-set-2026.md",
+      "raw/metadata/nhs-archived-guidance-2016.md",
+      "raw/metadata/nhs-archived-reference-pages.md",
+      "raw/metadata/nhs-cui-restoration.md",
+      "raw/metadata/nhs-cui-restored-guidance.md",
+      "raw/metadata/nhs-digital-isb-1500-1508-common-user-interface.md",
+      "raw/metadata/nhs-digital-withdrawal-blog.md",
+      "raw/metadata/nhs-standards-common-user-interface-standards.md",
+      "raw/metadata/secondary-adoption-and-afterlife-sources.md",
+      "raw/metadata/toolkit-mscui.md"
+    ]},
+    {"Manifests" = [
+      "raw/manifests/cui-repository-comparison.md",
+      "raw/manifests/design-guidance-manifest.md"
+    ]}
+  ]},
+  {"LLM Wiki" = [
+    "wiki/llm-wiki.md",
+    "agents.md",
+    "llm-wiki/standard-proposals.md"
+  ]},
+  {"Maintenance" = [
+    {"Repository guide" = "readme.md"},
+    "AUTHORING.md",
+    "SOURCE_POLICY.md",
+    "SECURITY.md",
+    "config/migration.md",
+    "log.md"
+  ]}
+]
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+footnotes = {}
+source_citations = { register_file = "wiki/sources.md" }
+tables = {}
+health_cui_tables = {}
+def_list = {}
+md_in_html = {}
+"pymdownx.tabbed" = { alternate_style = true }
+"pymdownx.tasklist" = { custom_checkbox = true }
+"pymdownx.details" = {}
+
+[[project.markdown_extensions."pymdownx.superfences".custom_fences]]
+name = "mermaid"
+class = "mermaid"
+format = "pymdownx.superfences.fence_code_format"
+
+[project.theme]
+custom_dir = "overrides"
+font = false
+features = ["navigation.instant", "navigation.top", "search.highlight"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"

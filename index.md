@@ -4,6 +4,8 @@ Start with the [programme overview](wiki/overview/health-cui-overview.md). Micro
 
 ## Read the evidence
 
+- [Explore the knowledge graph](zensical/graph/index.md) to see which guidance pages and sources connect.
+
 - [Compare three React controls](wiki/mappings/clinical-cui-react.md) with the historical patient banner, medication line and decision support guides.
 - [Find an NHS edition](derived/inventories/cui-repository-comparison.md) or check how the [restoration](wiki/source-notes/nhs-cui-restoration.md) relates to [Clinical CUI](wiki/source-notes/clinical-cui.md).
 - [Trace a claim](wiki/evidence-matrix.md) to the [source register](wiki/sources.md) and see [what remains uncertain](wiki/validation-queue.md).

@@ -1,0 +1,14 @@
+# Health CUI
+
+> Historical evidence and modern design comparisons for the Microsoft Health Common User Interface programme. Clinical applicability requires separate review.
+
+## Read first
+
+- [Human index](index.md)
+- [Agent guide](wiki/llm-wiki/index.md)
+- [OKF bundle overview](wiki/index.md)
+- [Source register](wiki/sources/index.md)
+- [Evidence matrix](wiki/evidence-matrix/index.md)
+- [Validation queue](wiki/validation-queue/index.md)
+- [Current priority](wiki/overview/research-scope-status/index.md)
+- [Graph and interpretation limits](graph/index.md)

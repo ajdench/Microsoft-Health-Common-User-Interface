@@ -1533,3 +1533,10 @@
 - Adapted the released launchd, response, provenance, Jujutsu phase and proposal controls to Health CUI. The 57 local fixtures passed. Registered the project under health-cui-wiki on 127.0.0.1 port 8247 after checking and stopping the temporary server created for this project. The LaunchAgent reports registered, installed, loaded and healthy with its own marker.
 - A first strict Zensical build rendered 284 Markdown routes. The native bundle passed its checksum check and all 68 numeric citations matched the 15 citation-bearing pages and the original source rows. The first lifecycle test run required a Git-backed verifier. Replaced the archive-only verifier context with the same immutable Git tag, then reran all seven selected lifecycle and report cases successfully.
 - The production graph and visual browser checks remain in progress. The profile declaration is a migration candidate pending final proof.
+
+## 2026-12-17 17:00 UTC — Converted the reading site and graph
+
+- Migrated the Markdown projection, evidence table semantics, citation extension and reader paths to Zensical 0.1.3. Kept the theme blue, made Wide the fresh desktop default and added local Mermaid, the operating guide, Markdown alternates and a graph from the typed pages and source rows.
+- The second strict build emitted 284 articles plus the error page. The native Zensical bundle checksum matched the qualified release. Both engines passed search, navigation and citation checks on the desktop and phone. The 2D and 3D maps derive from the same 193 records and 754 links. The graph input and browser fixtures cover missing views and invalid source relationships.
+- The first rebuild cleared the served directory during rendering. Local builds now target site-local/ first and update site/ only after strict compilation, runtime inspection and Markdown generation. The existing managed preview continues to own port 8247.
+- Kept the GitHub Pages wiki at the original mkdocs_wiki/ path for bookmarks. The independent bundle now builds into output/pages/. No deployment was performed. Remaining work includes final build qualification, visual fixtures and the production receipt.

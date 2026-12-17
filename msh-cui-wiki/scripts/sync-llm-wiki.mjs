@@ -310,6 +310,11 @@ async function rewriteMarkdownLinks(content, sourceRelativePath, linkedArtifacts
         wrappedInAngles = true;
       }
 
+      // The graph lives on the primary site, including when the alternate is built in a subpath.
+      if (rewrittenTarget === 'zensical/graph/index.md') {
+        rewrittenTarget = astroBasePath === '/' ? 'http://127.0.0.1:8247/graph/'
+          : astroBasePath.replace(/starlight_wiki\/$/, 'mkdocs_wiki/graph/');
+      }
       if (!isExternalTarget(rewrittenTarget) && !rewrittenTarget.startsWith('/') && !rewrittenTarget.startsWith('#')) {
         const { pathPart, suffix: targetSuffix } = splitLinkTarget(rewrittenTarget);
         const resolvedTarget = toRepoRelativePath(sourceRelativePath, pathPart);

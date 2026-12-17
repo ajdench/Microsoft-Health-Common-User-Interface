@@ -3,21 +3,40 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SITE_DIR="${1:-$ROOT_DIR/site}"
-PYTHON_BIN="${PYTHON_BIN:-python3}"
+cd "$ROOT_DIR"
+SITE_DIR="$ROOT_DIR/output/pages"
+if [[ $# -gt 0 && "$1" != "output/pages" && "$1" != "$SITE_DIR" ]]; then
+  echo "Use output/pages for the Pages bundle. The local preview owns site/." >&2
+  exit 2
+fi
 
 PAGES_SITE_ORIGIN="${PAGES_SITE_ORIGIN:-https://ajdench.github.io}"
 REPO_BASE_PATH="${REPO_BASE_PATH:-/Microsoft-Health-Common-User-Interface/}"
-MKDOCS_BASE_PATH="${MKDOCS_BASE_PATH:-${REPO_BASE_PATH}mkdocs_wiki/}"
+# Existing bookmarks and Pages links retain their original path.
+WIKI_BASE_PATH="${MKDOCS_BASE_PATH:-${REPO_BASE_PATH}mkdocs_wiki/}"
 STARLIGHT_BASE_PATH="${STARLIGHT_BASE_PATH:-${REPO_BASE_PATH}starlight_wiki/}"
 DEMO_BASE_PATH="${DEMO_BASE_PATH:-${REPO_BASE_PATH}demo/}"
 
-rm -rf "$SITE_DIR"
+if [[ -L output || -L "$SITE_DIR" ]]; then
+  echo "Refusing to replace a symlinked Pages directory." >&2
+  exit 1
+fi
+rm -rf -- "$SITE_DIR"
 mkdir -p "$SITE_DIR"
 
-"$PYTHON_BIN" "$ROOT_DIR/scripts/sync_mkdocs_material.py"
-MKDOCS_SITE_URL="${PAGES_SITE_ORIGIN}${MKDOCS_BASE_PATH}" \
-  mkdocs build --strict --config-file "$ROOT_DIR/mkdocs.yml" --site-dir "$SITE_DIR/mkdocs_wiki"
+npm run check:toolchain
+npm run sync
+npm run prepare:runtime
+npm run prepare:appearance
+npm run graph:update
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=scripts uv run --frozen python \
+  scripts/build_zensical_pages.py "${PAGES_SITE_ORIGIN%/}${WIKI_BASE_PATH}"
+node --input-type=module <<'JS'
+import { checkZensicalRuntime } from './scripts/check-zensical-runtime.mjs';
+import { publishLlms } from './scripts/publish-llms.mjs';
+console.log(checkZensicalRuntime('output/pages/mkdocs_wiki'));
+publishLlms(process.cwd(), {siteDirectory: 'output/pages/mkdocs_wiki'});
+JS
 
 (
   cd "$ROOT_DIR/msh-cui-wiki"
@@ -108,12 +127,12 @@ cat > "$SITE_DIR/index.html" <<HTML
   <body>
     <main>
       <h1>Microsoft Health Common User Interface</h1>
-      <p>Published surfaces for the repo. The canonical corpus stays in markdown and metadata in the repository; these routes are presentation layers over that material.</p>
+      <p>Explore the archived design guidance, trace its sources or try the consultation prototype.</p>
       <div class="grid">
-        <a class="card" href="${MKDOCS_BASE_PATH}">
+        <a class="card" href="${WIKI_BASE_PATH}">
           <span class="eyebrow">Preferred wiki</span>
-          <span class="title">Material for MkDocs</span>
-          <span>Published at <code>${MKDOCS_BASE_PATH}</code></span>
+          <span class="title">Health CUI on Zensical</span>
+          <span>Search the guidance and explore the knowledge graph.</span>
         </a>
         <a class="card" href="${STARLIGHT_BASE_PATH}">
           <span class="eyebrow">Alternate wiki</span>

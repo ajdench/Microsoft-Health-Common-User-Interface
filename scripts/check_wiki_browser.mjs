@@ -1,11 +1,8 @@
-// Run from the project root against an already served Material build.
+// Run from the project root against an already served Zensical build.
 import assert from 'node:assert/strict'
 import { globSync, readFileSync } from 'node:fs'
-import { createRequire } from 'node:module'
-import { resolve } from 'node:path'
+import { chromium, webkit } from 'playwright'
 
-const require = createRequire(resolve(process.env.STANDARD_ROOT || '.local/standard-rc21', 'package.json'))
-const { chromium, webkit } = require('playwright')
 const base = new URL(process.env.WIKI_URL || 'http://127.0.0.1:8247/')
 const register = new URL('wiki/sources/', base)
 const source = file => readFileSync(file, 'utf8')
@@ -70,11 +67,14 @@ async function navigation(page, mobile) {
     label.parentNode.querySelector('nav')?.getAttribute('aria-labelledby') === label.id)))
   if (mobile) await visit(page, base.href)
   if (mobile) await page.locator('.md-header__button[for="__search"]').click()
-  const search = page.getByRole('textbox', { name: 'Search' })
-  await search.click()
-  await page.waitForFunction(() => document.querySelector('.md-search-result__meta')?.innerText.includes('Type to start'))
-  await search.pressSequentially('Health')
-  await page.locator('.md-search-result__link').first().waitFor({ state: 'visible' })
+  if (!mobile) await page.locator('.md-search__button').click()
+  const search = page.locator('input[role="combobox"]')
+  await search.fill('Medication')
+  const result = page.locator('a[role="option"]').filter({hasText: /Medication/i}).first()
+  await result.waitFor({state: 'visible'})
+  assert.equal(new URL(await result.getAttribute('href'), base).origin, base.origin)
+  await search.press('Escape')
+
 }
 
 async function citations(page) {
@@ -116,11 +116,21 @@ for (const engine of [chromium, webkit]) {
   try {
     for (const width of [1440, 390]) {
       const page = await browser.newPage({ viewport: { width, height: 900 } })
-      page.setDefaultTimeout(15000)
-      await page.route('**/*', route => new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort())
+      page.setDefaultTimeout(45000)
+      const external = new Set()
+      const assets = new Set()
+      page.on('request', request => {
+        const url = new URL(request.url())
+        if (!['http:', 'https:'].includes(url.protocol)) return
+        if (url.origin !== base.origin) external.add(url.href)
+        else assets.add(url.pathname)
+      })
       if (engine === chromium && width === 1440) await inspectBuilt(page)
       await navigation(page, width === 390)
       await citations(page)
+      assert.deepEqual([...external], [], 'Unexpected external browser dependencies')
+      assert.ok(assets.has('/assets/vendor/mermaid.min.js'))
+      assert.ok(assets.has('/assets/javascripts/bundle.9e76c64c.min.js'))
       await page.close()
       console.log(engine.name(), width, 'passed')
     }

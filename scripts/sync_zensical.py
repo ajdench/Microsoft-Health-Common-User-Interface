@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Material for MkDocs source tree from the canonical wiki corpus."""
+"""Generate the Zensical source tree from the canonical wiki corpus."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote, unquote
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DOCS_ROOT = REPO_ROOT / "mkdocs-material" / "docs"
+DOCS_ROOT = REPO_ROOT / "docs"
 LINKED_REPO_ROOT = "linked-repo"
 
 ROOT_MARKDOWN_FILES = ["index.md", "README.md", "AGENTS.md", "log.md", "AUTHORING.md", "SECURITY.md", "SOURCE_POLICY.md", "config/migration.md"]
@@ -20,6 +20,8 @@ JSON_DIRS = ["raw/metadata", "raw/manifests"]
 ROOT_DOC_OVERRIDES = {
     "README.md": "readme.md",
     "AGENTS.md": "agents.md",
+    "wiki/modern-equivalents/README.md": "wiki/modern-equivalents/index.md",
+    "wiki/companion-web-app-stack/README.md": "wiki/companion-web-app-stack/index.md",
 }
 
 VIEWABLE_UI_ASSETS = {
@@ -77,6 +79,8 @@ MIRRORED_JSON = json_sources()
 
 
 def target_doc_for_source(repo_relative_path: str) -> str | None:
+    if repo_relative_path.startswith("zensical/"):
+        return repo_relative_path.removeprefix("zensical/")
     if repo_relative_path in ROOT_DOC_OVERRIDES:
         return ROOT_DOC_OVERRIDES[repo_relative_path]
     if repo_relative_path in MIRRORED_MARKDOWN:
@@ -93,13 +97,10 @@ def relative_href(source_doc_relative_path: str, target_doc_relative_path: str, 
 
 
 def copy_linked_artifact(source_path: Path, repo_relative_path: str) -> str:
+    if not source_path.resolve().is_relative_to(REPO_ROOT.resolve()) or not repo_relative_path.startswith(("raw/sources/", "prototypes/", "derived/")):
+        raise ValueError(f"Unexpected linked file {repo_relative_path}")
     if source_path.is_dir():
-        target_relative_path = f"{LINKED_REPO_ROOT}/{repo_relative_path}"
-        target_path = DOCS_ROOT / target_relative_path
-        if target_path.exists():
-            shutil.rmtree(target_path)
-        shutil.copytree(source_path, target_path)
-        return target_relative_path
+        raise ValueError(f"Archive directories cannot be published as assets: {repo_relative_path}")
 
     target_relative_path = f"{LINKED_REPO_ROOT}/{repo_relative_path}"
     if source_path.suffix.lower() == ".md":
@@ -154,20 +155,6 @@ def rewrite_target(raw_target: str, source_repo_relative_path: str, source_doc_r
     return raw_target
 
 
-CITATION = re.compile(r"\[SRC-(\d{3,})\]\(((?:\.\./)*(?:wiki/)?sources\.md#src-\1)\)")
-
-
-def render_citations(line: str) -> str:
-    """Emit ordinary MkDocs links so the builder resolves each relative fragment."""
-    def superscript(match: re.Match[str]) -> str:
-        number, target = match.groups()
-        return f'<sup>[{number}]({target}){{ aria-label="Source SRC-{number}" }}</sup>'
-
-    parts = re.split(r"(`+[^`]*`+|<!--.*?-->)", line)
-    return "".join(part if i % 2 else CITATION.sub(superscript, part)
-                   for i, part in enumerate(parts))
-
-
 def rewrite_markdown_links(content: str, source_repo_relative_path: str, source_doc_relative_path: str) -> str:
     rewritten_lines: list[str] = []
     in_fence = False
@@ -187,8 +174,6 @@ def rewrite_markdown_links(content: str, source_repo_relative_path: str, source_
             return f"{prefix}{rewrite_target(raw_target, source_repo_relative_path, source_doc_relative_path)}{suffix}"
 
         rewritten = LINK_PATTERN.sub(replace, line)
-        if source_repo_relative_path == "index.md" or source_repo_relative_path.startswith("wiki/"):
-            rewritten = render_citations(rewritten)
         rewritten_lines.append(rewritten)
 
     trailing_newline = "\n" if content.endswith("\n") else ""
@@ -257,9 +242,15 @@ def copy_viewable_ui_assets() -> None:
 
 
 def sync() -> None:
-    if DOCS_ROOT.exists():
-        shutil.rmtree(DOCS_ROOT)
-    DOCS_ROOT.mkdir(parents=True)
+    if DOCS_ROOT.is_symlink():
+        raise ValueError("Refusing to replace a symlinked projection")
+    DOCS_ROOT.mkdir(parents=True, exist_ok=True)
+    # Restrict cleanup to the generated folders owned by this projection.
+    for name in ("wiki", "raw", "derived", "linked-repo", "llm-wiki", "graph", "assets"):
+        folder = DOCS_ROOT / name
+        if folder.exists():
+            shutil.rmtree(folder)
+    shutil.copytree(REPO_ROOT / "zensical", DOCS_ROOT, dirs_exist_ok=True)
 
     for file_name in ROOT_MARKDOWN_FILES:
         copy_markdown_file(REPO_ROOT / file_name)
@@ -279,12 +270,8 @@ def sync() -> None:
             copy_json_file(path)
 
     copy_viewable_ui_assets()
-    shutil.copy2(DOCS_ROOT.parent / "health_cui.css", DOCS_ROOT)
-
-    sync_meta = {"generated_from": as_posix(REPO_ROOT), "docs_root": as_posix(DOCS_ROOT)}
-    (DOCS_ROOT / ".sync-meta.json").write_text(f"{json.dumps(sync_meta, indent=2)}\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
     sync()
-    print(f"[sync-mkdocs-material] Generated {DOCS_ROOT}")
+    print(f"Prepared {len(MIRRORED_MARKDOWN)} Markdown and {len(MIRRORED_JSON)} JSON sources for Zensical.")
