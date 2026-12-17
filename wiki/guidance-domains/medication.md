@@ -1,8 +1,13 @@
+---
+type: Guidance domain
+title: "Medication"
+---
+
 # Medication
 
 ## Retrieved facts
 - The Medication Line guidance was motivated by medication incidents involving incorrect dose, incorrect strength or frequency, omitted medicine, and wrong medicine.
-- The guidance defines a standard attribute order for medication text and mandates the `DOSE` label before dose values.
+- The NHS edition marks the `DOSE` label (MEDi-007) and generic-before-brand order (MEDi-013) as mandatory. The wider field order (MEDi-051) is recommended. See [Medication Line in React](../mappings/clinical-cui-react.md#medication-line) for an example of why these priorities matter. [SRC-005](../sources.md#src-005)
 - The guidance also requires wrapping rather than truncating medication line information and separating one medication line from the next with visible white space.
 - The drug-administration guidance treats the administration view as part of a medications framework and requires the chart to accurately reflect medications that were current during the visible time window.
 

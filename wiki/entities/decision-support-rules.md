@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Decision Support Rules"
+---
+
 # Decision Support Rules
 
 <blockquote>

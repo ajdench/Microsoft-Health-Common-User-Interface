@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Clinical Data Review Workflow"
+---
+
 # Clinical Data Review Workflow
 
 <blockquote>

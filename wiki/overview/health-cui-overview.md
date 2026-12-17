@@ -1,3 +1,8 @@
+---
+type: Overview
+title: "Health CUI Overview"
+---
+
 # Health CUI Overview
 
 ## Retrieved facts
@@ -6,8 +11,13 @@
 - The localized corpus in this repo includes the toolkit source mirror plus 58 bundled guidance PDFs and crib sheets copied from the sample website inside that mirror.
 - NHS retrospective sources state that nine Common User Interface standards were published in 2010 and deprecated in 2019.
 
+## How to use this wiki
+
+Follow the [evidence matrix](../evidence-matrix.md) for dates and limits. For a design review, compare [three historical rules with their React interpretations](../mappings/clinical-cui-react.md). The [bundle index](../index.md) groups paths for readers and maintainers.
+
 ## What this repo now contains
 - Raw toolkit source under `raw/sources/toolkit/mscui`.
+- [Eighteen recovered NHS editions](../source-notes/nhs-cui-restored-guidance.md), with separate dates and file hashes.
 - Primary guidance PDFs and crib sheets under `raw/sources/design-guidance/`.
 - Archived NHS and ISB standards/compliance material under `raw/sources/references/nhs-archives/`.
 - Extracted text and normalized markdown in `derived/`.
@@ -17,6 +27,8 @@
 - Health CUI was not just a component library. It was a combined programme of design guidance, sample implementations, controls, roadmap communication, and patient-safety framing.
 - The historically strongest areas in the current corpus are patient context display, identification, medication presentation, clinician data entry, alerts/decision support, and table/list manipulation.
 - The corpus now also shows a meaningful afterlife: supplier uptake claims, demonstrators, later NHS requirements references, and recent research combining CUI with the NHS Design System.
+
+Read the [user-centred design account](../concepts/user-centred-design.md) alongside the [surviving examples](viewable-ui-examples.md). For the implementation choices made here, see the [companion web stack](../companion-web-app-stack/README.md).
 
 ## Modern reinterpretation
 - Health CUI is most useful today as a source of safety-sensitive interaction patterns for clinician-facing systems rather than as a ready-to-ship visual style.

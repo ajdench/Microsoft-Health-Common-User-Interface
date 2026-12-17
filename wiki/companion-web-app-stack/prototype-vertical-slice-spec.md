@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "Prototype Vertical Slice Spec"
+---
+
 # Prototype Vertical Slice Spec
 
 ## Status

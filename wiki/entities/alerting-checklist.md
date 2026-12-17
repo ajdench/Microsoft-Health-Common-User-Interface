@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Alerting Checklist"
+---
+
 # Alerting Checklist
 
 ## Use this when

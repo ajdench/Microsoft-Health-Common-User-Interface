@@ -1,3 +1,8 @@
+---
+type: Control inventory
+title: "Toolkit Control Inventory"
+---
+
 # Toolkit Control Inventory
 
 ## Retrieved control families

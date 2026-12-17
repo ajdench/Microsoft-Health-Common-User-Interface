@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Bundled MSCUI Design-Guidance Corpus"
+---
+
 # Source Note: Bundled MSCUI Design-Guidance Corpus
 
 ## Exact title

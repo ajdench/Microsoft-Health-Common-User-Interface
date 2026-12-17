@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Indra Valencia / ABUCASIS 2012"
+---
+
 # Source Note: Indra Valencia / ABUCASIS 2012
 
 ## Exact title

@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI To Page Templates"
+---
+
 # Health CUI To Page Templates
 
 <blockquote>

@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Design Guidance -- Filtering Sorting and Grouping"
+---
+
 # Source Note: Design Guidance -- Filtering Sorting and Grouping
 
 ## Exact title

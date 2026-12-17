@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Patient Banner Checklist"
+---
+
 # Patient Banner Checklist
 
 ## Use this when

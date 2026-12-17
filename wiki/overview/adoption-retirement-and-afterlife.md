@@ -1,3 +1,8 @@
+---
+type: Overview
+title: "Adoption, Retirement, and Afterlife"
+---
+
 # Adoption, Retirement, and Afterlife
 
 <blockquote>
@@ -43,6 +48,10 @@
 - It appears less successful as a permanently maintained, universally adopted national UI standard.
 - The patient banner and demographic-display standards had the strongest afterlife.
 - Medication, workflow, and navigation guidance are still conceptually rich, but their survival seems to be more indirect and interpretive than formally maintained.
+
+## Independent reuse observed in December 2026
+
+The [illustrated restoration](../source-notes/nhs-cui-restoration.md) supplied material to the [Clinical CUI implementation](../source-notes/clinical-cui.md). This is evidence of preservation and a new implementation effort. Neither project establishes NHS endorsement, clinical deployment or renewed standards status. [SRC-003](../sources.md#src-003) [SRC-004](../sources.md#src-004)
 
 ## Uncertainty
 - There is still not enough localized evidence to prove exact deployment depth across every supplier Microsoft named in 2007.

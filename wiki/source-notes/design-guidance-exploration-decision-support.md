@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Design Guidance Exploration -- Decision Support"
+---
+
 # Source Note: Design Guidance Exploration -- Decision Support
 
 ## Exact title

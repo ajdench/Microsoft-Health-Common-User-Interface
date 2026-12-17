@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Modern Equivalents Source Set 2026"
+---
+
 # Source Note: Modern Equivalents Source Set 2026
 
 ## Exact title

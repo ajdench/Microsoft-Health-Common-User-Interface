@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Design Guidance -- Search and Prescribe"
+---
+
 # Source Note: Design Guidance -- Search and Prescribe
 
 ## Exact title

@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: ISB 1500-1508 Archive Branch"
+---
+
 # Source Note: ISB 1500-1508 Archive Branch
 
 ## Exact title

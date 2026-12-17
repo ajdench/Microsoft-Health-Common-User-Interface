@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Microsoft Health CUI Launch Press Release"
+---
+
 # Source Note: Microsoft Health CUI Launch Press Release
 
 ## Exact title

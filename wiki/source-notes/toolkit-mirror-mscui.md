@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: `rbirkby/mscui` Toolkit Mirror"
+---
+
 # Source Note: `rbirkby/mscui` Toolkit Mirror
 
 ## Exact title

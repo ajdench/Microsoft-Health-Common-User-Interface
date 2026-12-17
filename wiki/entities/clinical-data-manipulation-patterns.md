@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Clinical Data Manipulation Patterns"
+---
+
 # Clinical Data Manipulation Patterns
 
 ## Retrieved source basis

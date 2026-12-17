@@ -1,4 +1,13 @@
-# Index
+# Microsoft Health Common User Interface
+
+Start with the [programme overview](wiki/overview/health-cui-overview.md). Microsoft and the NHS developed guidance and controls for clinical interfaces. The nine formal standards were deprecated in 2019. [SRC-033](wiki/sources.md#src-033)
+
+## Read the evidence
+
+- [Compare three React controls](wiki/mappings/clinical-cui-react.md) with the historical patient banner, medication line and decision support guides.
+- [Find an NHS edition](derived/inventories/cui-repository-comparison.md) or check how the [restoration](wiki/source-notes/nhs-cui-restoration.md) relates to [Clinical CUI](wiki/source-notes/clinical-cui.md).
+- [Trace a claim](wiki/evidence-matrix.md) to the [source register](wiki/sources.md) and see [what remains uncertain](wiki/validation-queue.md).
+- [Browse the portable knowledge bundle](wiki/index.md) or use the [agent guide](wiki/llm-wiki.md) to maintain it.
 
 ## Core
 - [README](README.md) — repository purpose and starter framing
@@ -81,6 +90,9 @@
 - [Current Relevance Matrix](wiki/mappings/current-relevance-matrix.md) — what to keep, reinterpret, or treat as historical only
 
 ## Source Notes
+- [NHS guidance editions](wiki/source-notes/nhs-cui-restored-guidance.md) — selection, attribution and edition differences
+- [NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md) — illustrated archive, duplicate downloads and quick guides
+- [Clinical CUI](wiki/source-notes/clinical-cui.md) — React library, source manifest and documentation limits
 - [Toolkit mirror](wiki/source-notes/toolkit-mirror-mscui.md) — local source-code mirror provenance
 - [Bundled design-guidance corpus](wiki/source-notes/bundled-design-guidance-corpus.md) — primary PDF corpus provenance
 - [Microsoft launch 2007](wiki/source-notes/microsoft-health-cui-launch-2007.md) — launch chronology

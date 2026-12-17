@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI to React / Radix / shadcn"
+---
+
 # Health CUI to React / Radix / shadcn
 
 ## Inferred mapping
@@ -24,3 +29,7 @@
 
 ## Caution
 - Radix and shadcn provide primitives, not clinical semantics. The Health CUI value is mainly in the domain rules that should sit above those primitives.
+
+## Compare with an implementation
+
+[Clinical CUI](clinical-cui-react.md) documents a patient banner, a medication line and a decision support indicator. Use these cases to test the assumptions above. The external package is separate from the local prototype.

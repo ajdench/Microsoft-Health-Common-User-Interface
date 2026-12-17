@@ -1,3 +1,8 @@
+---
+type: Guidance domain
+title: "Layout and Navigation"
+---
+
 # Layout and Navigation
 
 ## Retrieved facts

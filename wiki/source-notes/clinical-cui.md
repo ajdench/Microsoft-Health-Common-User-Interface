@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Clinical CUI for React"
+---
+
 # Clinical CUI for React
 
 Gabe Rijpma’s [Common User Interface](https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2) is an independent implementation. The package manifest identifies `@clinical-cui/react` version `0.2.0`. The [capture record](../../raw/metadata/clinical-cui.json) identifies the project files read on 17 December 2026 and their hashes under `raw/sources/references/clinical-cui/`.

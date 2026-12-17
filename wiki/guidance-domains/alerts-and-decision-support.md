@@ -1,7 +1,13 @@
+---
+type: Guidance domain
+title: "Alerts and Decision Support"
+---
+
 # Alerts and Decision Support
 
 ## Retrieved facts
-- The Decision Support exploration distinguishes informing from recommending and proposes that alert importance be expressed through a defined priority model.
+- The [2015 NHS edition](../../derived/normalized-markdown/nhs-cui-restored/decsupport.md#page-9) has “Baseline” on its cover. Section 2.1.1.5 still calls the overview initial guidance with low confidence. Compare the [React status indicator](../mappings/clinical-cui-react.md#decision-support-availability) with the source before attributing a behaviour to the programme. [SRC-005](../sources.md#src-005)
+- The 2008 Decision Support exploration distinguishes informing from recommending and proposes that alert importance be expressed through a defined priority model.
 - The document discusses two alert levels, grouped alert containers, pop-up summaries for new alerts, and different default expansion states for high-priority versus lower-priority alerts.
 - The alert-symbol exploration studies intensity and classification of alerts and notes that interruption should be minimized and carefully justified.
 - The adverse-drug-reaction guidance repeatedly warns that some recorded risks may not trigger automated decision-support alerts and recommends communicating that clearly.

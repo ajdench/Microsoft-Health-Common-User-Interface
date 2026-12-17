@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Patient Context Rules"
+---
+
 # Patient Context Rules
 
 <blockquote>
@@ -14,7 +19,7 @@
 | Source anchor | Historical rule | Why the historical source cared | Modern interpretation |
 | --- | --- | --- | --- |
 | `PAB-0073` | The patient banner must include `Zone 1`. | Core identity data had to stay persistently visible when a single patient record was open. | Keep a durable identity block visible across record views. |
-| `PAB-0017` | For a living patient, the banner additionally displays contact details. | Identification was treated as a cluster of cues, not a single identifier string. | Allow supporting context, but keep it secondary to core identity. |
+| `PAB-0017` | For a living patient, the banner additionally displays age and contact details. | Identification was treated as a cluster of cues, not a single identifier string. | Allow supporting context, but keep it secondary to core identity. |
 | `PAB-0018` and `PAB-0024` | For a deceased patient, show last known contact details, date of death, and age at death. | The UI had to make deceased-patient context hard to misread. | Include explicit deceased-state information close to primary identity. |
 | `PAB-0031` | Allergy propensity information may be shown in `Zone 2`. | The banner could carry high-salience supplementary risk information without displacing core identity. | Put cautionary context near the patient shell, but do not let it dominate identity confirmation. |
 | `PAB-0055` and `PAB-0056` | A deceased patient requires both color and pattern differentiation. | The source explicitly avoids relying on one visual cue alone. | Use redundant cues, not color alone, for high-risk patient-status states. |

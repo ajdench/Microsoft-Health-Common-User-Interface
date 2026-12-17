@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI to Modern Web UI"
+---
+
 # Health CUI to Modern Web UI
 
 ## Directly supported by historical sources

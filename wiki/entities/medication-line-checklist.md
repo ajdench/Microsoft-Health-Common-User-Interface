@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Medication Line Checklist"
+---
+
 # Medication Line Checklist
 
 ## Use this when

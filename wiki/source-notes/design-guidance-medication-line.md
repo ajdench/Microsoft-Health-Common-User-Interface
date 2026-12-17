@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Design Guidance -- Medication Line"
+---
+
 # Source Note: Design Guidance -- Medication Line
 
 ## Exact title

@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "Companion Web App Stack"
+---
+
 # Companion Web App Stack
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+type: Modern comparison
+title: "Modern Equivalents"
+---
+
 # Modern Equivalents
 
 ## Boundary of this area
@@ -18,6 +23,7 @@ Health CUI combined several things that are now usually separated:
 
 The closest modern parallels are distributed across:
 
+- [Clinical CUI for React](../mappings/clinical-cui-react.md) — a direct implementation comparison with the [illustrated restoration](../source-notes/nhs-cui-restoration.md)
 - [NHS Design Systems and Clinical Safety](nhs-design-systems-and-clinical-safety.md)
 - [Interoperability and Clinical Workflow Standards](interoperability-and-clinical-workflow-standards.md)
 - [Open Clinical UI Systems](open-clinical-ui-systems.md)

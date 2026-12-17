@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Patient Context Patterns"
+---
+
 # Patient Context Patterns
 
 ## Retrieved source basis

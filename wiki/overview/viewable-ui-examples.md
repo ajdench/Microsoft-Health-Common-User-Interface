@@ -1,3 +1,8 @@
+---
+type: Overview
+title: "Viewable UI Examples"
+---
+
 # Viewable UI Examples
 
 ## Retrieved facts
@@ -16,23 +21,23 @@
 ## Wiki UI preview gallery
 These mirrored previews are included so the Astro/Starlight wiki UI can show representative surviving artefacts directly on the page. The set below prefers actual UI-heavy examples over generic showcase thumbnails.
 
-![Medication preview example](/viewable-ui-examples/msp2190.png)
+![Medication preview example](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/DesignGuide/QuickGuides/SearchPrescribe/images/msp2190.png)
 
 Source file: `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/DesignGuide/QuickGuides/SearchPrescribe/images/msp2190.png`
 
-![Search and prescribe surface](/viewable-ui-examples/search-and-prescribe.jpg)
+![Search and prescribe surface](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/SearchAndPrescribe.jpg)
 
 Source file: `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/SearchAndPrescribe.jpg`
 
-![Patient banner example](/viewable-ui-examples/patient-banner.gif)
+![Patient banner example](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/images/PatientBanner.gif)
 
 Source file: `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/images/PatientBanner.gif`
 
-![Clinical graphing example](/viewable-ui-examples/graphing.gif)
+![Clinical graphing example](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/graphing.gif)
 
 Source file: `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/graphing.gif`
 
-![Single concept matching example](/viewable-ui-examples/single-concept-matching.jpg)
+![Single concept matching example](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/SingleConceptMatching.jpg)
 
 Source file: `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/Components/Images/SingleConceptMatching.jpg`
 

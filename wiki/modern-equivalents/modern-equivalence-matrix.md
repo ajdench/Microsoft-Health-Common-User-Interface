@@ -1,3 +1,8 @@
+---
+type: Modern comparison
+title: "Modern Equivalence Matrix"
+---
+
 # Modern Equivalence Matrix
 
 ## Status
@@ -6,6 +11,7 @@ Modern additional area. This matrix classifies modern equivalents by what part o
 ## Summary matrix
 | Modern source | Similar to Health CUI because | Different from Health CUI because | Best use in this wiki |
 | --- | --- | --- | --- |
+| [Clinical CUI](../source-notes/clinical-cui.md) | Implements controls traced to CUI guidance. | An independent React library with regional extensions. | Compare [specific decisions](../mappings/clinical-cui-react.md) against historical editions. |
 | NHS digital service manual | Provides NHS design principles, service standard, design system, content, accessibility, and contribution guidance for public and staff services. | Broader service-design scope; not a full clinician-facing EHR component standard. | Baseline for current NHS web/service design norms. |
 | NHS App design system | Adds NHS App-specific components and patterns to the NHS service manual. | Patient-facing and app-specific; smaller component scope. | Patient-facing comparison point and contribution model. |
 | NHS service standard | Makes health-context needs, clinical safety, and interoperability explicit. | Assessment/governance standard, not UI pattern corpus. | Service-governance framing for modern reinterpretation. |

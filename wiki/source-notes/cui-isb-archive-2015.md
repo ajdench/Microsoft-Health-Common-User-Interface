@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: CUI ISB Archive Page (2015)"
+---
+
 # Source Note: CUI ISB Archive Page (2015)
 
 ## Exact title

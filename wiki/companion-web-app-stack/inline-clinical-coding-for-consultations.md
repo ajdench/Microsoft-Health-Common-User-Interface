@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "Inline Clinical Coding For Consultations"
+---
+
 # Inline Clinical Coding For Consultations
 
 ## Status

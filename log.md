@@ -1494,3 +1494,9 @@
 - Used the pinned comparison manifest, captured site and document indexes, original 2016 downloads, ZIP members and 18 additional NHS PDFs. Verified all 45 PDF and Markdown pairs and 2,302 image hashes against the checked-out restoration.
 - Added scripts/build_cui_comparison.py, a file comparison under derived/inventories, and 18 paired text and Markdown derivatives under nhs-cui-restored. Poppler 26.03.0 regeneration passed --check.
 - The inventory identifies 46 of 49 unique restoration PDFs in the local NHS holdings. The other three have inventory records only. Text extraction can lose layout, graphics and cell order.
+
+## 2026-12-17 16:37 UTC — Connected the evidence, human and agent reading paths
+
+- Adapted the existing Markdown tree in place as the OKF 0.2 bundle. Added type and title fields to all concept pages and retained the original paths. Added progressive reading routes, an agent guide, 37 source identities, a claim matrix and a validation queue. The existing research log remains append-only.
+- Compared the dated NHS publications, toolkit documents, archived banner ZIP and three component READMEs. Linked the domains, chronology, controls and modern mappings to the new records. Verified seven medication entries and six filtering entries by physical page. Corrected MEDi-052 versus MEDi-053, distinguished FSG-0073 from a conflicting FSG-0055 reference and restored age to the PAB-0017 summary.
+- The 2015 decision support cover says Baseline while the text still rates the overview as initial and low confidence. External component behaviour remains untested. A future consultation mapping is recorded as VAL-008.

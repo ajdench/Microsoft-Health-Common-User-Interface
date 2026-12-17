@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: DESIGN.md Format Specification"
+---
+
 # Source Note: DESIGN.md Format Specification
 
 ## Source

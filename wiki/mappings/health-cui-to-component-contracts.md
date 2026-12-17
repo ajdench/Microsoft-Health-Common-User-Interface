@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI To Component Contracts"
+---
+
 # Health CUI To Component Contracts
 
 <blockquote>

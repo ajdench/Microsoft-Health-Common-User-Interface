@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: CUI CAPS Compliance Artefacts"
+---
+
 # Source Note: CUI CAPS Compliance Artefacts
 
 ## Exact title

@@ -1,3 +1,8 @@
+---
+type: Overview
+title: "Research Scope Status"
+---
+
 # Research Scope Status
 
 <blockquote>
@@ -29,10 +34,15 @@
   - design-system governance for clinician-facing software
 - The current corpus is already strong enough to support practical React/design-system translation work.
 
-## Practical recommendation
-- Treat the historical discovery phase as substantially exhausted.
-- Keep future research opportunistic rather than exploratory by default.
-- Move primary effort toward modern design-system authoring and implementation contracts.
+## December 2026 review
+
+The [restoration and library comparison](../../derived/inventories/cui-repository-comparison.md) added 18 editions to the local holdings. It also resolved a duplicate banner link. These findings reopen edition-level comparisons. The original supplier, release and Silverlight gaps remain unchanged.
+
+## Current priority
+
+The [Medication Line comparison](../entities/medication-and-prescribing-rules.md) resolved seven statements. The [table comparison](../entities/clinical-data-state-rules.md) located a conflicting reference in both editions.
+
+The next priority is to compare the recovered admissions and template guides with the [consultation prototype](../companion-web-app-stack/ehr-shadcn-v2-prototype.md). That will show where local choices extend the historical evidence. Record a source page and confidence level or a gap for each mapped behaviour. See the [validation queue](../validation-queue.md) and [agent guide](../llm-wiki.md) before starting.
 
 ## Related wiki pages
 - [Archive Limits and Dead Ends](archive-limits-and-dead-ends.md)

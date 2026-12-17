@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Medication Patterns"
+---
+
 # Medication Patterns
 
 ## Retrieved source basis

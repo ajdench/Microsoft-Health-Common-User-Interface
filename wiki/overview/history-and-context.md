@@ -1,4 +1,11 @@
+---
+type: Overview
+title: "History and Context"
+---
+
 # History and Context
+
+The [chronology](../chronology/health-cui-chronology.md) separates launch and release dates from later reports. Use the [standards crosswalk](../entities/standards-to-guidance-crosswalk.md) to distinguish the formal standards from the larger guidance programme.
 
 ## Retrieved timeline
 - November 2004: the sample website’s patient-safety page says Microsoft began working with the NHS in England through the NHS Common User Interface programme.

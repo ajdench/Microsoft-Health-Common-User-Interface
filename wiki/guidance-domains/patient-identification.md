@@ -1,3 +1,8 @@
+---
+type: Guidance domain
+title: "Patient Identification"
+---
+
 # Patient Identification
 
 ## Retrieved facts
@@ -5,6 +10,10 @@
 - The Patient Banner document calls for a minimum data set and emphasizes ordering, grouping, and positioning of patient-identifying information.
 - The Patient Identification Number guidance requires displaying the identifier in full, on a single line, grouped for readability, and without truncation.
 - The Patient Name guidance treats family name and given name as crucial for correct patient identification.
+
+## Which banner guide to use
+
+The [two archive links](../source-notes/nhs-cui-restoration.md) both download the full guide. For the shorter quick implementation guide, use `Patient Banner QIG.pdf` from the [ZIP](../../derived/inventories/patident-zip-inventory.md). For PAB-0015 and its priority, use the full guide and compare the [React banner decision](../mappings/clinical-cui-react.md#patient-banner). [SRC-006](../sources.md#src-006) [SRC-003](../sources.md#src-003)
 
 ## Historically strong patterns
 - Persistent patient banner near the top of the clinical workspace.

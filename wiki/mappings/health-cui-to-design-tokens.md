@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI To Design Tokens"
+---
+
 # Health CUI To Design Tokens
 
 <blockquote>

@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: NHS Digital Archived User Interface Guidance Page (2016)"
+---
+
 # Source Note: NHS Digital Archived User Interface Guidance Page (2016)
 
 ## Exact title
@@ -41,3 +46,6 @@ Yes. It should shape provenance and corpus completeness, but not be used as a su
 - [Design Guidance](../concepts/design-guidance.md)
 - [Health CUI Overview](../overview/health-cui-overview.md)
 
+## Later recovery
+
+Two entries in the HTML use `patben.pdf`. The [restoration file comparison](nhs-cui-restoration.md) identifies the duplicate and the distinct quick guide in the ZIP. The [NHS editions](nhs-cui-restored-guidance.md) add material missing from the first download pass.

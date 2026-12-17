@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: NHS CUI Distribution Mechanism User Guide"
+---
+
 # Source Note: NHS CUI Distribution Mechanism User Guide
 
 ## Exact title

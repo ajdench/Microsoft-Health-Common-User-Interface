@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI to Design System Principles"
+---
+
 # Health CUI to Design System Principles
 
 ## Historically grounded principles

@@ -1,9 +1,14 @@
+---
+type: Concept
+title: "Design Guidance"
+---
+
 # Design Guidance
 
 ## Retrieved facts
-- The localized corpus currently contains 37 main design-guidance and exploration PDFs plus 21 crib sheets.
+- The toolkit bundle contains 37 main design-guidance and exploration PDFs plus 21 crib sheets. The [NHS edition capture](../source-notes/nhs-cui-restored-guidance.md) adds 18 PDFs to the earlier archive downloads. These totals measure files across overlapping subjects. [SRC-010](../sources.md#src-010) [SRC-005](../sources.md#src-005)
 - The documents cover concrete topics such as patient banner, patient identification number, patient name, date/time, address, medication line, medications views, search and prescribe, adverse drug reaction risks, filtering/sorting/grouping, and timeline view.
-- The Patient Banner PDF is version `4.0.0.0`, dated 28 January 2010, and explicitly lists related documents to be read together.
+- The toolkit Patient Banner guide dates from 28 January 2010. The NHS bundle has a 23 June 2015 edition. Both use version `4.0.0.0`. [SRC-020](../sources.md#src-020) [SRC-006](../sources.md#src-006)
 
 ## How the guidance works
 - The guidance documents are more specific than a style guide. They combine scope statements, safety rationale, examples of correct and incorrect usage, and numbered guidance statements.

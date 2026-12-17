@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: EMIS Commitment 2007"
+---
+
 # Source Note: EMIS Commitment 2007
 
 ## Exact title

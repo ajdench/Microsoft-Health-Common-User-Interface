@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: System C Medway Sigma CUI Adoption"
+---
+
 # Source Note: System C Medway Sigma CUI Adoption
 
 ## Exact title

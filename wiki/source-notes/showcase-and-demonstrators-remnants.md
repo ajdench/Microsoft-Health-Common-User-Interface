@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Showcase and Demonstrators Remnants"
+---
+
 # Source Note: Showcase and Demonstrators Remnants
 
 ## Exact title

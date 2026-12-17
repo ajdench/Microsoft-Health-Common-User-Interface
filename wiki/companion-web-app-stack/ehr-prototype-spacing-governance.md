@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "EHR Prototype Spacing Governance"
+---
+
 # EHR Prototype Spacing Governance
 
 ## Status

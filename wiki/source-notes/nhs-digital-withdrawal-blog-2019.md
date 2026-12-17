@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: NHS Digital Withdrawal Blog"
+---
+
 # Source Note: NHS Digital Withdrawal Blog
 
 ## Exact title

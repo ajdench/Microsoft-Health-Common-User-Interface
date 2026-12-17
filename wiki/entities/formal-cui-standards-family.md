@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Formal CUI Standards Family"
+---
+
 # Formal CUI Standards Family
 
 <blockquote>

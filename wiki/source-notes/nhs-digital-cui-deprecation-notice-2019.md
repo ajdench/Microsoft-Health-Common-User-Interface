@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: NHS Digital Deprecation Notice"
+---
+
 # Source Note: NHS Digital Deprecation Notice
 
 ## Exact title

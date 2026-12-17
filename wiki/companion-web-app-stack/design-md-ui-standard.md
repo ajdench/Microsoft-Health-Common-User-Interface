@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "DESIGN.md UI Standard For The EHR Prototype"
+---
+
 # DESIGN.md UI Standard For The EHR Prototype
 
 ## Status

@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "ADR: EHR UI Stack Baseline"
+---
+
 # ADR: EHR UI Stack Baseline
 
 ## Status

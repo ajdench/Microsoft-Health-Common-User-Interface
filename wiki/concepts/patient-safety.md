@@ -1,3 +1,8 @@
+---
+type: Concept
+title: "Patient Safety"
+---
+
 # Patient Safety
 
 ## Retrieved facts

@@ -1,3 +1,8 @@
+---
+type: Modern comparison
+title: "Interoperability and Clinical Workflow Standards"
+---
+
 # Interoperability and Clinical Workflow Standards
 
 ## Status

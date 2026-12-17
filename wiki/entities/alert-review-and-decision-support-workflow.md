@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Alert Review And Decision Support Workflow"
+---
+
 # Alert Review And Decision Support Workflow
 
 <blockquote>

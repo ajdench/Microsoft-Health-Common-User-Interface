@@ -1,3 +1,8 @@
+---
+type: Modern comparison
+title: "Open Clinical UI Systems"
+---
+
 # Open Clinical UI Systems
 
 ## Status

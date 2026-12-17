@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: NHS Standards Directory Summary"
+---
+
 # Source Note: NHS Standards Directory Summary
 
 ## Exact title

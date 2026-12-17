@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Patient Journey Demonstrator 2008"
+---
+
 # Source Note: Patient Journey Demonstrator 2008
 
 ## Exact title

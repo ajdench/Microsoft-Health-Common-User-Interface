@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Clinical Table State Checklist"
+---
+
 # Clinical Table State Checklist
 
 ## Use this when

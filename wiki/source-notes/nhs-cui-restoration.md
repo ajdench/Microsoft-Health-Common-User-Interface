@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "NHS CUI restoration"
+---
+
 # NHS CUI restoration
 
 Marcus Baw’s [preservation record](https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/preservation.md) describes an independent reconstruction of the [2016 NHS guidance index](nhs-archived-user-interface-guidance-2016.md). Use it to locate a page or illustration. Check the PDF before attributing wording or a priority to the programme.

@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Alerting And Decision Support Patterns"
+---
+
 # Alerting And Decision Support Patterns
 
 ## Retrieved source basis

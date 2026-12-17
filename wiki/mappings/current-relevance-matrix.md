@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Current Relevance Matrix"
+---
+
 # Current Relevance Matrix
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Supplier Adoption Evidence Matrix"
+---
+
 # Supplier Adoption Evidence Matrix
 
 <blockquote>

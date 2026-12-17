@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Civica Care Records CUI Reference"
+---
+
 # Source Note: Civica Care Records CUI Reference
 
 ## Exact title

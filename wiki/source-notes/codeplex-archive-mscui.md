@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: CodePlex Archive MSCUI"
+---
+
 # Source Note: CodePlex Archive MSCUI
 
 ## Exact title

@@ -1,3 +1,8 @@
+---
+type: Design reference
+title: "Single Patient Record Workflow"
+---
+
 # Single Patient Record Workflow
 
 <blockquote>

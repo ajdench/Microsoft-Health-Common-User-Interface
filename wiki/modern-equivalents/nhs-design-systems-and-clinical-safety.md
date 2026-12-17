@@ -1,3 +1,8 @@
+---
+type: Modern comparison
+title: "NHS Design Systems and Clinical Safety"
+---
+
 # NHS Design Systems and Clinical Safety
 
 ## Status

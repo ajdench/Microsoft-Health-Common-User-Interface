@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "Offline-first PWA Stack Recommendation"
+---
+
 # Offline-first PWA Stack Recommendation
 
 ## Status

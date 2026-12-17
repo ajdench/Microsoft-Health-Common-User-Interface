@@ -1,3 +1,8 @@
+---
+type: Design mapping
+title: "Health CUI To Governance Rules"
+---
+
 # Health CUI To Governance Rules
 
 <blockquote>

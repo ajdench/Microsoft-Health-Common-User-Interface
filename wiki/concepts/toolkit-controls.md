@@ -1,3 +1,8 @@
+---
+type: Concept
+title: "Toolkit Controls"
+---
+
 # Toolkit Controls
 
 ## Retrieved facts

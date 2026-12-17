@@ -1,3 +1,8 @@
+---
+type: Implementation proposal
+title: "EHR shadcn V2 Prototype"
+---
+
 # EHR shadcn V2 Prototype
 
 This page records the architectural pivot from the first EHR PWA prototype to a

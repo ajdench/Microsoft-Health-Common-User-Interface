@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Design Guidance -- Patient Banner"
+---
+
 # Source Note: Design Guidance -- Patient Banner
 
 ## Exact title

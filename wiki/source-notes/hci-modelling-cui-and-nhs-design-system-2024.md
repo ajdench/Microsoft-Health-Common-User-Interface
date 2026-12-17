@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: HCI Modelling 2024"
+---
+
 # Source Note: HCI Modelling 2024
 
 ## Exact title

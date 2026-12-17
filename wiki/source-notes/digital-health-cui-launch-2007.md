@@ -1,3 +1,8 @@
+---
+type: Source note
+title: "Source Note: Digital Health CUI Launch and Limited NHS Adoption (2007)"
+---
+
 # Source Note: Digital Health CUI Launch and Limited NHS Adoption (2007)
 
 ## Exact title
