@@ -1513,3 +1513,10 @@
 - Compared the Starlight dependency lock, Pages subpath, built routes and source targets. Kept the Page theme and Starlight version. Applied the compatible Astro 6 lock refresh that passed a strict Node 22.12 install and a 282-page build in an isolated copy. The local frozen build also passed.
 - Updated the mirror to distinguish mirrored Markdown from linked prototype README files. Corrected the index redirect to use the configured base. Rechecked all 840 local article links in the alternate output and 658 in Material with no missing destinations or fragments.
 - npm audit for the alternate build improved from 24 to 13 findings, including one critical. Fixes outside the compatible range require a separate theme and runtime migration. Vite still warns about optional TTF and OTF fallbacks. The packaged WOFF and WOFF2 files are present. No publication took place.
+
+## 2026-12-17 16:45 UTC — Verified and recorded Human and Agent adoption
+
+- Rechecked the release against the installed manifest. The tag and commit matched the latest qualified release. Selected the Human and Agent profile to retain the existing Material publishing model and alternate Starlight mirror.
+- Added scripts/verify_wiki.py for strict validation, byte-exact export, policy and evidence checks, reproduction of the recovery inventory and extracts, local HTTP checks, both browser engines and the release’s receipt and report builder. The command fingerprints canonical inputs and keeps generated reports outside the corpus.
+- The full candidate report passed 14 applicable requirements and identified the two remaining question controls as inapplicable. Validated 96 bundle files, 19 matrix claims, 40 register rows and 68 reader citations on 15 routes. Reviewed the 62 bundle-external links against the full repository. Existing raw files remain unchanged.
+- Recorded the adoption and environment in config/migration.md. A final run verifies this logged tree. The optional Astro audit and the open content comparison in VAL-008 remain separate from the selected profile. No remote changes were made.

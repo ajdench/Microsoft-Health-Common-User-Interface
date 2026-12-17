@@ -18,3 +18,11 @@ The prior revision is `dac4df1ae273673e3916075976c2fe08f165f9cd`. It contained a
 ## Verification boundary
 
 Use the repository verification command in `README.md`. The target is the Human and Agent profile. The local command rebuilds declared outputs, checks canonical inputs, then uses the release reporter. Keep mode, evidence dates and unverified items visible. No automatic pre-send integration can inspect a chat draft that was never captured. No check here verifies current clinical suitability or authorises redistribution.
+
+## Adoption on 17 December 2026
+
+The full Human and Agent receipt passed on the candidate. The release check returned `same` for the pinned tag and commit. The repository retains the existing renderers and adopts the selected profile. No waiver was used. Fourteen applicable requirements passed. The other two concern an absent governing question. The last two generated files under `output/verification/` contain the local receipt and the Standard’s complete report. Run the verifier after any change to obtain current evidence.
+
+Verification used CPython 3.12.16, Material 9.8.2, MkDocs 1.6.1, Node 24.22.3, npm 11.21.3, Playwright 1.65.0 and Poppler 26.03.0 on macOS arm64. The reference material was checked for edition, source identity, reproducibility and stated limits. The checks cannot establish clinical suitability.
+
+The independent Starlight build retains 13 npm audit findings after the compatible lock refresh, including one critical finding. The build also warns about legacy font fallbacks. WOFF and WOFF2 are bundled. A separate major upgrade needs compatibility and visual review. This alternate renderer is outside the registered Material preview. No public deployment or managed preview is part of this adoption.
