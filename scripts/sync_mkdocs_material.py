@@ -14,7 +14,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 DOCS_ROOT = REPO_ROOT / "mkdocs-material" / "docs"
 LINKED_REPO_ROOT = "linked-repo"
 
-ROOT_MARKDOWN_FILES = ["index.md", "README.md", "AGENTS.md", "log.md"]
+ROOT_MARKDOWN_FILES = ["index.md", "README.md", "AGENTS.md", "log.md", "AUTHORING.md", "SECURITY.md", "SOURCE_POLICY.md", "config/migration.md"]
 MARKDOWN_DIRS = ["wiki", "derived"]
 JSON_DIRS = ["raw/metadata", "raw/manifests"]
 ROOT_DOC_OVERRIDES = {
@@ -154,6 +154,20 @@ def rewrite_target(raw_target: str, source_repo_relative_path: str, source_doc_r
     return raw_target
 
 
+CITATION = re.compile(r"\[SRC-(\d{3,})\]\(((?:\.\./)*(?:wiki/)?sources\.md#src-\1)\)")
+
+
+def render_citations(line: str) -> str:
+    """Emit ordinary MkDocs links so the builder resolves each relative fragment."""
+    def superscript(match: re.Match[str]) -> str:
+        number, target = match.groups()
+        return f'<sup>[{number}]({target}){{ aria-label="Source SRC-{number}" }}</sup>'
+
+    parts = re.split(r"(`+[^`]*`+|<!--.*?-->)", line)
+    return "".join(part if i % 2 else CITATION.sub(superscript, part)
+                   for i, part in enumerate(parts))
+
+
 def rewrite_markdown_links(content: str, source_repo_relative_path: str, source_doc_relative_path: str) -> str:
     rewritten_lines: list[str] = []
     in_fence = False
@@ -172,7 +186,10 @@ def rewrite_markdown_links(content: str, source_repo_relative_path: str, source_
             prefix, raw_target, suffix = match.groups()
             return f"{prefix}{rewrite_target(raw_target, source_repo_relative_path, source_doc_relative_path)}{suffix}"
 
-        rewritten_lines.append(LINK_PATTERN.sub(replace, line))
+        rewritten = LINK_PATTERN.sub(replace, line)
+        if source_repo_relative_path == "index.md" or source_repo_relative_path.startswith("wiki/"):
+            rewritten = render_citations(rewritten)
+        rewritten_lines.append(rewritten)
 
     trailing_newline = "\n" if content.endswith("\n") else ""
     return "\n".join(rewritten_lines) + trailing_newline
@@ -262,6 +279,7 @@ def sync() -> None:
             copy_json_file(path)
 
     copy_viewable_ui_assets()
+    shutil.copy2(DOCS_ROOT.parent / "health_cui.css", DOCS_ROOT)
 
     sync_meta = {"generated_from": as_posix(REPO_ROOT), "docs_root": as_posix(DOCS_ROOT)}
     (DOCS_ROOT / ".sync-meta.json").write_text(f"{json.dumps(sync_meta, indent=2)}\n", encoding="utf-8")

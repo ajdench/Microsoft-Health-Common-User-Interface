@@ -1,0 +1,131 @@
+// Run from the project root against an already served Material build.
+import assert from 'node:assert/strict'
+import { globSync, readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import { resolve } from 'node:path'
+
+const require = createRequire(resolve(process.env.STANDARD_ROOT || '.local/standard-rc21', 'package.json'))
+const { chromium, webkit } = require('playwright')
+const base = new URL(process.env.WIKI_URL || 'http://127.0.0.1:8247/')
+const register = new URL('wiki/sources/', base)
+const source = file => readFileSync(file, 'utf8')
+const registered = [...source('wiki/sources.md').matchAll(/^\|\s*(SRC-\d{3,})\s*\|/gm)].map(m => m[1])
+assert.ok(registered.length && new Set(registered).size === registered.length, 'Missing or duplicate source rows')
+
+// Derive expected order from the originals, independently of sync and rendering.
+const pages = ['index.md', ...globSync('wiki/**/*.md')].map(file => {
+  const text = source(file).replace(/^---\r?\n[\s\S]*?\n---\r?\n/, '')
+    .replace(/^(?:```|~~~)[\s\S]*?^(?:```|~~~).*?$|<!--[\s\S]*?-->|`[^`\n]*`/gm, '')
+  const ids = [...text.matchAll(/\[(SRC-\d{3,})\]\(([^)]+)\)/g)].map(([, id, href]) => {
+    assert.ok(registered.includes(id), file + ' unregistered ' + id)
+    assert.equal(new URL(href, new URL(file, base)).href, new URL('wiki/sources.md#' + id.toLowerCase(), base).href, file)
+    return id
+  })
+  return { url: new URL(file.replace(/(?:^|(?<=\/))(?:index|README)\.md$/, '').replace(/\.md$/, '/'), base).href, ids }
+})
+const cited = pages.filter(p => p.ids.length)
+assert.ok(cited.length, 'No reader citations to check')
+
+// Compare every built reader page, including pages with zero expected citations.
+async function inspectBuilt(page) {
+  for (const { url, ids } of pages) {
+    const response = await fetch(url, { redirect: 'error' })
+    assert.equal(response.status, 200, url)
+    const result = await page.evaluate(({ html, url }) => {
+      const doc = new DOMParser().parseFromString(html, 'text/html')
+      const body = doc.querySelector('article')
+      if (!body?.querySelector('h1') || !doc.title || doc.querySelector('.md-nav--primary .md-status')) {
+        throw Error('Missing title or status icon in primary navigation at ' + url)
+      }
+      const links = [...body.querySelectorAll('a[href*="#src-"], a[aria-label*="SRC-"]')]
+      return links.map(link => {
+        const id = link.getAttribute('aria-label')?.match(/^(?:Source )?(SRC-\d{3,})$/)?.[1]
+        if (!id || !link.matches('sup > a') || !/^\d+$/.test(link.textContent) || +link.textContent !== +id.slice(4)) {
+          throw Error(url + ' invalid citation ' + link.outerHTML)
+        }
+        return [id, new URL(link.getAttribute('href'), url).href]
+      })
+    }, { html: await response.text(), url })
+    assert.deepEqual(result, ids.map(id => [id, register.href + '#' + id.toLowerCase()]), url)
+  }
+}
+
+async function visit(page, url) {
+  const response = await page.goto(url, { waitUntil: 'domcontentloaded' })
+  assert.equal(response.status(), 200, url)
+  assert.equal(page.url(), url)
+}
+
+async function navigation(page, mobile) {
+  await visit(page, base.href)
+  if (mobile) await page.locator('.md-header__button[for="__drawer"]').click()
+  const nav = page.locator('.md-nav--primary')
+  assert.ok(await nav.getAttribute('aria-label'))
+  assert.equal(await nav.locator('.md-status').count(), 0)
+  assert.ok(await nav.locator('a.md-nav__link').evaluateAll(links =>
+    links.length && links.every(el => el.tabIndex === 0 && el.textContent.trim())))
+  const section = nav.locator('.md-nav__item--nested > label.md-nav__link')
+  assert.ok(await section.evaluateAll(controls => controls.length && controls.every(label =>
+    label.control?.type === 'checkbox' && label.textContent.trim() && label.querySelector('.md-nav__icon') &&
+    label.parentNode.querySelector('nav')?.getAttribute('aria-labelledby') === label.id)))
+  if (mobile) await visit(page, base.href)
+  if (mobile) await page.locator('.md-header__button[for="__search"]').click()
+  const search = page.getByRole('textbox', { name: 'Search' })
+  await search.click()
+  await page.waitForFunction(() => document.querySelector('.md-search-result__meta')?.innerText.includes('Type to start'))
+  await search.pressSequentially('Health')
+  await page.locator('.md-search-result__link').first().waitFor({ state: 'visible' })
+}
+
+async function citations(page) {
+  const selector = 'article sup > a[aria-label*="SRC-"]'
+  for (const { url, ids } of cited) {
+    await visit(page, url)
+    const focused = await page.locator(selector).evaluateAll(links => links.map(link => {
+      link.focus()
+      const style = getComputedStyle(link)
+      if (document.activeElement !== link || link.tabIndex !== 0 || !link.getClientRects().length ||
+          style.visibility !== 'visible' || +style.opacity === 0 || document.documentElement.scrollWidth > innerWidth + 1) {
+        throw Error(location.href + ' hidden, overflowing or unfocusable ' + link.outerHTML)
+      }
+      return link.href
+    }))
+    assert.deepEqual(focused, ids.map(id => register.href + '#' + id.toLowerCase()), url)
+  }
+  // One actual keyboard journey, in addition to the check of every link.
+  await visit(page, cited[0].url)
+  const first = page.locator(selector).first()
+  await first.focus()
+  // On macOS, WebKit uses Option-Tab to include anchor links.
+  const tab = process.platform === 'darwin' && page.context().browser().browserType() === webkit ? 'Alt+Tab' : 'Tab'
+  await page.keyboard.press('Shift+' + tab)
+  assert.ok(!await first.evaluate(el => el.matches(':focus')))
+  await page.keyboard.press(tab)
+  assert.ok(await first.evaluate(el => el.matches(':focus-visible') && getComputedStyle(el).outlineStyle !== 'none'))
+  const id = cited[0].ids[0]
+  await Promise.all([page.waitForURL(register.href + '#' + id.toLowerCase()), page.keyboard.press('Enter')])
+  assert.equal(await page.locator(':target').evaluate(el => el.closest('tr').cells[0].textContent.trim()), id)
+  const rows = await page.locator('article [id^="src-"]').evaluateAll(els => els.map(el =>
+    [el.id, el.closest('tr').cells[0].textContent.trim()]))
+  assert.deepEqual(rows, registered.map(value => [value.toLowerCase(), value]))
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1))
+}
+
+for (const engine of [chromium, webkit]) {
+  const browser = await engine.launch()
+  try {
+    for (const width of [1440, 390]) {
+      const page = await browser.newPage({ viewport: { width, height: 900 } })
+      page.setDefaultTimeout(15000)
+      await page.route('**/*', route => new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort())
+      if (engine === chromium && width === 1440) await inspectBuilt(page)
+      await navigation(page, width === 390)
+      await citations(page)
+      await page.close()
+      console.log(engine.name(), width, 'passed')
+    }
+  } finally {
+    await browser.close()
+  }
+}
+console.log(pages.length, 'reader pages,', cited.length, 'citation routes,', cited.flatMap(p => p.ids).length, 'citations,', registered.length, 'sources')

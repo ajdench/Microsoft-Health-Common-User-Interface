@@ -369,7 +369,10 @@ CSS files or repeated violations. Add Playwright screenshot baselines after the
 current layout and content model stabilizes enough that visual diffs will catch
 real regressions rather than churn.
 
-## External Sources
+## External sources
+
+This companion reference list is registered separately from the historical guidance. [SRC-009](../sources.md#src-009)
+
 - [Stylelint configuration](https://stylelint.io/user-guide/configure/)
 - [Stylelint declaration property value rule](https://stylelint.io/user-guide/rules/declaration-property-value-no-unknown/)
 - [Style Dictionary design tokens](https://styledictionary.com/info/tokens/)

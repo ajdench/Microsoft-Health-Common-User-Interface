@@ -48,7 +48,7 @@ export default defineConfig({
 					navigation: [
 						{ href: withBase('/'), label: 'Wiki' },
 						{ href: withBase('/wiki/overview/health-cui-overview/'), label: 'Overview' },
-						{ href: withBase('/wiki/source-notes/toolkit-mirror-mscui/'), label: 'Sources' },
+						{ href: withBase('/wiki/sources/'), label: 'Sources' },
 						{ href: withBase('/derived/inventories/source-inventory/'), label: 'Inventories' },
 					],
 				}),
@@ -57,6 +57,11 @@ export default defineConfig({
 				{
 					label: 'Core',
 					items: [
+						{ label: 'Knowledge bundle', slug: 'wiki' },
+						{ label: 'Sources', slug: 'wiki/sources' },
+						{ label: 'Evidence matrix', slug: 'wiki/evidence-matrix' },
+						{ label: 'Validation queue', slug: 'wiki/validation-queue' },
+						{ label: 'Agent guide', slug: 'wiki/llm-wiki' },
 						{ label: 'README', slug: 'readme' },
 						{ label: 'AGENTS', slug: 'agents' },
 						{ label: 'Log', slug: 'log' },

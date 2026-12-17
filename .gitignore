@@ -5,3 +5,5 @@
 msh-cui-wiki/public/_llm-wiki-assets/
 mkdocs-material/docs/
 site/
+output/verification/
+scripts/__pycache__/

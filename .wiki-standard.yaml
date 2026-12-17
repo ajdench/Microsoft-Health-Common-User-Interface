@@ -1,0 +1,36 @@
+schema: https://denchco.github.io/knowledge-base-wiki-documentation/schema/manifest-v1.json
+standard:
+  name: DenchCo Knowledge Base Wiki Standard
+  version: 0.1.0-candidate
+  source: https://github.com/denchco/knowledge-base-wiki-standard
+  revision: 11fd468cd82fdf69942c82bdee0f9bcdea552483
+profile: human-and-agent
+okf_version: "0.2"
+roles:
+  okf_bundle: wiki
+  human_wiki: index.md
+  llm_wiki: wiki/llm-wiki.md
+  source_register: wiki/sources.md
+  evidence_matrix: wiki/evidence-matrix.md
+  validation_queue: wiki/validation-queue.md
+  research_log: log.md
+  project_status: wiki/overview/research-scope-status.md
+  authoring_policy: AUTHORING.md
+  source_policy: SOURCE_POLICY.md
+  security_policy: SECURITY.md
+capabilities:
+  standard_release_tag: v0.1.0-rc.21
+  evidence_governance: true
+  human_wiki: true
+  llm_wiki: true
+  human_wiki_url: http://127.0.0.1:8247/
+  source_citation_style: numeric-superscript
+  development_response_links: live-wiki
+  governing_question: false
+deviations:
+  - requirement: DKBWS-HUMAN-002
+    status: not-applicable
+    reason: This historical reference has no governing-question callout. Existing blockquotes provide context.
+  - requirement: DKBWS-HUMAN-004
+    status: not-applicable
+    reason: The corpus covers multiple research questions and declares no canonical question or repetition set.

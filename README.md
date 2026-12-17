@@ -31,6 +31,12 @@ This repo has three distinct surfaces:
 | Working rules | source in repo | [AGENTS.md](AGENTS.md) |
 | Work log | source in repo | [log.md](log.md) |
 
+## Read and maintain the evidence
+
+Start with the [recovered guidance](derived/inventories/cui-repository-comparison.md) and [three React comparisons](wiki/mappings/clinical-cui-react.md). Follow the [evidence matrix](wiki/evidence-matrix.md) to the [source register](wiki/sources.md). Use the [validation queue](wiki/validation-queue.md) to identify limits.
+
+This repository uses the [DenchCo Human and Agent profile](https://github.com/denchco/knowledge-base-wiki-standard/tree/11fd468cd82fdf69942c82bdee0f9bcdea552483) at `v0.1.0-rc.21`. The [portable bundle](wiki/index.md) is the existing wiki. Keep it beside the evidence directories for full access. The [agent guide](wiki/llm-wiki.md), [writing policy](AUTHORING.md), [source policy](SOURCE_POLICY.md) and [security policy](SECURITY.md) govern updates. The [migration record](config/migration.md) explains the choice to retain Material and Starlight.
+
 ## Repo shape
 
 - `raw/` — immutable source artefacts, manifests, and metadata
@@ -56,10 +62,26 @@ This does not need three separate GitHub Pages sites. The repo now targets one G
 ### Preferred wiki
 
 ```sh
-python -m pip install -r requirements-mkdocs.txt
+uv venv --python 3.12.16 .local/wiki-env
+uv pip sync --python .local/wiki-env/bin/python requirements-mkdocs.txt
+source .local/wiki-env/bin/activate
 python scripts/sync_mkdocs_material.py
-mkdocs serve
+mkdocs serve --dev-addr 127.0.0.1:8247
 ```
+
+### Verify the Human and Agent profile
+
+Use Node 24.22.3, npm 11.21.3 and Poppler `pdftotext` 26.03.0 with the activated environment above. Keep the release verifier separate from the evidence. For a new checkout, prepare it once.
+
+```sh
+export STANDARD_ROOT="$PWD/.local/standard-rc21"
+git clone --branch v0.1.0-rc.21 --depth 1 https://github.com/denchco/knowledge-base-wiki-standard.git "$STANDARD_ROOT"
+test "$(git -C "$STANDARD_ROOT" rev-parse HEAD)" = 11fd468cd82fdf69942c82bdee0f9bcdea552483 &&
+  npm --prefix "$STANDARD_ROOT" ci &&
+  npm --prefix "$STANDARD_ROOT" run browser:install
+```
+
+Run `python scripts/verify_wiki.py` from the root. It rebuilds `mkdocs-material/docs/` and `site/`, checks the local URL, exercises citations in Chromium and WebKit and writes the receipt and report under `output/verification/`. It can use the existing preview or start a temporary server when the port is free. For a continuing preview use the serve command above. Use `npm --prefix "$STANDARD_ROOT" run standard:stack -- check "$PWD"` for a read-only release comparison.
 
 ### Alternate wiki
 

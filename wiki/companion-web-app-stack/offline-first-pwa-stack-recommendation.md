@@ -244,6 +244,9 @@ but it should not own the clinical component contract.
   prototype, not a generic feature checklist.
 
 ## External sources
+
+This companion reference list is registered separately from the historical guidance. [SRC-007](../sources.md#src-007)
+
 - [Microsoft Edge PWA getting started](https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps/how-to/)
 - [Microsoft WebView2 user data folders](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/user-data-folder)
 - [Microsoft WebView2 evergreen vs fixed runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/evergreen-vs-fixed-version)

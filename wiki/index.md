@@ -8,9 +8,9 @@ Read the [programme overview](overview/health-cui-overview.md) for the history. 
 
 ## Follow a design decision
 
-- Start with [patient identity](guidance-domains/patient-identification.md), [medication](guidance-domains/medication.md) or [decision support](guidance-domains/alerts-and-decision-support.md).
-- Compare [the archived guidance](concepts/design-guidance.md) with [three documented React controls](mappings/clinical-cui-react.md).
-- Distinguish [toolkit controls](concepts/toolkit-controls.md) from [modern equivalents](modern-equivalents/README.md).
+- [Patient identity](guidance-domains/patient-identification.md), [medication](guidance-domains/medication.md) and [decision support](guidance-domains/alerts-and-decision-support.md).
+- [Archived guidance](concepts/design-guidance.md) and [three documented React controls](mappings/clinical-cui-react.md).
+- [Toolkit controls](concepts/toolkit-controls.md) and [modern equivalents](modern-equivalents/README.md).
 
 ## Check the evidence
 

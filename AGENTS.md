@@ -122,3 +122,23 @@ Good outputs are:
 - conservative
 - easy to navigate
 - useful for later AI-assisted coding and design-system work
+
+## Health CUI knowledge base
+
+Read `.wiki-standard.yaml`, `wiki/index.md`, `wiki/llm-wiki.md`, `wiki/overview/research-scope-status.md` and `wiki/validation-queue.md`. Follow `SOURCE_POLICY.md` and `SECURITY.md`. Shared instructions apply to both agents through `CLAUDE.md`. Ask only one material clarification at a time. Use `Question 1 of N`, updating both the number and the estimate as evidence changes.
+
+Read `AUTHORING.md` before composing new English prose. Apply the ASD-STE100-inspired 80% house style as a preference. Preserve names, quotations, qualifications and uncertainty. Keep `wiki/` as the single OKF bundle with typed Markdown pages. Preserve unknown fields, source precision, reader settings and local paths. Never edit generated mirrors as original material.
+
+Use the registered source ID in a Markdown link to its exact lowercase anchor in `wiki/sources.md`. One link per identity renders as a numeric superscript with an accessible full ID. Update `wiki/evidence-matrix.md` and the validation queue when the support or limits change. Check inbound links beyond the root index.
+
+Keep the pinned immutable release until an update is authorised. Verify its publication, native immutability, exact tag and trusted successful Verify push on main. Never substitute a branch head. Preserve local controls and review all component changes and lockfiles before applying a migration.
+
+### Development response navigation
+
+Use live absolute HTTP(S) URLs under `capabilities.human_wiki_url` for Human and LLM Wiki navigation. Check the served build and HTTP 200 for each displayed route in the current turn. File paths, editor links and repository-relative links cannot substitute for Wiki navigation. Report unavailable routes. Check captured Markdown, HTML and plain links with the pinned Standard’s `response:links:check` command and the configured base URL. The current foreground preview has no persistent service identity. A managed preview requires a matching service identity and `--managed-live`.
+
+### Completion
+
+Run `python3 scripts/verify_wiki.py` in the documented environment. Inspect Git and Jujutsu status. Log and checkpoint every file-changing turn, including any failed or unrun required check in the commit and response. Avoid empty commits.
+
+At the end of every development cycle assess the continuing subject, evidence and content maturity. Prioritise subject content and evidence after addressing any failed or unrun required check. Review the validation queue, status and handoff evidence. Recommend no more than three bounded items, using the fields `Proposed update:`, `Why it matters:` and `Done when:`. These are suggestions, not continuation authority. Exclude completed tasks and parked work without a fresh trigger. Keep `blocked_by`, `reopen_when` and `last_checked` for parked rows. When none qualifies, use “No further grounded content update is available.”

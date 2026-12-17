@@ -4,6 +4,10 @@ site_url: !ENV [MKDOCS_SITE_URL, ""]
 docs_dir: mkdocs-material/docs
 site_dir: site
 use_directory_urls: true
+hooks:
+  - scripts/wiki_material.py
+extra_css:
+  - health_cui.css
 
 theme:
   name: material

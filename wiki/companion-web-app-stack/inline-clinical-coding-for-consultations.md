@@ -408,7 +408,10 @@ still plain reference data; production medication capture should be dm+d-backed.
 10. Add review screens that show narrative-only sections and prompt for coding
    when clinically appropriate.
 
-## External Sources
+## External sources
+
+This companion reference list is registered separately from the historical guidance. [SRC-008](../sources.md#src-008)
+
 - [NHS England Terminology Server](https://digital.nhs.uk/services/terminology-server)
 - [NHS SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct)
 - [NHS Terminology Server FHIR API catalogue](https://digital.nhs.uk/developer/api-catalogue/terminology-server-fhir)

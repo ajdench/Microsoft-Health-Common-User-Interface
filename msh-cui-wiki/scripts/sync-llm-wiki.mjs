@@ -10,7 +10,7 @@ const linkedAssetsDirName = '_llm-wiki-assets';
 const linkedAssetsRoot = path.join(publicRoot, linkedAssetsDirName);
 const astroBasePath = ensureWrappedSlashes(process.env.ASTRO_BASE_PATH ?? '/');
 
-const rootMarkdownFiles = ['index.md', 'README.md', 'AGENTS.md', 'log.md'];
+const rootMarkdownFiles = ['index.md', 'README.md', 'AGENTS.md', 'log.md', 'AUTHORING.md', 'SECURITY.md', 'SOURCE_POLICY.md', 'config/migration.md'];
 const markdownDirs = ['wiki', 'derived'];
 const jsonDirs = ['raw/metadata', 'raw/manifests'];
 
@@ -187,7 +187,8 @@ function buildMirroredDocUrl(repoRelativePath) {
   }
 
   if (repoRelativePath.endsWith('.md')) {
-    return withBase(`/${repoRelativePath.slice(0, -3)}/`);
+    const slug = repoRelativePath.slice(0, -3).replace(/\/index$/, '').toLowerCase();
+    return withBase(`/${slug}/`);
   }
 
   if (repoRelativePath.endsWith('.json')) {
@@ -338,7 +339,13 @@ async function rewriteMarkdownLinks(content, sourceRelativePath, linkedArtifacts
         rewrittenTarget = `<${rewrittenTarget}>`;
       }
 
-      rewrittenLineParts.push(`${prefix}${rewrittenTarget}${suffix}`);
+      const citation = prefix.match(/^\[SRC-(\d{3,})\]\($/);
+      if (citation && rewrittenTarget === withBase('/wiki/sources/') + '#src-' + citation[1]) {
+        const id = citation[1];
+        rewrittenLineParts.push(`<sup><a href="${escapeHtml(rewrittenTarget)}" aria-label="Source SRC-${id}">${id}</a></sup>`);
+      } else {
+        rewrittenLineParts.push(`${prefix}${rewrittenTarget}${suffix}`);
+      }
       lastIndex = startIndex + fullMatch.length;
     }
 
@@ -688,7 +695,7 @@ async function mirrorMarkdownFile(sourceAbsolutePath, descriptions, linkedArtifa
   const sourceRelativePath = normalizePath(path.relative(repoRoot, sourceAbsolutePath));
   const targetPath = path.join(docsRoot, sourceRelativePath);
   const content = await fs.readFile(sourceAbsolutePath, 'utf8');
-  const normalizedContent = content.replace(/^\uFEFF/, '');
+  const normalizedContent = content.replace(/^\uFEFF/, '').replace(/^---\r?\n[^]*?\n---\r?\n\s*/, '');
   const specialRootTitles = {
     'README.md': 'README.md',
   };
@@ -712,7 +719,7 @@ async function mirrorMarkdownFile(sourceAbsolutePath, descriptions, linkedArtifa
   let leadingBody = '';
   let transformedBody = reorderedBody;
 
-  if (sourceRelativePath === 'log.md') {
+  if (sourceRelativePath === 'log.md' || sourceRelativePath.startsWith('wiki/') || sourceRelativePath === 'index.md') {
     transformedBody = reorderedBody;
   } else if (hasLeadingBlockquote(body)) {
     transformedBody = reorderedBody;
