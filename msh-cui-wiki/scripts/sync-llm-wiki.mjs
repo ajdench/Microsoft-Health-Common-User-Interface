@@ -555,6 +555,10 @@ function promoteFirstSecondLevelSection(body) {
   }
 
   const [firstSection, ...remainingSections] = sections;
+  // Keep structured Markdown intact for link rewriting and table rendering.
+  if (/\]\(|^\s*\|/m.test(firstSection.content)) {
+    return { prelude: '', note: '', body: body.trimEnd() };
+  }
   const note = `${renderSectionAsHtmlBlockquote(firstSection)}\n\n`;
 
   return { prelude, note, body: rebuildSecondLevelSections('', remainingSections) };

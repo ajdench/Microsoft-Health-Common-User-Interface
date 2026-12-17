@@ -313,6 +313,9 @@ def main():
     provenance = json.loads(run("node", "scripts/check-provenance.mjs", "--mode", "maintainer", "--json"))
     require(provenance["status"] == "pass", "Maintainer provenance failed")
     require(snapshot() == before, "Verification changed repository inputs")
+    gate("canonical-integrity",
+         f"Verified identical paths and SHA-256 hashes for {len(before)} repository inputs before and after verification.",
+         {"VERIFY-001": ["canonical-mutation"]})
     schema = "https://denchco.github.io/knowledge-base-wiki-documentation/schema/"
     save(receipt_path, {
         "$schema": schema + "verification-receipt-v1.json", "receiptVersion": "1.0",
@@ -325,11 +328,15 @@ def main():
         "canonicalMutation": {"status": "pass", "changedPaths": [],
                               "method": "SHA-256 of tracked and nonignored files before and after"},
         "gates": gates, "provenance": provenance})
-    report = json.loads(run("node", STANDARD / "scripts/full-profile-report.mjs",
-                            "--target", ".", "--receipt", receipt_path))
+    # Keep the release reporter's diagnostic report even when a proof is incomplete.
+    reporter = subprocess.run(["node", STANDARD / "scripts/full-profile-report.mjs",
+                               "--target", ".", "--receipt", receipt_path],
+                              text=True, stdout=subprocess.PIPE)
+    report = json.loads(reporter.stdout)
     save(report_path, report)
     result = report["verification"]["result"]
     print(f"{report_path}: {result}")
+    reporter.check_returncode()
     require(result["status"] == "pass", "Incomplete or failed conformance report")
 
 
