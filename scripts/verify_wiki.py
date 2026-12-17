@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
 """Verify the selected DenchCo profile from the repository root, without remote writes."""
 
-from contextlib import contextmanager
 from datetime import datetime, timezone
-import errno
-from functools import partial
 import hashlib
 from html import unescape
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
@@ -15,13 +11,14 @@ import platform
 import re
 import subprocess
 import sys
-import threading
+from importlib.metadata import version
+import tomllib
 from urllib.parse import unquote, urljoin, urlparse
 from urllib.request import urlopen
 
 import yaml
 
-from sync_mkdocs_material import REPO_ROOT, render_citations, rewrite_markdown_links
+from sync_zensical import REPO_ROOT
 
 STANDARD = Path(os.environ.get("STANDARD_ROOT", ".local/standard-rc21")).resolve()
 OUTPUT = Path("output/verification")
@@ -34,7 +31,11 @@ def require(condition, message):
 
 
 def run(*args, cwd=REPO_ROOT):
-    return subprocess.check_output(args, text=True, cwd=cwd)
+    try:
+        return subprocess.check_output(args, text=True, cwd=cwd)
+    except subprocess.CalledProcessError as error:
+        print(error.output[-6000:], file=sys.stderr)
+        raise
 
 
 def now():
@@ -76,6 +77,19 @@ def verify_release(manifest):
                 "Different Standard checkout")
     lock = "config/okf-source-lock.json"
     require(sha(lock) == sha(STANDARD / lock), "OKF reference lock differs from the release")
+    require(manifest["capabilities"]["human_renderer"] == "zensical", "Wrong renderer")
+    for name in ("uv.lock", "package-lock.json"):
+        original = read(STANDARD / name).replace("denchco-knowledge-base-wiki-standard", "health-cui-wiki")
+        if name.endswith(".json"):
+            release = json.loads(original)
+            release["packages"][""]["license"] = "UNLICENSED"
+            require(json.loads(read(name)) == release, f"{name} differs from the reviewed lock")
+        else:
+            require(read(name) == original, "Python dependency graph changed")
+    require(version("zensical") == "0.1.3" and version("zensical-ui") == "0.0.43", "Renderer version")
+    require(version("graphifyy") == "0.9.118", "Graphify version")
+    require(tomllib.loads(read("zensical.toml"))["project"]["site_url"] ==
+            manifest["capabilities"]["human_wiki_url"], "Canonical URL mismatch")
     register = read("wiki/sources.md")
     for r in json.loads(read(lock))["records"]:
         for key in ("sourceId", "immutableUrl", "retrievedAt", "sha256"):
@@ -85,7 +99,7 @@ def verify_release(manifest):
 def verify_bundle():
     result = json.loads(run("node", CLI, "validate", ".", "--strict", "--json"))
     require(result["manifest"]["valid"] and result["okf"]["conformant"], result["diagnostics"])
-    require(result["manifest"]["profile"] == "human-and-agent", "Review changed profile")
+    require(result["manifest"]["profile"] == "standard-production", "Review changed profile")
     bundle, = json.loads(run("node", CLI, "export-okf", "."))["bundles"]
     files = set(Path("wiki").rglob("*.md"))
     require(bundle["root"] == "wiki" and {Path("wiki", f["path"]) for f in bundle["files"]} == files,
@@ -163,19 +177,6 @@ def verify_policies():
     return "Checked agent read order and workflows, source and security controls, release and response fixtures."
 
 
-def check_citation_fixtures():
-    cite = "[SRC-003](../sources.md#src-003)"
-    other = cite.replace("003", "015")
-    for separator in (", ", "–"):
-        rendered = render_citations(cite + separator + other)
-        require(rendered.count("<sup>") == 2 and 'aria-label="Source SRC-003"' in rendered
-                and 'aria-label="Source SRC-015"' in rendered, rendered)
-    for sample in (f"`{cite}`", f"<!-- {cite} -->", cite.replace("#src-003", "#src-004")):
-        require(render_citations(sample) == sample, sample)
-    sample = "```md\n" + cite + "\n```\n"
-    require(rewrite_markdown_links(sample, "wiki/mappings/a.md", "wiki/mappings/a.md") == sample, sample)
-
-
 def verify_internal_links():
     """Include sibling evidence paths that the standalone OKF export cannot resolve."""
     root = Path("site")
@@ -197,47 +198,55 @@ def verify_internal_links():
     return count
 
 
-class LocalHandler(SimpleHTTPRequestHandler):
-    def log_message(self, fmt, *args):
-        pass
-
-
-@contextmanager
-def preview(base):
-    origin = urlparse(base)
-    require(origin.scheme == "http" and origin.hostname == "127.0.0.1" and origin.path == "/",
-            "Verify the declared loopback preview only")
-    server = None
-    try:
-        try:
-            server = ThreadingHTTPServer((origin.hostname, origin.port), partial(LocalHandler, directory="site"))
-        except OSError as exc:
-            if exc.errno != errno.EADDRINUSE:
-                raise
-        if server:
-            threading.Thread(target=server.serve_forever, daemon=True).start()
-        for route in ("", "wiki/sources/", "wiki/llm-wiki/"):
-            with urlopen(base + route, timeout=5) as response:
-                data = response.read().decode()
-                article = read(Path("site", route, "index.html")).split("<article", 1)[1].split("</article>")[0]
-                require(response.status == 200 and response.url == base + route and article in data,
-                        f"Existing listener differs from built content: {route}")
-        yield
-    finally:
-        if server:
-            server.shutdown()
-            server.server_close()
-
-
 def verify_reader(base):
-    check_citation_fixtures()
-    run(sys.executable, "scripts/sync_mkdocs_material.py")
-    run(sys.executable, "-m", "mkdocs", "build", "--strict")
+    require(urlparse(base).hostname == "127.0.0.1", "Expected a loopback preview")
+    run(sys.executable, "scripts/test_source_citations.py")
+    citations = run(sys.executable, "scripts/check_rendered_source_citations.py",
+                    "--output", OUTPUT / "citations.json")
     links = verify_internal_links()
-    with preview(base):
-        os.environ["WIKI_URL"] = base
-        return f"Checked {links} local destinations including anchors.\n" + run(
-            "node", "scripts/check_wiki_browser.mjs").strip()
+    for route in ("", "wiki/sources/", "wiki/llm-wiki/", "graph/", "llms.txt"):
+        local = Path("site", route)
+        if local.is_dir():
+            local /= "index.html"
+        with urlopen(base + route, timeout=15) as response:
+            require(response.status == 200 and response.url == base + route and
+                    response.read() == local.read_bytes(), f"Unexpected preview for {route}")
+    os.environ["WIKI_URL"] = base
+    return (f"Checked {links} local destinations including anchors. {citations.strip()}\n"
+            + run("node", "scripts/check_wiki_browser.mjs").strip())
+
+
+def production_tests():
+    suites = sorted(str(p) for p in Path("scripts").glob("*.test.mjs"))
+    tests = run("node", "--test", "--test-concurrency=1", *suites)
+    print("\n".join(tests.splitlines()[-8:]))
+    run("node", "scripts/standard-proposal-cli.mjs", "check", "--all")
+    run("node", "scripts/design-validator.mjs", "lint", "DESIGN.md")
+    run("node", "scripts/sync-runtime-assets.mjs", "--check")
+    run("node", "scripts/check-zensical-runtime.mjs")
+    run("uv", "lock", "--check")
+    run("npm", "audit", "--audit-level=moderate")
+    run("uv", "run", "--no-sync", "pip-audit", "--local")
+    checked = run("node", "--test", "--test-name-pattern=^full-profile (module and CLI|reporting leaves|"
+                  "proof validation|proof overlays|reporting requires)|^offline lifecycle core|"
+                  "^upgrade requires dry-run", "scripts/conformance-cli.test.mjs", cwd=STANDARD)
+    require("pass 7" in checked, "Missing lifecycle or receipt tests")
+    require("jj:phase" in read("AGENTS.md"), "Missing development-turn instruction")
+    return "Release, lock, renderer, runtime, design, intake, service, provenance, report and lifecycle tests passed."
+
+
+def graph_tests():
+    run(sys.executable, "-I", "-B", "scripts/graphify-update.py", "--check")
+    run(sys.executable, "-I", "-B", "scripts/check-graphify-inputs.test.py")
+    print(run("node", "scripts/check-graphify-assets.mjs").strip())
+    return run("node", "scripts/check-graph-browser.mjs").strip()
+
+
+def appearance_tests():
+    # Only the synthetic fixtures can reuse a fingerprinted result. Always check the actual build.
+    subprocess.run(["node", "scripts/check-visual-fixtures.mjs"], check=True)
+    subprocess.run(["node", "scripts/check-cui-appearance.mjs"], check=True)
+    return "Input-bound visual fixtures and both browser engines on the current Health CUI output passed."
 
 
 def main():
@@ -268,6 +277,15 @@ def main():
                                     "location": "scripts/verify_wiki.py",
                                     "details": {"inputManifestSha256": fingerprint}}], "results": outcome})
 
+    subprocess.run(["npm", "run", "build"], check=True)
+    gate("production", production_tests(), {
+        "DESIGN-001": ["design-source", "design-fixtures"],
+        "DESIGN-002": ["header-source", "header-fixtures"],
+        "RENDER-001": ["dependencies"], "PROV-001": ["turn-policy"],
+        "VERIFY-001": ["toolchain"], "VERIFY-002": ["report-fixtures"],
+        "RUNTIME-002": ["service-fixtures"], "UPDATE-001": ["lifecycle-fixtures"],
+        "UPDATE-002": ["record-validation", "lifecycle-fixtures", "approval-fixtures",
+                       "release-fixtures", "remote-write-fixtures"]})
     gate("portable", verify_bundle(), {
         "CORE-001": ["canonical-source"], "CORE-002": ["manifest"],
         "OKF-001": ["okf-validation", "source-identity", "lossless-fixtures"],
@@ -281,9 +299,19 @@ def main():
         "PROMPT-002": ["policy-source", "response-fixtures"]},
         ["secrets-and-authorization", "personal-and-confidential-data",
          "copyright-licensing-and-retention", "untrusted-and-generated-content"])
+    status = run("node", "scripts/dev-service.mjs", "status")
+    gate("managed-service", status.strip(), {"RUNTIME-002": ["live-service"]})
     gate("reader", verify_reader(manifest["capabilities"]["human_wiki_url"]), {
         "HUMAN-001": ["strict-build", "http", "browser-navigation"],
+        "RENDER-001": ["browser-network"], "RUNTIME-001": ["canonical-http"],
         "LINK-002": ["renderer-fixtures", "built-citations", "browser-citations"]})
+    gate("graph", graph_tests(), {"GRAPH-001": ["publication", "browser-2d", "browser-3d"]})
+    gate("visual", appearance_tests(), {
+        "DESIGN-001": ["browser-layout", "browser-defaults", "browser-saved-preferences", "browser-appearance"],
+        "DESIGN-002": ["browser-chromium", "browser-webkit", "browser-header-interaction",
+                       "browser-header-reflow", "browser-header-surface", "browser-header-tones"]})
+    provenance = json.loads(run("node", "scripts/check-provenance.mjs", "--mode", "maintainer", "--json"))
+    require(provenance["status"] == "pass", "Maintainer provenance failed")
     require(snapshot() == before, "Verification changed repository inputs")
     schema = "https://denchco.github.io/knowledge-base-wiki-documentation/schema/"
     save(receipt_path, {
@@ -292,10 +320,11 @@ def main():
         "startedAt": started, "completedAt": now(),
         "environment": {"runtime": "Python", "runtimeVersion": platform.python_version(),
                         "platform": sys.platform, "architecture": platform.machine(),
-                        "tools": {"node": run("node", "-v").strip(), "mkdocs": run("mkdocs", "--version").split()[2]}},
+                        "tools": {"node": run("node", "-v").strip(), "zensical": version("zensical"),
+                                  "graphifyy": version("graphifyy")}},
         "canonicalMutation": {"status": "pass", "changedPaths": [],
                               "method": "SHA-256 of tracked and nonignored files before and after"},
-        "gates": gates})
+        "gates": gates, "provenance": provenance})
     report = json.loads(run("node", STANDARD / "scripts/full-profile-report.mjs",
                             "--target", ".", "--receipt", receipt_path))
     save(report_path, report)

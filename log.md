@@ -1546,3 +1546,9 @@
 - Updated the operating records, evidence matrix, reader guide and installation instructions to describe Zensical and the managed local service. Removed the replaced Material build configuration, dependencies and adapter. Historical log entries and the legacy public URL remain intact.
 - The managed site's search and all 68 source references passed Chromium and WebKit on desktop and mobile. Both graph views passed search, interaction and rendering checks in both engines at both sizes. The production proof runner now checks the exact release, locks, runtime, source data, visual behaviour, graph, provenance, service identity and proposal lifecycle.
 - The complete production receipt and the isolated Pages build remain to be checked. The independent Starlight dependency audit remains outside the primary profile.
+
+## 2026-12-17 17:06 UTC — Checked the final production tree and managed preview
+
+- The separate staging build passed strict mode and refreshed all 284 HTML articles and Markdown alternatives without clearing the active preview. Verified search, source citations, responsive tables, local Mermaid, width and appearance behaviour. The source export reproduced all 96 bundle files byte for byte. No existing raw or derived artefact changed.
+- The first generic header run timed out under load. The revised fixture suite shares geometry scenarios, exercises keyboard journeys separately and checks both browser engines. It only reuses synthetic evidence when input and output digests match. The active wiki runs its own checks each time.
+- The final phase command rebuilds and audits the primary site, validates graph and source integrity, checks launchd identity, runs the release report builder and records the outcome in Jujutsu. See output/verification/receipt.json and output/verification/conformance-report.json for the current result. Starlight's independent audit findings and VAL-008 remain open. Nothing was published externally.

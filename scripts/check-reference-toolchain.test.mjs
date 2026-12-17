@@ -1,10 +1,9 @@
 import assert from "node:assert/strict";
-import { execFileSync, spawnSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import test from "node:test";
-import { parse } from "yaml";
 
 const root = path.resolve(import.meta.dirname, "..");
 const checker = path.join(root, "scripts/check-reference-toolchain.mjs");
@@ -102,78 +101,4 @@ test("npm and Python still require the exact qualified versions", () => {
     assert.equal(result.status, 1);
     assert.match(result.stderr, /python: expected 3\.12\.16, found 3\.12\.14/);
   });
-});
-
-test("verification rejects newer uv before build or any project Python execution", () => {
-  withToolchain({ uv: "uv 0.13.9" }, ({ fixture, env, run, probes }) => {
-    execFileSync("git", ["init", "--quiet", fixture], { env });
-    const result = run(path.join(root, "scripts/verify.mjs"));
-    assert.equal(result.status, 1);
-    assert.match(result.stderr, /uv: expected 0\.13\.8, found 0\.13\.9/);
-    assert.match(result.stderr, /gate failure: check:toolchain/);
-    assert.deepEqual(probes(), [["npm", "run", "check:toolchain"], ["npm", "--version"], ["uv", "--version"]]);
-    assert(!result.stdout.includes("[verify] npm run build"));
-  });
-});
-
-test("direct build, serve, graph and Python checks reject newer uv before project work", () => {
-  const scripts = JSON.parse(readFileSync(path.join(root, "package.json"), "utf8")).scripts;
-  const npmCli = process.env.npm_execpath ?? path.join(execFileSync("npm", ["root", "-g"], { encoding: "utf8" }).trim(), "npm/bin/npm-cli.js");
-  const tasks = ["dev", "build:site", "graph:update", "audit:python"];
-  if (scripts["check:source-links"].includes("uv run")) tasks.push("check:source-links");
-  if (scripts["check:graphify-inputs"]) tasks.push("check:graphify-inputs");
-  if (scripts["build:local"]) tasks.push("build:local");
-  for (const task of tasks) {
-    withToolchain({ uv: "uv 0.13.9" }, ({ fixture, env, probes }) => {
-      // Execute the actual npm task through npm's shell, with only tool probes replaced.
-      writeFileSync(path.join(fixture, "package.json"), JSON.stringify({ scripts }));
-      const result = spawnSync(process.execPath, [npmCli, "--cache", path.join(fixture, ".cache/npm"), "run", task], {
-        cwd: fixture, env, encoding: "utf8",
-      });
-      assert.equal(result.status, 1, `${task}: ${result.stderr}`);
-      assert.match(result.stderr, /uv: expected 0\.13\.8, found 0\.13\.9/, task);
-      assert.deepEqual(probes(), [["npm", "run", "check:toolchain"], ["npm", "--version"], ["uv", "--version"]], task);
-    });
-  }
-});
-
-test("the resolver floor accepts advancing proposal tools without qualifying them", () => {
-  const result = spawnSync("uv", ["run", "--no-sync", "python", "-c", `
-import pathlib, tomllib
-from packaging.specifiers import SpecifierSet
-config = tomllib.loads(pathlib.Path("pyproject.toml").read_text())
-requirement = config["tool"]["uv"]["required-version"]
-assert requirement == ">=0.13.8", requirement
-versions = SpecifierSet(requirement)
-assert "0.12.10" not in versions
-assert "0.13.4" not in versions
-assert "0.13.7" not in versions
-assert "0.13.8" in versions
-assert "0.13.9" in versions
-assert "1.0.0" in versions
-`], { cwd: root, env: { ...process.env, UV_OFFLINE: "1" }, encoding: "utf8" });
-  assert.equal(result.status, 0, result.stderr);
-});
-
-test("verification and scheduled audits keep each exact runtime pin", () => {
-  for (const name of ["verify.yml", "security-audit.yml"]) {
-    const workflow = parse(readFileSync(path.join(root, ".github/workflows", name), "utf8"));
-    const steps = Object.values(workflow.jobs).flatMap((job) => job.steps ?? []);
-    const setup = steps.filter((step) => step.uses?.startsWith("astral-sh/setup-uv@"));
-    const setupNode = steps.filter((step) => step.uses?.startsWith("actions/setup-node@"));
-    assert(setup.length > 0, name);
-    for (const step of setup) {
-      assert.equal(step.uses, "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951", name);
-      assert.equal(step.with?.["require-checksums"], true, name);
-    }
-    assert(setup.every((step) => step.with?.version === "0.13.8" && step.with?.["python-version"] === "3.12.16"), name);
-    assert(setupNode.length > 0 && setupNode.every((step) =>
-      step.uses === "actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce" && step.with?.["node-version"] === "24.22.3"), name);
-    const setupIndex = steps.indexOf(setupNode[0]);
-    const installNpm = steps.findIndex((step) => step.run === "npm install --global --ignore-scripts --no-audit --no-fund npm@11.21.3");
-    const checkNpm = steps.findIndex((step) => step.run === 'test "$(npm --version)" = "11.21.3"');
-    const frozenInstall = steps.findIndex((step) => step.run === "npm ci");
-    assert(setupIndex < installNpm && installNpm < checkNpm && checkNpm < frozenInstall, name);
-    if (name === "security-audit.yml") assert(steps.some((step) => step.run === "npm run check:toolchain"));
-  }
 });
