@@ -162,7 +162,9 @@ function isExternalTarget(value) {
 }
 
 function isMirroredDocPath(value) {
-  return value.endsWith('.md') || value.endsWith('.json');
+  if (rootMarkdownFiles.includes(value)) return true;
+  const directories = value.endsWith('.md') ? markdownDirs : value.endsWith('.json') ? jsonDirs : [];
+  return directories.some(dir => value.startsWith(dir + '/'));
 }
 
 function toRepoRelativePath(sourceRelativePath, targetPath) {

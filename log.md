@@ -1507,3 +1507,9 @@
 - Adapted both mirrors for portable Markdown and numeric source references. Retained the blue and cyan theme, increased reading contrast and brought evidence ahead of maintenance in navigation. Mapped three existing companion bibliographies separately, bringing the register to 40 records. Historical sources and agent instructions remain distinct.
 - The initial strict Material build and alternate 282-page build passed. The first Chromium and WebKit run covered 97 reader routes. Phone inspection revealed horizontally scrolling evidence tables. The updated rows now reflow with column labels, and a cited source row is highlighted. The exact final tree still needs the full profile check.
 - The prior Material environment had audit findings. Installed and audited a separate pinned Material environment and the exact release verifier with no findings in either. The alternate Astro dependency tree needs separate review.
+
+## 2026-12-17 16:45 UTC — Verified the alternate wiki and repaired linked-file routes
+
+- Compared the Starlight dependency lock, Pages subpath, built routes and source targets. Kept the Page theme and Starlight version. Applied the compatible Astro 6 lock refresh that passed a strict Node 22.12 install and a 282-page build in an isolated copy. The local frozen build also passed.
+- Updated the mirror to distinguish mirrored Markdown from linked prototype README files. Corrected the index redirect to use the configured base. Rechecked all 840 local article links in the alternate output and 658 in Material with no missing destinations or fragments.
+- npm audit for the alternate build improved from 24 to 13 findings, including one critical. Fixes outside the compatible range require a separate theme and runtime migration. Vite still warns about optional TTF and OTF fallbacks. The packaged WOFF and WOFF2 files are present. No publication took place.
