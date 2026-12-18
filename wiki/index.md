@@ -6,6 +6,10 @@ okf_version: "0.2"
 
 Read the [programme overview](overview/health-cui-overview.md) for the history. The nine formal standards were deprecated in 2019. Historical priorities describe a particular edition. [SRC-033](sources.md#src-033)
 
+## Restored guidance and React controls
+
+Compare the [NHS CUI restoration](source-notes/nhs-cui-restoration.md) with [Clinical CUI for React](source-notes/clinical-cui.md). The library project includes 45 illustrated pages from the archive. [Try three controls](mappings/clinical-cui-react.md) alongside the guide illustrations.
+
 ## Follow a design decision
 
 - [Patient identity](guidance-domains/patient-identification.md), [medication](guidance-domains/medication.md) and [decision support](guidance-domains/alerts-and-decision-support.md).

@@ -11,6 +11,10 @@ title: "Health CUI Overview"
 - The localized corpus in this repo includes the toolkit source mirror plus 58 bundled guidance PDFs and crib sheets copied from the sample website inside that mirror.
 - NHS retrospective sources state that nine Common User Interface standards were published in 2010 and deprecated in 2019.
 
+## Two later projects
+
+[Microsoft’s toolkit examples](viewable-ui-examples.md) show how the programme applied its guidance. The [NHS CUI restoration](../source-notes/nhs-cui-restoration.md) preserves later NHS editions. [Clinical CUI for React](../source-notes/clinical-cui.md) reuses the restoration’s illustrated pages and provides an independent web implementation. The [component comparison](../mappings/clinical-cui-react.md) pairs the restored figures with working React controls. [SRC-040](../sources.md#src-040), [SRC-003](../sources.md#src-003), [SRC-004](../sources.md#src-004)
+
 ## How to use this wiki
 
 Follow the [evidence matrix](../evidence-matrix.md) for dates and limits. For a design review, compare [three historical rules with their React interpretations](../mappings/clinical-cui-react.md). The [bundle index](../index.md) groups paths for readers and maintainers.

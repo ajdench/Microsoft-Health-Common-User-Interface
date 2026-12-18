@@ -1,6 +1,72 @@
 # Microsoft Health Common User Interface
 
-Start with the [programme overview](wiki/overview/health-cui-overview.md). Microsoft and the NHS developed guidance and controls for clinical interfaces. The nine formal standards were deprecated in 2019. [SRC-033](wiki/sources.md#src-033)
+Microsoft and the NHS developed [Health CUI](wiki/overview/health-cui-overview.md) to make clinical interfaces more consistent. Microsoft published [design guidance and a toolkit](wiki/overview/history-and-context.md) in 2007. The NHS deprecated the nine formal standards in 2019. [SRC-029](wiki/sources.md#src-029), [SRC-033](wiki/sources.md#src-033)
+
+## Two independent CUI projects
+
+<div class="cui-projects" markdown="1">
+
+<div class="cui-project cui-archive" markdown="1">
+
+**[NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md)**
+
+Marcus Baw restored the NHS archive. Read the original PDFs alongside 50 illustrated transcriptions.
+
+[pacharanero/nhs-cui](https://github.com/pacharanero/nhs-cui)
+
+</div>
+
+<div class="cui-project cui-react" markdown="1">
+
+**[Clinical CUI for React](wiki/source-notes/clinical-cui.md)**
+
+Gabe Rijpma’s project includes 45 pages from the restoration and implements the guidance in React.
+
+[giussepe198/common-user-interface](https://github.com/giussepe198/common-user-interface)
+
+</div>
+
+</div>
+
+## Compare the components
+
+The 2015 NHS illustrations show the design intent. Try the React controls with fictional data. These are interface examples only. [SRC-003](wiki/sources.md#src-003), [SRC-004](wiki/sources.md#src-004)
+
+<div class="cui-gallery" markdown="1">
+
+<div class="cui-example" data-example="patient" markdown="1">
+
+![Illustrated banner with the patient name and identifiers in the first row and collapsed contact and allergy sections below.](raw/sources/references/cui-component-images/patient-banner.png)
+
+*Patient Banner, figure 1, page 10.* [Compare design choices](wiki/mappings/clinical-cui-react.md#patient-banner)
+
+</div>
+
+<div class="cui-example" data-example="medicine" markdown="1">
+
+![Historical medication line with distinct labels for strength, dose and route. This is a layout example only.](raw/sources/references/cui-component-images/medication-line.png)
+
+*Medication Line, section 3.3.8, page 11.* [Compare design choices](wiki/mappings/clinical-cui-react.md#medication-line)
+
+</div>
+
+<div class="cui-example" data-example="support" markdown="1">
+
+![Three status buttons, from neutral grey to orange, with a further mark for a change in service availability.](raw/sources/references/cui-component-images/decision-support.png)
+
+*Decision Support, figure 3, page 8.* [Compare design choices](wiki/mappings/clinical-cui-react.md#decision-support-availability)
+
+</div>
+
+</div>
+
+<div class="cui-credit" markdown="1">
+
+Figures © 2013 Health and Social Care Information Centre. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). React controls © 2026 Gabe Rijpma, [Apache 2.0](wiki/source-notes/clinical-cui.md#source-and-licences).
+
+</div>
+
+[See ten React screens](wiki/source-notes/clinical-cui.md#worked-screens) · [Browse the archived figures](wiki/source-notes/nhs-cui-restoration.md#guide-illustrations) · [View Microsoft’s original examples](wiki/overview/viewable-ui-examples.md#wiki-ui-preview-gallery)
 
 ## Read the evidence
 

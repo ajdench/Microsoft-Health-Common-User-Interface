@@ -38,6 +38,8 @@ title: "Research Scope Status"
 
 The [restoration and library comparison](../../derived/inventories/cui-repository-comparison.md) added 18 editions to the local holdings. It also resolved a duplicate banner link. These findings reopen edition-level comparisons. The original supplier, release and Silverlight gaps remain unchanged.
 
+The [figure collection](../source-notes/nhs-cui-restoration.md#guide-illustrations) and [React screen gallery](../source-notes/clinical-cui.md#worked-screens) now distinguish original guidance from implementation choices. [Three working examples](../mappings/clinical-cui-react.md) demonstrate a limited set of states with fictional data. The historical Silverlight experiences remain unavailable.
+
 ## Current priority
 
 The [Medication Line comparison](../entities/medication-and-prescribing-rules.md) resolved seven statements. The [table comparison](../entities/clinical-data-state-rules.md) located a conflicting reference in both editions.

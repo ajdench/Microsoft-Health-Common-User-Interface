@@ -5,6 +5,45 @@ title: "NHS CUI restoration"
 
 # NHS CUI restoration
 
+[pacharanero/nhs-cui](https://github.com/pacharanero/nhs-cui) preserves the NHS publications that followed the [original Microsoft and NHS programme](../overview/health-cui-overview.md). Marcus Baw restored the PDFs, text, tables and illustrations. [Clinical CUI for React](clinical-cui.md) includes 45 of these illustrated pages and adds working controls. [Compare three examples](../mappings/clinical-cui-react.md). [SRC-003](../sources.md#src-003), [SRC-004](../sources.md#src-004)
+
+## Guide illustrations
+
+These five original images come from the 23 June 2015 NHS editions. They match the copies in both repositories. The patient details are illustrative. The medication example shows layout only. [SRC-005](../sources.md#src-005), [SRC-006](../sources.md#src-006)
+
+### Patient banner
+
+The first row keeps identity visible. The second row expands to show contact information and allergies. Compare figures 1 and 2 on page 10 of `Patient Banner.pdf` in the [patient identification bundle](../../derived/inventories/patident-zip-inventory.md).
+
+<div class="cui-figures" markdown="1">
+
+![Figure 1. The collapsed banner keeps the patient name, birth date, gender and NHS number above a single contact row.](../../raw/sources/references/cui-component-images/patient-banner.png)
+
+![Figure 2. The expanded banner shows the five detail sections below the identity row.](../../raw/sources/references/cui-component-images/patient-banner-expanded.png)
+
+</div>
+
+### Medication and decision support
+
+<div class="cui-screens" markdown="1">
+
+![Medication line with separate labels for strength, dose and route.](../../raw/sources/references/cui-component-images/medication-line.png)
+[Medication Line, page 11](../../derived/normalized-markdown/nhs-cui-restored/medline.md#page-11)
+
+![Three versions of the Decision Support button use grey, orange and a change marker.](../../raw/sources/references/cui-component-images/decision-support.png)
+[Decision Support, figure 3, page 8](../../derived/normalized-markdown/nhs-cui-restored/decsupport.md#page-8)
+
+![The expanded service list shows green ticks, red crosses, grey labels and a tooltip about an unavailable service.](../../raw/sources/references/cui-component-images/decision-support-list.png)
+[Decision Support, figure 5, page 10](../../derived/normalized-markdown/nhs-cui-restored/decsupport.md#page-10)
+
+</div>
+
+In figure 5, a green tick means running, a red cross means available but stopped, and grey text means unavailable. The lines at the edge of the image connect to annotations on the original page.
+
+Figures © 2013 Health and Social Care Information Centre. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). See the [figure and PDF records](../../raw/metadata/cui-component-images.json) and [image checksums](../../raw/manifests/cui-component-images.json).
+
+## How the collection was restored
+
 Marcus Baw’s [preservation record](https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/preservation.md) describes an independent reconstruction of the [2016 NHS guidance index](nhs-archived-user-interface-guidance-2016.md). Use it to locate a page or illustration. Check the PDF before attributing wording or a priority to the programme.
 
 ## What the archive preserves

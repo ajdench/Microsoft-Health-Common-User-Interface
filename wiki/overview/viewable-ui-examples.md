@@ -5,6 +5,8 @@ title: "Viewable UI Examples"
 
 # Viewable UI Examples
 
+Start here for **Microsoft’s original sample website**. For later work, see the [restored NHS figures](../source-notes/nhs-cui-restoration.md#guide-illustrations), [ten React screens](../source-notes/clinical-cui.md#worked-screens) and [three working controls](../mappings/clinical-cui-react.md). These come from two independent projects.
+
 ## Retrieved facts
 - The localized toolkit mirror includes a full sample website under `raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/`.
 - That sample website preserves ASP.NET sample pages, design-guidance quick-guide pages, showcase thumbnails, a small WMV media file, and a downloadable Care Pathways demonstrator MSI.
@@ -19,7 +21,7 @@ title: "Viewable UI Examples"
 - The original live Silverlight web experiences do not appear to remain publicly viewable now.
 
 ## Wiki UI preview gallery
-These mirrored previews are included so the Astro/Starlight wiki UI can show representative surviving artefacts directly on the page. The set below prefers actual UI-heavy examples over generic showcase thumbnails.
+The toolkit site preserved these five images of controls and workflows. They show the original examples as static images. [SRC-040](../sources.md#src-040)
 
 ![Medication preview example](../../raw/sources/toolkit/mscui/Solutions/Main/Microsoft.Cui.SampleWebsite/DesignGuide/QuickGuides/SearchPrescribe/images/msp2190.png)
 
