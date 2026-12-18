@@ -151,6 +151,10 @@ def verify_evidence():
     require(read("log.md").startswith("# Log") and "## " in read("log.md"), "Missing research log")
     print(run(sys.executable, "scripts/build_cui_comparison.py", "--check").strip())
     print(run(sys.executable, "scripts/acquire_cui_component_images.py", "--check").strip())
+    for script in ("scripts/capture_clinical_gallery.py", "scripts/acquire_cui_gallery_images.py",
+                   "tools/cui-guidance/build.py"):
+        print(run(sys.executable, script, "--check").strip())
+    print(run("node", "scripts/build_cui_catalogue.mjs", "--check").strip())
     for collection in ("clinical-cui-components", "clinical-cui-screens"):
         manifest = json.loads(read(f"raw/manifests/{collection}.json"))
         require(sha(manifest["metadata"]) == manifest["metadata_sha256"], collection)
@@ -191,7 +195,8 @@ def verify_internal_links():
     """Include sibling evidence paths that the standalone OKF export cannot resolve."""
     root = Path("site")
     count = 0
-    for page in [root / "index.html", *(root / "wiki").rglob("index.html")]:
+    for page in [root / "index.html", root / "derived/inventories/clinical-cui-gallery/index.html",
+                 *(root / "wiki").rglob("index.html")]:
         article = read(page).split("<article", 1)[1].split("</article>", 1)[0]
         base = "https://wiki.invalid/" + page.parent.relative_to(root).as_posix() + "/"
         for href in re.findall(r'(?:href|src)="([^"]+)"', article):
@@ -221,6 +226,7 @@ def verify_reader(base):
         with urlopen(base + route, timeout=15) as response:
             require(response.status == 200 and response.url == base + route and
                     response.read() == local.read_bytes(), f"Unexpected preview for {route}")
+    print(run("node", "tools/clinical-cui-demo/check-gallery.mjs", "site/assets/clinical-cui").strip())
     os.environ["WIKI_URL"] = base
     return (f"Checked {links} local destinations including anchors. {citations.strip()}\n"
             + run("node", "scripts/check_wiki_browser.mjs").strip())

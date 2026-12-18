@@ -80,20 +80,88 @@ async function navigation(page, mobile) {
 
 async function componentExamples(page) {
   const projects = ['wiki/source-notes/nhs-cui-restoration/', 'wiki/source-notes/clinical-cui/']
-  const routes = [...projects, 'wiki/mappings/clinical-cui-react/']
+  const full = 'wiki/controls/clinical-cui-gallery/'
+  const comparison = 'wiki/mappings/clinical-cui-react/'
+  const routes = [...projects, full, comparison]
   const top = page.locator('.md-nav--primary > ul > li > a.md-nav__link')
-  assert.deepEqual(await top.evaluateAll(items => items.slice(1, 4).map(a => a.href)),
+  assert.deepEqual(await top.evaluateAll(items => items.slice(1, 5).map(a => a.href)),
     routes.map(route => new URL(route, base).href))
   assert.deepEqual(await page.locator('.cui-project strong a').evaluateAll(items => items.map(a => a.href)),
     projects.map(route => new URL(route, base).href))
-  const gallery = page.locator('.cui-gallery')
-  const tabs = gallery.getByRole('tab')
-  await expect(tabs).toHaveCount(3)
-  for (const [index, kind] of ['patient', 'medicine', 'support'].entries()) {
-    if (index) await tabs.nth(index - 1).press('ArrowRight')
-    await expect(tabs.nth(index)).toHaveAttribute('aria-selected', 'true')
-    const panel = gallery.getByRole('tabpanel')
-    await expect(panel).toHaveAttribute('data-example', kind)
+  const gallery = page.locator('.cui-library')
+  const frame = gallery.locator('iframe')
+  const loaded = async name => {
+    await expect(frame).toHaveAttribute('data-name', name)
+    await expect(frame).toHaveAttribute('sandbox', 'allow-scripts')
+    await expect(frame.contentFrame().locator('#root[data-ready="true"]')).toHaveAttribute('data-component', name)
+    await expect(gallery.locator('.cl-message')).toBeEmpty()
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1))
+  }
+  await loaded('PatientBanner')
+  const guide = gallery.locator('.cl-guide')
+  await expect(guide).toContainText('Microsoft Health CUI')
+  await expect(guide).toContainText('PAB-0006')
+  await expect(guide.locator('a')).toHaveAttribute('href', /#pdf-page-10$/)
+  await gallery.locator('.cui-zoom').first().click()
+  await expect(page.locator('dialog.cui-viewer img')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await gallery.locator('.cl-browse').click()
+  await expect(gallery.locator('.cl-entry')).toHaveCount(266)
+  await gallery.locator('.cl-entry').first().press('End')
+  await expect(gallery.locator('.cl-entry').last()).toBeFocused()
+  await page.keyboard.press('Escape')
+  const field = gallery.getByRole('searchbox')
+  await field.fill('zzzz-invalid')
+  await expect(gallery.locator('.cl-feedback')).toContainText('No components match')
+  await field.fill('PAB-0006')
+  await field.press('Enter')
+  await loaded('PatientBanner')
+  await field.fill('CalendarPicker')
+  await field.press('ArrowDown')
+  await page.keyboard.press('Enter')
+  await loaded('CalendarPicker')
+  await gallery.locator('.cl-theme').click()
+  await loaded('CalendarPicker')
+  await expect(frame.contentFrame().locator('html')).toHaveAttribute('data-theme', 'dark')
+  await gallery.locator('.cl-expand').click()
+  await expect(gallery.locator('.cl-full')).toBeVisible()
+  assert.ok((await frame.boundingBox()).width >= page.viewportSize().width * .9)
+  await frame.contentFrame().locator('body').press('Control+Escape')
+  await expect(gallery.locator('.cl-expand')).toHaveText('Expand')
+  await gallery.locator('.cl-reset').click()
+  await loaded('CalendarPicker')
+  await gallery.locator('.cl-filtered button').click()
+  const evidence = gallery.locator('.cl-evidence')
+  for (const [value,count] of [['microsoft',181], ['direct',132], ['illustrated',172], ['related',59], ['extension',75]]) {
+    await evidence.selectOption(value)
+    await expect(gallery.locator('.cl-entry')).toHaveCount(count)
+  }
+  await expect(guide).toContainText('No original match')
+  await gallery.locator('.cl-filtered button').click()
+  await gallery.locator('.cl-area').selectOption('Voice')
+  await gallery.locator('[data-name="SpeechEngine"].cl-entry').click()
+  await loaded('SpeechEngine')
+  await gallery.locator('.cl-open').click()
+  await page.waitForURL(new URL(full + '?component=SpeechEngine', base).href)
+  // The instant router updates the URL before replacing the homepage frame.
+  await expect(page.locator('article h1')).toContainText('Clinical CUI component gallery')
+  await expect(gallery).not.toHaveAttribute('data-home', 'true')
+  await loaded('SpeechEngine')
+  await field.fill('KeyboardShortcutList')
+  await field.press('Enter')
+  await loaded('KeyboardShortcutList')
+  await expect(guide.locator('strong')).toHaveText('NHS CUI archive')
+  await gallery.locator('.cl-filtered button').click()
+  await gallery.locator('[data-pick="PatientBanner"]').click()
+  await guide.locator('a').click()
+  await page.waitForURL(/patient-banner\/#pdf-page-10$/)
+  await expect(page.locator(':target')).toHaveText('PDF page 10')
+  await visit(page, new URL('derived/inventories/clinical-cui-gallery/', base).href)
+  await page.locator('article a[href$="?component=MedicationLine"]').click()
+  await loaded('MedicationLine')
+  await visit(page, new URL(comparison, base).href)
+  for (const kind of ['patient', 'medicine', 'support']) {
+    const panel = page.locator('.cui-example[data-example="' + kind + '"]')
     const iframe = panel.locator('iframe')
     await expect(iframe).toHaveAttribute('sandbox', 'allow-scripts')
     await iframe.scrollIntoViewIfNeeded()
@@ -116,6 +184,7 @@ async function componentExamples(page) {
     )).toBe(true)
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1))
   }
+  await visit(page, base.href)
   for (const [index, route] of projects.entries()) {
     // Exercise instant navigation, not just a direct visit to each note.
     if (index) await page.goBack()
