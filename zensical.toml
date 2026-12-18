@@ -4,12 +4,13 @@ site_description = "Microsoft Health Common User Interface guidance, archival ev
 site_url = "http://127.0.0.1:8247/"
 docs_dir = "docs"
 site_dir = "site"
-extra_css = ["assets/graph.css", "assets/content.css", "assets/layout-width.css", "assets/theme.css", "assets/health-cui.css", "assets/cui-examples.css"]
-extra_javascript = ["assets/vendor/mermaid.min.js", "assets/mermaid-adapter.js", "assets/wiki.js", "assets/layout-width.js", "assets/cui-examples.js"]
+extra_css = ["assets/graph.css", "assets/content.css", "assets/layout-width.css", "assets/theme.css", "assets/health-cui.css", "assets/cui-examples.css", "assets/cui-catalogue.css"]
+extra_javascript = ["assets/vendor/mermaid.min.js", "assets/mermaid-adapter.js", "assets/wiki.js", "assets/layout-width.js", "assets/cui-examples.js", "assets/cui-catalogue.js"]
 nav = [
   {"Start here" = "index.md"},
   {"NHS CUI restoration" = "wiki/source-notes/nhs-cui-restoration.md"},
   {"Clinical CUI for React" = "wiki/source-notes/clinical-cui.md"},
+  {"Component gallery" = "wiki/controls/clinical-cui-gallery.md"},
   {"Compare components" = "wiki/mappings/clinical-cui-react.md"},
   {"Read the evidence" = [
     {"Knowledge bundle" = "wiki/index.md"},
@@ -137,6 +138,7 @@ nav = [
     ]},
     {"Inventories" = [
       "derived/inventories/archive-support-inventory.md",
+      "derived/inventories/clinical-cui-gallery.md",
       "derived/inventories/cui-repository-comparison.md",
       "derived/inventories/guidance-document-inventory.md",
       "derived/inventories/patident-zip-inventory.md",
@@ -303,6 +305,8 @@ nav = [
       "derived/normalized-markdown/reference-context/telerik-pjd-primarycare-reference-2010.md"
     ]},
     {"Metadata" = [
+      "raw/metadata/clinical-cui-gallery.md",
+      "raw/metadata/cui-gallery-images.md",
       "raw/metadata/clinical-cui-components.md",
       "raw/metadata/clinical-cui-screens.md",
       "raw/metadata/cui-component-images.md",
@@ -325,6 +329,7 @@ nav = [
       "raw/metadata/toolkit-mscui.md"
     ]},
     {"Manifests" = [
+      "raw/manifests/cui-gallery-images.md",
       "raw/manifests/clinical-cui-components.md",
       "raw/manifests/clinical-cui-screens.md",
       "raw/manifests/cui-component-images.md",

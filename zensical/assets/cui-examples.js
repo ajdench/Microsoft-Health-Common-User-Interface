@@ -36,48 +36,6 @@
     panel.append(header, frame);
   }
 
-  function gallery(root) {
-    if (root.querySelector('[role="tablist"]')) return;
-    const panels = [...root.querySelectorAll('.cui-example')];
-    const list = element('div', 'cui-tabs');
-    list.setAttribute('role', 'tablist');
-    list.setAttribute('aria-label', 'Compare a guide illustration with a React control');
-    const tabs = panels.map(panel => {
-      const key = panel.dataset.example;
-      panel.id = 'compare-' + key;
-      panel.setAttribute('role', 'tabpanel');
-      const tab = element('button', 'cui-tab', labels.get(key));
-      tab.id = panel.id + '-tab';
-      tab.type = 'button';
-      tab.setAttribute('role', 'tab');
-      tab.setAttribute('aria-controls', panel.id);
-      panel.setAttribute('aria-labelledby', tab.id);
-      list.append(tab);
-      return tab;
-    });
-    function select(next) {
-      tabs.forEach((tab, index) => {
-        tab.setAttribute('aria-selected', String(index === next));
-        tab.tabIndex = index === next ? 0 : -1;
-        panels[index].hidden = index !== next;
-      });
-      mount(panels[next]);
-    }
-    tabs.forEach((tab, i) => {
-      tab.addEventListener('click', () => select(i));
-      tab.addEventListener('keydown', event => {
-        const target = {ArrowLeft: (i + tabs.length - 1) % tabs.length, ArrowRight: (i + 1) % tabs.length,
-          Home: 0, End: tabs.length - 1}[event.key];
-        if (!Number.isInteger(target)) return;
-        event.preventDefault();
-        select(target);
-        tabs[target].focus();
-      });
-    });
-    root.prepend(list);
-    select(0);
-  }
-
   function enlarge(img) {
     if (img.closest('button, a')) return;
     const trigger = element('button', 'cui-zoom');
@@ -116,11 +74,10 @@
     });
   }
 
+  document.addEventListener('cui:figures', event => event.target.querySelectorAll('img').forEach(enlarge));
+
   function render() {
-    document.querySelectorAll('.cui-gallery').forEach(gallery);
-    document.querySelectorAll('.cui-example, .cui-live').forEach(panel => {
-      if (!panel.closest('.cui-gallery')) mount(panel);
-    });
+    document.querySelectorAll('.cui-example, .cui-live').forEach(mount);
     document.querySelectorAll('.cui-example img, .cui-screens img, .cui-figures img').forEach(enlarge);
     document.querySelectorAll('.cui-credit, .cui-live').forEach(footer => {
       if (footer.querySelector('.cui-notices')) return;

@@ -39,7 +39,7 @@
     "prepare:appearance": "node scripts/prepare-wiki-appearance.mjs",
     "response:next-steps:check": "node scripts/development-next-steps.mjs",
     "graph:schema": "node scripts/graph-schema-discovery.mjs",
-    "sync": "uv run --frozen python scripts/sync_zensical.py && node tools/clinical-cui-demo/build.mjs",
+    "sync": "uv run --frozen python scripts/sync_zensical.py && node tools/clinical-cui-demo/build.mjs && node scripts/build_cui_catalogue.mjs --publish",
     "graph:update": "uv run --no-sync python -I -B scripts/graphify-update.py && node scripts/publish-graphify-assets.mjs",
     "build": "node scripts/check-reference-toolchain.mjs && npm run sync && node scripts/sync-runtime-assets.mjs && node scripts/prepare-local-zensical-config.mjs && npm run graph:update && npm run build:site",
     "build:site": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=scripts uv run --frozen zensical build -f zensical.local.toml --strict && node scripts/publish-local.mjs",

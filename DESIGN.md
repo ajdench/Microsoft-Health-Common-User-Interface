@@ -276,9 +276,11 @@ Use ordinary top-down Mermaid nodes with accessible titles and descriptions. Sho
 
 ### Repository and component comparisons
 
-Keep both project links directly below Start here. Separate the historical guide, the preserved screenshots and the live React controls with visible labels. Screenshots open at their original resolution. Provide alternative text and a keyboard route back to the article. Keep the guide images and the example frames on light surfaces so that the original colours retain their meaning. The surrounding page follows the reader’s palette.
+Keep both project links directly below Start here. Separate the historical guide, the preserved screenshots and the live React controls with visible labels. Screenshots open at their original resolution. Provide alternative text and a keyboard route back to the article. Keep the guide images on white surfaces. Start examples in the light theme. A separate theme control changes only the live example and resets its state. The surrounding page follows the reader’s palette.
 
-Use the local GB component build with fictional data in sandboxed frames. Limit messages to height changes from the corresponding frame. The guide figures and source links remain available without JavaScript.
+Use the shared catalogue on the homepage and in the component gallery. Show one sandboxed frame at a time with fictional data. Pair the control with an edition, page and qualification where evidence exists. Label related images and report gaps explicitly. Keep the search, area and evidence filters available on narrow screens. Place the comparison below the control when space is limited.
+
+Keep the three British walkthroughs available separately. Check the source window before accepting any frame message. For the full gallery also check its opaque origin and selected component. Accept only bounded height changes, ready or error states and keyboard exit. The text index retains guide figures and source links without JavaScript.
 
 ## Do's and Don'ts
 

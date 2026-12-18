@@ -1,3 +1,4 @@
+import { publishCatalogue } from '../../scripts/build_cui_catalogue.mjs';
 import { promises as fs } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -746,7 +747,7 @@ async function mirrorMarkdownFile(sourceAbsolutePath, descriptions, linkedArtifa
     transformedBody = reorderedBody;
   }
   // Keep the publication note below the featured examples on small screens.
-  const noteAtEnd = sourceRelativePath === 'index.md' || /class="cui-(gallery|screens|example)"/.test(body);
+  const noteAtEnd = sourceRelativePath === 'index.md' || /class="cui-(screens|example|library)"/.test(body);
   const article = leadingBody + contextNote + transformedBody;
   const rewrittenContent = await rewriteMarkdownLinks(
     noteAtEnd ? article + '\n\n' + canonicalNote : canonicalNote + article,
@@ -889,11 +890,12 @@ export async function syncRepoToDocs() {
   await publishLinkedArtifacts(linkedArtifacts);
 
   // Keep the alternate reader self-contained, including when built without the primary site.
-  for (const file of ['cui-examples.js', 'cui-examples.css']) {
+  for (const file of ['cui-examples.js', 'cui-examples.css', 'cui-catalogue.js', 'cui-catalogue.css']) {
     await fs.copyFile(path.join(repoRoot, 'zensical/assets', file), path.join(linkedAssetsRoot, file));
   }
   execFileSync(process.execPath, [path.join(repoRoot, 'tools/clinical-cui-demo/build.mjs'),
     path.join(linkedAssetsRoot, 'clinical-cui')], { cwd: repoRoot, stdio: 'inherit' });
+  publishCatalogue(docsRoot, linkedAssetsRoot);
 
   return { generatedAt };
 }
