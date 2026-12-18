@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import { globSync, readFileSync } from 'node:fs'
 import { chromium, webkit } from 'playwright'
+import { expect } from '@playwright/test'
 
 const base = new URL(process.env.WIKI_URL || 'http://127.0.0.1:8247/')
 const register = new URL('wiki/sources/', base)
@@ -77,6 +78,62 @@ async function navigation(page, mobile) {
 
 }
 
+async function componentExamples(page) {
+  const projects = ['wiki/source-notes/nhs-cui-restoration/', 'wiki/source-notes/clinical-cui/']
+  const routes = [...projects, 'wiki/mappings/clinical-cui-react/']
+  const top = page.locator('.md-nav--primary > ul > li > a.md-nav__link')
+  assert.deepEqual(await top.evaluateAll(items => items.slice(1, 4).map(a => a.href)),
+    routes.map(route => new URL(route, base).href))
+  assert.deepEqual(await page.locator('.cui-project strong a').evaluateAll(items => items.map(a => a.href)),
+    projects.map(route => new URL(route, base).href))
+  const gallery = page.locator('.cui-gallery')
+  const tabs = gallery.getByRole('tab')
+  await expect(tabs).toHaveCount(3)
+  for (const [index, kind] of ['patient', 'medicine', 'support'].entries()) {
+    if (index) await tabs.nth(index - 1).press('ArrowRight')
+    await expect(tabs.nth(index)).toHaveAttribute('aria-selected', 'true')
+    const panel = gallery.getByRole('tabpanel')
+    await expect(panel).toHaveAttribute('data-example', kind)
+    const iframe = panel.locator('iframe')
+    await expect(iframe).toHaveAttribute('sandbox', 'allow-scripts')
+    await iframe.scrollIntoViewIfNeeded()
+    const child = iframe.contentFrame()
+    await child.getByRole('radio').last().check()
+    if (kind === 'patient') {
+      await expect(child.locator('.cui-patient-banner__nhs')).toContainText('Not Known')
+      await child.getByRole('button', { name: 'Show more patient details' }).click()
+      await expect(child.getByText('Latex', { exact: true })).toBeVisible()
+    } else if (kind === 'medicine') {
+      await expect(child.locator('.cui-medication-line--multiline')).toContainText('STRENGTH')
+    } else {
+      await expect(child.locator('.cui-ds-ind__box--full')).toBeVisible()
+      const toggle = child.getByRole('button', { name: /Decision Support/ })
+      await toggle.press('Escape')
+      await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+    }
+    await expect.poll(() => child.locator('#example').evaluate(el =>
+      Math.abs(el.offsetHeight - innerHeight) <= 1 && document.documentElement.scrollWidth <= innerWidth + 1
+    )).toBe(true)
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1))
+  }
+  for (const [index, route] of projects.entries()) {
+    // Exercise instant navigation, not just a direct visit to each note.
+    if (index) await page.goBack()
+    await page.locator('.cui-project strong a').nth(index).click()
+    await page.waitForURL(new URL(route, base).href)
+    const pictures = page.locator('article .cui-zoom img')
+    await expect(pictures).toHaveCount(index ? 10 : 5)
+    await pictures.evaluateAll(images => Promise.all(images.map(img => img.decode())))
+    const trigger = page.locator('article .cui-zoom').first()
+    await trigger.click()
+    const viewer = page.locator('dialog.cui-viewer')
+    await viewer.getByRole('button', { name: 'Actual size' }).click()
+    await expect(viewer.locator('.cui-actual img')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(trigger).toBeFocused()
+  }
+}
+
 async function citations(page) {
   const selector = 'article sup > a[aria-label*="SRC-"]'
   for (const { url, ids } of cited) {
@@ -127,6 +184,7 @@ for (const engine of [chromium, webkit]) {
       })
       if (engine === chromium && width === 1440) await inspectBuilt(page)
       await navigation(page, width === 390)
+      await componentExamples(page)
       await citations(page)
       assert.deepEqual([...external], [], 'Unexpected external browser dependencies')
       assert.ok(assets.has('/assets/vendor/mermaid.min.js'))

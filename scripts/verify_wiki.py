@@ -150,6 +150,16 @@ def verify_evidence():
     require(not pages - inbound, f"Orphaned pages: {pages - inbound}")
     require(read("log.md").startswith("# Log") and "## " in read("log.md"), "Missing research log")
     print(run(sys.executable, "scripts/build_cui_comparison.py", "--check").strip())
+    print(run(sys.executable, "scripts/acquire_cui_component_images.py", "--check").strip())
+    for collection in ("clinical-cui-components", "clinical-cui-screens"):
+        manifest = json.loads(read(f"raw/manifests/{collection}.json"))
+        require(sha(manifest["metadata"]) == manifest["metadata_sha256"], collection)
+        files = json.loads(read(manifest["metadata"]))["files"]
+        for item in files:
+            require(sha(item["local_path"]) == item["sha256"], item["local_path"])
+            if collection == "clinical-cui-screens":
+                require(sha(Path("site/linked-repo") / item["local_path"]) == item["sha256"],
+                        f"Missing or changed example image: {item['local_path']}")
     return f"{len(entries)} registered records and {len(claims)} supported claims. All bundle pages linked."
 
 
@@ -226,6 +236,7 @@ def production_tests():
     run("node", "scripts/check-zensical-runtime.mjs")
     run("uv", "lock", "--check")
     run("npm", "audit", "--audit-level=moderate")
+    run("npm", "audit", "--prefix", "tools/clinical-cui-demo", "--audit-level=moderate")
     run("uv", "run", "--no-sync", "pip-audit", "--local")
     checked = run("node", "--test", "--test-name-pattern=^full-profile (module and CLI|reporting leaves|"
                   "proof validation|proof overlays|reporting requires)|^offline lifecycle core|"
