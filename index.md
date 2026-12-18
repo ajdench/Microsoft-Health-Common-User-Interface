@@ -30,33 +30,11 @@ Gabe Rijpma’s independent project reuses 45 pages from the restoration and imp
 
 ## Compare the components
 
-Compare the 2015 NHS figures with live React controls using fictional data. [SRC-003](wiki/sources.md#src-003), [SRC-004](wiki/sources.md#src-004)
+[Open the component gallery](wiki/controls/clinical-cui-gallery.md) to explore all 264 React components and two extra demonstrations alongside guidance and NHS figures. Use fictional data only. [SRC-004](wiki/sources.md#src-004), [SRC-003](wiki/sources.md#src-003)
 
-<div class="cui-gallery" markdown="1">
+<div class="cui-library" data-catalogue="true" data-home="true" markdown="1">
 
-<div class="cui-example" data-example="patient" markdown="1">
-
-![Illustrated banner with the patient name and identifiers in the first row and collapsed contact and allergy sections below.](raw/sources/references/cui-component-images/patient-banner.png)
-
-*Patient Banner, figure 1, page 10.* [Compare design choices](wiki/mappings/clinical-cui-react.md#patient-banner)
-
-</div>
-
-<div class="cui-example" data-example="medicine" markdown="1">
-
-![Historical medication line with distinct labels for strength, dose and route. This is a layout example only.](raw/sources/references/cui-component-images/medication-line.png)
-
-*Medication Line, section 3.3.8, page 11.* [Compare design choices](wiki/mappings/clinical-cui-react.md#medication-line)
-
-</div>
-
-<div class="cui-example" data-example="support" markdown="1">
-
-![Three status buttons, from neutral grey to orange, with a further mark for a change in service availability.](raw/sources/references/cui-component-images/decision-support.png)
-
-*Decision Support, figure 3, page 8.* [Compare design choices](wiki/mappings/clinical-cui-react.md#decision-support-availability)
-
-</div>
+[Browse the text index](derived/inventories/clinical-cui-gallery.md) or [compare three worked examples](wiki/mappings/clinical-cui-react.md).
 
 </div>
 

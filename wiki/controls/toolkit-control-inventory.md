@@ -27,6 +27,8 @@ title: "Toolkit Control Inventory"
 - Patient context and medication handling appear to be the most strategically important domains.
 
 ## Modern interpretation
+
+The [Clinical CUI gallery](clinical-cui-gallery.md) shows the corresponding React patterns and later additions. These examples come from an independent library. [SRC-004](../sources.md#src-004)
 - Likely modern component layers:
 - formatting primitives: identifier, date/time, name, contact, dosage.
 - context composites: patient banner, allergy summary, patient header.

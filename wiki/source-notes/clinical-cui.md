@@ -9,6 +9,8 @@ title: "Clinical CUI for React"
 
 ## Working controls
 
+[Explore all 264 public React components](../controls/clinical-cui-gallery.md) with a guide, an NHS figure or a note about missing evidence. The [text index](../../derived/inventories/clinical-cui-gallery.md) links each name to the implementation at the reviewed revision.
+
 Try the [patient banner](../mappings/clinical-cui-react.md#patient-banner), [medication line](../mappings/clinical-cui-react.md#medication-line) and [decision support indicator](../mappings/clinical-cui-react.md#decision-support-availability) alongside the corresponding guide figures. The examples use fictional inputs and the British configuration.
 
 <div class="cui-live" data-example="patient"></div>
@@ -57,7 +59,9 @@ Screens © 2026 Gabe Rijpma, Apache 2.0. The [screenshot records](../../raw/meta
 
 Gabe Rijpma’s [Common User Interface](https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2) is an independent implementation. The package manifest identifies `@clinical-cui/react` version `0.2.0`. The [capture record](../../raw/metadata/clinical-cui.json) identifies the project files read on 17 December 2026 and their hashes under `raw/sources/references/clinical-cui/`.
 
-Browse the [full library source tree](https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src) for the other controls. The [source inventory](../../raw/metadata/clinical-cui-components.json) and [component selection](../../raw/manifests/clinical-cui-components.json) identify 69 unmodified files. The wiki bundles the three controls with React 18.3.1 and a local example interface. It supplies empty British defaults for optional regional data and omits the Australian and New Zealand lists. The components run in isolated frames. [Source licence](https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/LICENSE) · [Project notice](https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/NOTICE.md).
+The [gallery capture](../../raw/metadata/clinical-cui-gallery.json) records 1,187 unmodified files from 18 December 2026, including the earlier selection at this revision. Each row in the recorded TSV identifies a path, size, SHA-256 and Git blob. The build checks the public exports and 254 preview definitions across 16 areas. It adapts the examples for an isolated frame with React 18.3.1. Examples include British, Australian and New Zealand contexts. The separately licensed medication lettering lists are excluded.
+
+Browse the [full library source tree](https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src) to inspect the original modules. The separate [walkthrough inventory](../../raw/metadata/clinical-cui-components.json) and [component selection](../../raw/manifests/clinical-cui-components.json) identify 69 unmodified files. The three walkthroughs use British defaults and omit regional tables. [Source licence](https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/LICENSE) · [Project notice](https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/NOTICE.md).
 
 ## Three ways to read the project
 
@@ -65,12 +69,12 @@ Browse the [full library source tree](https://github.com/giussepe198/common-user
 | --- | --- | --- |
 | `nhs-cui-documents/` | 53 link entries reduce to 52 document records. The project distributes 46 PDFs, one ZIP and one slide deck. | Four records point to omitted documents. A ZIP can contain multiple works. |
 | `docs/` | The source manifest names [the restoration](nhs-cui-restoration.md) at `c982f69afd7a81c519056f1af460978871e15c9f`. It records 45 illustrated pages and 2,302 image entries. | These are shared sources. Counting both sites as independent confirmation would give the same text double weight. |
-| `nhs-cui-react/` | The library documents guideline IDs, decisions and regional extensions. | The root README estimates 180 controls. The library README says 251. Neither figure is a tested count of exported controls. |
+| `nhs-cui-react/` | The wiki counts 264 named React component exports. Shared examples and non-component utilities are counted separately. | The root README estimates 180 controls. The library README says 251. Neither figure is a tested count of exported controls. |
 
 All 45 PDF hashes match files in the later restoration snapshot. The [comparison manifest](../../raw/manifests/cui-repository-comparison.json) records the two trees separately. The four omissions are `advdrugrisks`, `disambig`, `carepathways` and `cuidesignguide`. The duplicated patient banner explains the remaining difference between 50 and 45.
 
 ## How to use it
 
-Read the [three component comparisons](../mappings/clinical-cui-react.md) alongside the cited editions. The component descriptions and `DECISIONS.md` record implementation choices. The examples cover three controls with selected inputs. They do not establish library-wide accessibility, conformity or clinical performance.
+Read the [three component comparisons](../mappings/clinical-cui-react.md) alongside the cited editions. The component descriptions and `DECISIONS.md` record implementation choices. The walkthroughs cover three controls with selected inputs. The full gallery also uses simulated actions. Neither set establishes library-wide accessibility, conformity or clinical performance.
 
 The [project notice](https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/NOTICE.md) assigns Apache-2.0 to the React code and documentation. Check the terms of each [historical PDF](nhs-cui-restored-guidance.md) separately.

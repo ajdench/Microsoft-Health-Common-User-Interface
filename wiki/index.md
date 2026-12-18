@@ -8,12 +8,12 @@ Read the [programme overview](overview/health-cui-overview.md) for the history. 
 
 ## Restored guidance and React controls
 
-Compare the [NHS CUI restoration](source-notes/nhs-cui-restoration.md) with [Clinical CUI for React](source-notes/clinical-cui.md). The library project includes 45 illustrated pages from the archive. [Try three controls](mappings/clinical-cui-react.md) alongside the guide illustrations.
+Compare the [NHS CUI restoration](source-notes/nhs-cui-restoration.md) with [Clinical CUI for React](source-notes/clinical-cui.md). The library project includes 45 illustrated pages from the archive. [Explore all 264 React components](controls/clinical-cui-gallery.md) alongside historical guidance and NHS illustrations.
 
 ## Follow a design decision
 
 - [Patient identity](guidance-domains/patient-identification.md), [medication](guidance-domains/medication.md) and [decision support](guidance-domains/alerts-and-decision-support.md).
-- [Archived guidance](concepts/design-guidance.md) and [three documented React controls](mappings/clinical-cui-react.md).
+- [Archived guidance](concepts/design-guidance.md) and [the full component index](../derived/inventories/clinical-cui-gallery.md) or [three worked comparisons](mappings/clinical-cui-react.md).
 - [Toolkit controls](concepts/toolkit-controls.md) and [modern equivalents](modern-equivalents/README.md).
 
 ## From evidence to readers

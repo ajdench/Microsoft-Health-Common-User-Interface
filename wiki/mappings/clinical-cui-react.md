@@ -15,6 +15,8 @@ Figures © 2013 Health and Social Care Information Centre. Contains public secto
 
 </div>
 
+For the other controls, [open the full gallery](../controls/clinical-cui-gallery.md) or [browse the component index](../../derived/inventories/clinical-cui-gallery.md).
+
 ## Patient banner
 
 <div class="cui-example" data-example="patient" markdown="1">

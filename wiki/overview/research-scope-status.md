@@ -38,7 +38,7 @@ title: "Research Scope Status"
 
 The [restoration and library comparison](../../derived/inventories/cui-repository-comparison.md) added 18 editions to the local holdings. It also resolved a duplicate banner link. These findings reopen edition-level comparisons. The original supplier, release and Silverlight gaps remain unchanged.
 
-The [figure collection](../source-notes/nhs-cui-restoration.md#guide-illustrations) and [React screen gallery](../source-notes/clinical-cui.md#worked-screens) now distinguish original guidance from implementation choices. [Three working examples](../mappings/clinical-cui-react.md) demonstrate a limited set of states with fictional data. The historical Silverlight experiences remain unavailable.
+The [figure collection](../source-notes/nhs-cui-restoration.md#guide-illustrations) and [React screen gallery](../source-notes/clinical-cui.md#worked-screens) now distinguish original guidance from implementation choices. The [interactive gallery](../controls/clinical-cui-gallery.md) covers 264 public React components and two further examples at the recorded revision. The review links 191 entries to a specific guide page and 172 to at least one NHS figure. [Three walkthroughs](../mappings/clinical-cui-react.md) examine selected states. The demonstrations use fictional data. The historical Silverlight experiences remain unavailable.
 
 ## Current priority
 
@@ -51,4 +51,3 @@ The next priority is to compare the recovered admissions and template guides wit
 - [Supplier Adoption Evidence Matrix](../entities/supplier-adoption-evidence-matrix.md)
 - [Health CUI to Component Contracts](../mappings/health-cui-to-component-contracts.md)
 - [Health CUI to Governance Rules](../mappings/health-cui-to-governance-rules.md)
-

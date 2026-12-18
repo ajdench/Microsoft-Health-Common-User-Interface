@@ -5,9 +5,11 @@ title: "NHS CUI restoration"
 
 # NHS CUI restoration
 
-[pacharanero/nhs-cui](https://github.com/pacharanero/nhs-cui) preserves the NHS publications that followed the [original Microsoft and NHS programme](../overview/health-cui-overview.md). Marcus Baw restored the PDFs, text, tables and illustrations. [Clinical CUI for React](clinical-cui.md) includes 45 of these illustrated pages and adds working controls. [Compare three examples](../mappings/clinical-cui-react.md). [SRC-003](../sources.md#src-003), [SRC-004](../sources.md#src-004)
+[pacharanero/nhs-cui](https://github.com/pacharanero/nhs-cui) preserves the NHS publications that followed the [original Microsoft and NHS programme](../overview/health-cui-overview.md). Marcus Baw restored the PDFs, text, tables and illustrations. [Clinical CUI for React](clinical-cui.md) includes 45 of these illustrated pages and adds working controls. [Compare components with the archive](../controls/clinical-cui-gallery.md). [SRC-003](../sources.md#src-003), [SRC-004](../sources.md#src-004)
 
 ## Guide illustrations
+
+The [interactive gallery](../controls/clinical-cui-gallery.md) uses the five illustrations below and 125 further PNGs from the pinned restoration. The [additional capture](../../raw/metadata/cui-gallery-images.json) and [image manifest](../../raw/manifests/cui-gallery-images.json) identify each source, PDF page and file hash. The [component index](../../derived/inventories/clinical-cui-gallery.md) distinguishes a direct illustration from a related example. An image can support several comparisons.
 
 These five original images come from the 23 June 2015 NHS editions. They match the copies in both repositories. The patient details are illustrative. The medication example shows layout only. [SRC-005](../sources.md#src-005), [SRC-006](../sources.md#src-006)
 

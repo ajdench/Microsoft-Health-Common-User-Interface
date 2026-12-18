@@ -33,7 +33,7 @@ This repo has three distinct surfaces:
 
 ## Read and maintain the evidence
 
-Start with the [recovered guidance](derived/inventories/cui-repository-comparison.md) and [three React comparisons](wiki/mappings/clinical-cui-react.md). Follow the [evidence matrix](wiki/evidence-matrix.md) to the [source register](wiki/sources.md). Use the [validation queue](wiki/validation-queue.md) to identify limits.
+Start with the [recovered guidance](derived/inventories/cui-repository-comparison.md) and [all 264 React components](wiki/controls/clinical-cui-gallery.md). Follow the [evidence matrix](wiki/evidence-matrix.md) to the [source register](wiki/sources.md). Use the [validation queue](wiki/validation-queue.md) to identify limits.
 
 This repository uses the [DenchCo Standard Production profile](https://github.com/denchco/knowledge-base-wiki-standard/tree/11fd468cd82fdf69942c82bdee0f9bcdea552483) at `v0.1.0-rc.21`. The [portable bundle](wiki/index.md) is the existing wiki. Keep it beside the evidence directories for full access. The [agent guide](wiki/llm-wiki.md), [writing policy](AUTHORING.md), [source policy](SOURCE_POLICY.md) and [security policy](SECURITY.md) govern updates. The [migration record](config/migration.md) records release evidence and the transition to Zensical.
 
@@ -69,7 +69,19 @@ The service ID is `health-cui-wiki`. Its identity marker and registry must agree
 
 ### Illustrated examples
 
-The [NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md) preserves guide figures. [Clinical CUI](wiki/source-notes/clinical-cui.md) adds React code and worked screens. [Compare three interactive controls](wiki/mappings/clinical-cui-react.md) using fictional inputs. The example build uses the isolated lock under `tools/clinical-cui-demo/`. Both readers use the same local bundle. Run the root installation steps before building either reader. The offline integrity check for NHS illustrations is `uv run --frozen python scripts/acquire_cui_component_images.py --check`.
+The [NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md) preserves guide figures. [Clinical CUI](wiki/source-notes/clinical-cui.md) adds React code and worked screens. [Browse the component index](derived/inventories/clinical-cui-gallery.md) or [compare three controls in detail](wiki/mappings/clinical-cui-react.md) using fictional inputs. The example build uses the isolated lock under `tools/clinical-cui-demo/`. Both readers use the same local bundle. Run the root installation steps before building either reader. Use these commands to check the offline gallery inputs, rebuild the index after a reviewed mapping change and exercise the gallery. The final command uses the installed Playwright WebKit browser.
+
+```sh
+uv run --frozen python scripts/capture_clinical_gallery.py --check
+uv run --frozen python scripts/acquire_cui_component_images.py --check
+uv run --frozen python scripts/acquire_cui_gallery_images.py --check
+uv run --frozen python tools/cui-guidance/build.py --check
+node scripts/build_cui_catalogue.mjs --write
+npm run build
+node tools/clinical-cui-demo/check-gallery.mjs site/assets/clinical-cui --webkit --narrow
+```
+
+To reproduce the capture from the recorded revisions, use `scripts/capture_clinical_gallery.py --from-checkout /path/to/common-user-interface` and `scripts/acquire_cui_gallery_images.py --acquire /path/to/nhs-cui /path/to/common-user-interface` with the frozen Python environment. Keep the referenced Git objects available. The build derives page anchors from the paginated text in each reader’s copy. Keep the canonical extracts unchanged.
 
 ### Verification
 
