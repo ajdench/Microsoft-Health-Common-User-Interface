@@ -1,0 +1,2403 @@
+{
+  "Abbreviation": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration considers how to avoid abbreviations or explain their meaning.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-abbreviations-and-acronyms.md#extracted-text",
+    "reference": "§ 3.2",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Abbreviations and Acronyms (exploration)"
+  },
+  "AbbreviationCheckedTextArea": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration suggests warning authors about potentially dangerous abbreviations.",
+    "page": 6,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-abbreviations-and-acronyms.md#extracted-text",
+    "reference": "§ 3.1.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Abbreviations and Acronyms (exploration)"
+  },
+  "ActionBar": {
+    "note": "The mobile layout keeps the main actions together at the bottom of the screen.",
+    "status": "extension"
+  },
+  "AddressDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 22 January 2010",
+    "note": "A comma and a space separate address elements in a horizontal display.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-address-input-and-display.md#extracted-text",
+    "reference": "ADR-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Address Input and Display"
+  },
+  "AddressInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 22 January 2010",
+    "note": "The guide sets out the order of fields for a UK address.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-address-input-and-display.md#extracted-text",
+    "reference": "ADR-0011",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Address Input and Display"
+  },
+  "AdministrationEventIcon": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "A small set of chart symbols distinguishes administration events.",
+    "page": 56,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0066",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "AdministrationRecordingForm": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The selected administration status determines which fields the form shows.",
+    "page": 102,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0195",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "AdrDetailsView": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The details view gives access to the control for removing a risk entry.",
+    "page": 47,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-recording-adverse-drug-reaction-risks.md#extracted-text",
+    "reference": "RAD-0680.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Recording Adverse Drug Reaction Risks"
+  },
+  "AdrRecordingDialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The window title identifies the task of recording an adverse drug reaction risk.",
+    "page": 22,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-recording-adverse-drug-reaction-risks.md#extracted-text",
+    "reference": "RAD-0020",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Recording Adverse Drug Reaction Risks"
+  },
+  "AdrRiskList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2009",
+    "note": "The summary places the causative agent in the leftmost column.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-adverse-drug-reaction-risks.md#extracted-text",
+    "reference": "ADR-0005",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Adverse Drug Reaction Risks"
+  },
+  "AdrSummaryList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The summary provides a way to start recording a new risk.",
+    "page": 20,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-recording-adverse-drug-reaction-risks.md#extracted-text",
+    "reference": "RAD-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Recording Adverse Drug Reaction Risks"
+  },
+  "AlertContainer": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The example groups alerts by status and shows newer alerts first.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 20",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "AlertIndicator": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration uses icons to distinguish alert states.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "§ 2.4.1.2",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "AlertItem": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The example opens high-priority alerts and initially collapses other alerts.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 18",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "AlertSymbol": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration considers a yellow triangle as a warning symbol.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-alert-symbol-design.md#extracted-text",
+    "reference": "§ 7.4.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Alert Symbol Design (exploration)"
+  },
+  "AnnotatedGraphicCanvas": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0 · 15 November 2010",
+    "note": "The NHS guide displays a toolbar when the user edits a graphic.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-notinggraphics.md#extracted-text",
+    "reference": "NwG-0112",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Noting with graphics"
+  },
+  "AppShell": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The guide addresses where the patient banner sits within a window and leaves the rest of the application frame open.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0009",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "AxisModifierWarning": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The guide considers how to flag negation in free text during coding.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-elaboration.md#extracted-text",
+    "reference": "§ 2.2.2.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Elaboration"
+  },
+  "BarChart": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The guide plots observations as points in time, while the bar chart compares categories.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-001",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "Board": {
+    "note": "The library lets users move cards within and between columns on a board.",
+    "status": "extension"
+  },
+  "BottomSheet": {
+    "note": "The React library provides mobile task screens and controls where they open.",
+    "status": "extension"
+  },
+  "Breadcrumbs": {
+    "note": "The library adds navigation through an application’s page hierarchy.",
+    "status": "extension"
+  },
+  "BreakGlassBar": {
+    "note": "The library adds a request for emergency access and a visible indication of the time remaining.",
+    "status": "extension"
+  },
+  "BreakGlassDialog": {
+    "note": "The library adds a request for emergency access and a visible indication of the time remaining.",
+    "status": "extension"
+  },
+  "Button": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The comparison concerns sentence case for the label and leaves button size and style open.",
+    "page": 68,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-2060",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "CalculatedValue": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The display distinguishes calculated values from values the user entered.",
+    "page": 52,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1480",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "CalendarPicker": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "A calendar icon identifies the control that opens the date picker.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date and Time Input"
+  },
+  "CarePathwayCycle": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 28 March 2007",
+    "note": "The NHS model uses a circular layout to represent recurring phases of care.",
+    "page": 22,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-carepathways.md#extracted-text",
+    "reference": "§ 4.4.9",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Care pathways conceptual modelling"
+  },
+  "CarePathwayStack": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 28 March 2007",
+    "note": "The conceptual wireframe stacks multiple pathways vertically with controls for each pathway.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-carepathways.md#extracted-text",
+    "reference": "§ 4.4.1",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Care pathways conceptual modelling"
+  },
+  "CarePlanGoals": {
+    "note": "The mental health example links a person’s goals to actions, owners and dates.",
+    "status": "extension"
+  },
+  "CascadeSelector": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "After drug selection, cascading lists offer the next set of choices.",
+    "page": 85,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-0850",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "Checkbox": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The meaning of an unchecked box is the clear opposite of its checked state.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1950",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "CheckboxGroup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Each check box offers an independent choice unless the display makes dependencies clear.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1970",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ChiDisplay": {
+    "note": "The library adds the format and checks for Scotland’s Community Health Index number.",
+    "status": "extension"
+  },
+  "ChiInput": {
+    "note": "The library adds the format and checks for Scotland’s Community Health Index number.",
+    "status": "extension"
+  },
+  "ChipGroup": {
+    "note": "These touch controls show which options or modes are selected.",
+    "status": "extension"
+  },
+  "ClinicalCheckboxGroup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Each check box offers an independent choice unless the display makes dependencies clear.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1970",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ClinicalLocaleProvider": {
+    "note": "The React provider supplies regional settings and the facility time zone to other controls.",
+    "status": "extension"
+  },
+  "ClinicalRadioGroup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Related radio buttons appear together in a logical order.",
+    "page": 65,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1890",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ClinicalStatement": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "One design in the exploration combines coded clinical terms with free text in a single statement.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-display-of-clinical-statements.md#extracted-text",
+    "reference": "Slide 9",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Display of Clinical Statements (exploration)"
+  },
+  "ClinicalTermList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 January 2010",
+    "note": "The exploration treats truncation of clinical terms as a last resort.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-truncation-of-clinical-terms.md#extracted-text",
+    "reference": "Slide 19",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Truncation of Clinical Terms (exploration)"
+  },
+  "Cluster": {
+    "note": "These React layout helpers arrange child elements horizontally or vertically.",
+    "status": "extension"
+  },
+  "ColumnChooser": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The user can select the columns to show in the patient list.",
+    "page": 45,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0710",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "Combobox": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The control tells the user when no item matches the entry.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0340",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "CommandSearch": {
+    "note": "The library searches multiple sources and groups results by source.",
+    "status": "extension"
+  },
+  "ConceptFlyout": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The fly-out can show the fully specified concept name and identify a synonym match.",
+    "page": 37,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.3.1.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "ConsentIndicator": {
+    "note": "These controls show consent to share information and any recorded restrictions.",
+    "status": "extension"
+  },
+  "ConsentToShare": {
+    "note": "These controls show consent to share information and any recorded restrictions.",
+    "status": "extension"
+  },
+  "ContactEntry": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The comparison concerns labelled fields in a form, here adapted for a contact note.",
+    "page": 24,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0440",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ContactSummaryList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The patient list allows cell text to wrap and this component applies that pattern to a contact history.",
+    "page": 28,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0320",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "DataTable": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The toolbar places the filter, sort and group controls in that order.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0001",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "DataToolbar": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The toolbar places the filter, sort and group controls in that order.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0001",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "DateDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "The date uses letters for the month so the reader can distinguish it from the day.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-display.md#extracted-text",
+    "reference": "D+Ta-0002",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date Display"
+  },
+  "DateInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "A user can type a date or select it from a calendar.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0002",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date and Time Input"
+  },
+  "DateTimeDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "A space separates the date from the time.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-time-display.md#extracted-text",
+    "reference": "D+Tb-0008",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Time Display"
+  },
+  "DayNavigator": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The previous and next controls move the chart by one day.",
+    "page": 42,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0033",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "DecisionSupportChangeToast": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration shows a pop-up when the status of a decision support service changes.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 4",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "DecisionSupportStatusIndicator": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration uses a chevron to reveal the status of individual services.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "§ 2.1.2.1",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "Dialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The comparison concerns fitting a filter dialog on the screen and does not specify a general overlay design.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0015",
+    "sourceId": "SRC-018",
+    "status": "related",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "DictatedNoteReview": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The guide identifies text suitable for coding and the React example applies this idea to a dictated note.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-display-standards-for-coded-information.md#extracted-text",
+    "reference": "§ 2.1.1.1",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Terminology – Display Standards for Coded Information"
+  },
+  "DictatedObservationsCapture": {
+    "note": "The library adds speech capture and read-back for a set of observations.",
+    "status": "extension"
+  },
+  "DictationReview": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The guide displays target ranges and thresholds alongside normal ranges and does not define the scoring method.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-177",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "DiffTable": {
+    "note": "The library compares versions of a record side by side and marks changed fields.",
+    "status": "extension"
+  },
+  "DisambiguationPrompt": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "The prompt lets the user resolve an entry with more than one interpretation.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0038",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date and Time Input"
+  },
+  "DoseAdministrationFlow": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The guidance excludes future times for recorded administrations and the phone workflow adds scanning steps.",
+    "page": 104,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0239",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Drug Administration"
+  },
+  "DragAndDrop": {
+    "note": "The library adds controls and feedback for dragging items and refusing invalid moves.",
+    "status": "extension"
+  },
+  "DragAnnouncer": {
+    "note": "The library adds controls and feedback for dragging items and refusing invalid moves.",
+    "status": "extension"
+  },
+  "DragHandle": {
+    "note": "The library adds controls and feedback for dragging items and refusing invalid moves.",
+    "status": "extension"
+  },
+  "DragPreview": {
+    "note": "The library adds controls and feedback for dragging items and refusing invalid moves.",
+    "status": "extension"
+  },
+  "Drawer": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The comparison concerns fitting a filter dialog on the screen and does not specify a general overlay design.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0015",
+    "sourceId": "SRC-018",
+    "status": "related",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "DropRefusal": {
+    "note": "The library adds controls and feedback for dragging items and refusing invalid moves.",
+    "status": "extension"
+  },
+  "DrugAdministrationChart": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "Each drug has a separate entry on the administration chart.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "DrugSearch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The list aligns each shortcut with the search result it selects.",
+    "page": 73,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-0690",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "DurationDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "The duration display identifies the units of elapsed time.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-time-display.md#extracted-text",
+    "reference": "D+Tb-0017",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Time Display"
+  },
+  "DurationInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "A duration can use a single unit or a combination of units.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0032",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date and Time Input"
+  },
+  "DvaNumberInput": {
+    "note": "The React field accepts Australian Department of Veterans’ Affairs file numbers.",
+    "status": "extension"
+  },
+  "EarlyWarningScoreSummary": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide asks authors to identify assumed values in incomplete scores, without defining an early warning score.",
+    "page": 56,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1640",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "EmptyState": {
+    "note": "The library explains why a view is empty and can offer the user a next action.",
+    "status": "extension"
+  },
+  "EncodableTextEditor": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The editor identifies text that can be associated with a clinical code.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-display-standards-for-coded-information.md#extracted-text",
+    "reference": "§ 2.1.1.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Display Standards for Coded Information"
+  },
+  "EthnicityDisplay": {
+    "note": "The library supports recording multiple ethnicities in a New Zealand context.",
+    "status": "extension"
+  },
+  "EthnicityInput": {
+    "note": "The library supports recording multiple ethnicities in a New Zealand context.",
+    "status": "extension"
+  },
+  "FactList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The fact list reuses the distinction between labels and values in the patient banner.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0044",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "Fieldset": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide calls for labels on individual fields and the fieldset adds a heading for a group.",
+    "page": 24,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0440",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FileInput": {
+    "note": "The React field lets the user choose files or drop them on a target.",
+    "status": "extension"
+  },
+  "FilterDialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The dialog title names the table to which the filter applies.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0008",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "FilterNotification": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "A prominent notice shows that a filter limits the visible data.",
+    "page": 33,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0070",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "FormField": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Each field has a label that identifies the information to enter.",
+    "page": 24,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0440",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FormGrid": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide specifies a left-to-right, top-to-bottom tab order and leaves the grid implementation open.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0710",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FormGridSpan": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide specifies a left-to-right, top-to-bottom tab order and leaves the grid implementation open.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0710",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FormRow": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide specifies a left-to-right, top-to-bottom tab order and leaves the grid implementation open.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0710",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FreeTextAnnotation": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Free text lets users qualify a choice from a fixed set.",
+    "page": 59,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1680",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "FullScreenSheet": {
+    "note": "The React library provides mobile task screens and controls where they open.",
+    "status": "extension"
+  },
+  "GenderDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The historical guide uses the label ‘Current Gender’ for the displayed value.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-sex-and-current-gender-input-and-display.md#extracted-text",
+    "reference": "CGS-0007",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Sex and Current Gender Input and Display"
+  },
+  "GraphStack": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The left axes of stacked graphs line up vertically.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-146",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Graphs and Tables"
+  },
+  "GraphThumbnail": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "A thumbnail provides an overview that includes data outside the visible range.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-079",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Graphs and Tables"
+  },
+  "GraphicPicker": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0 · 15 November 2010",
+    "note": "The NHS guide offers a short list of graphics for selection.",
+    "page": 33,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-notinggraphics.md#extracted-text",
+    "reference": "NwG-0024",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Noting with graphics"
+  },
+  "GraphicToolbar": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0 · 15 November 2010",
+    "note": "The NHS guide gives users controls to undo and redo changes to a graphic.",
+    "page": 53,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-notinggraphics.md#extracted-text",
+    "reference": "NwG-0067",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Noting with graphics"
+  },
+  "HandoverTaskList": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 1 March 2007",
+    "note": "The NHS handover requirements include a view of the patients and tasks assigned to a user.",
+    "page": 2,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-cuidesignguide.md#extracted-text",
+    "reference": "RID 8",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Handover requirements spreadsheet"
+  },
+  "HandshakeDialog": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 1 March 2007",
+    "note": "The NHS handover requirements call for a record of the handover and the transfer of responsibility.",
+    "page": 3,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-cuidesignguide.md#extracted-text",
+    "reference": "RID 20",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Handover requirements spreadsheet"
+  },
+  "HeaderCellFilter": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The header of an attribute can contain a filter for one criterion.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0012",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "HierarchyBrowserDialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The browser lets the user navigate the hierarchy of related concepts.",
+    "page": 73,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.5.1.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "HistoricalSnapshotBanner": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The patient list makes clear when the user is viewing historical data.",
+    "page": 56,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-1020",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "HoldToConfirmButton": {
+    "note": "The React control requires a sustained press and shows the progress of the hold.",
+    "status": "extension"
+  },
+  "HpiNumberDisplay": {
+    "note": "The component displays Australian and New Zealand provider identifiers.",
+    "status": "extension"
+  },
+  "Icon": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration pairs an icon with explanatory text that the user can see or access.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-icons-and-symbology.md#extracted-text",
+    "reference": "§ 2.1.5.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Icons and Symbology (exploration)"
+  },
+  "IconButton": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration pairs an icon with explanatory text that the user can see or access.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-icons-and-symbology.md#extracted-text",
+    "reference": "§ 2.1.5.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Icons and Symbology (exploration)"
+  },
+  "IconToolbar": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration groups toolbar icons by task.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-icons-and-symbology.md#extracted-text",
+    "reference": "§ 2.2.6.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Icons and Symbology (exploration)"
+  },
+  "IdentityScanResult": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The guide explains how to confirm the open record from the banner, while the additional identity checks are later features.",
+    "page": 13,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "§ 2.2.3",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "IhiDisplay": {
+    "note": "The library adds the Australian Individual Healthcare Identifier and its format checks.",
+    "status": "extension"
+  },
+  "IhiInput": {
+    "note": "The library adds the Australian Individual Healthcare Identifier and its format checks.",
+    "status": "extension"
+  },
+  "IndigenousStatusDisplay": {
+    "note": "The library adds the Australian Indigenous status question and displays the responses in words.",
+    "status": "extension"
+  },
+  "IndigenousStatusInput": {
+    "note": "The library adds the Australian Indigenous status question and displays the responses in words.",
+    "status": "extension"
+  },
+  "InformationWindow": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The example opens the summary tab before the user explores the details.",
+    "page": 14,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "§ 2.2.1.2",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "InfusionDetailView": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "For drugs given over a significant period, the guide places recording controls in the detailed view.",
+    "page": 89,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0160",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "IwiInput": {
+    "note": "The New Zealand control lets a person record more than one iwi affiliation.",
+    "status": "extension"
+  },
+  "KeyboardShortcutList": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 31 May 2006",
+    "note": "The NHS guide calls for documentation that helps users learn and remember available shortcuts.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-keyshorts.md#extracted-text",
+    "reference": "§ 5.8.2",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Keyboard shortcuts"
+  },
+  "LabelledValue": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The banner uses different text styles for labels and their values.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0044",
+    "sourceId": "SRC-020",
+    "status": "direct",
+    "title": "Patient Banner"
+  },
+  "LeaveCard": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The comparison covers the order of patient identifiers within the later mental health workflow.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0450",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "LeaveTracker": {
+    "note": "The mental health example groups people by leave status and expected return.",
+    "status": "extension"
+  },
+  "LegalOrderCard": {
+    "note": "The mental health controls present legal status, orders and deadlines supplied by the application.",
+    "status": "extension"
+  },
+  "LegalStatusBadge": {
+    "note": "The mental health controls present legal status, orders and deadlines supplied by the application.",
+    "status": "extension"
+  },
+  "LineChart": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "Each series uses a distinct combination of colour and symbol.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-002",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Graphs and Tables"
+  },
+  "ListSearch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The guide highlights similar patient names and the React search also handles approximate matches in other data.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0560",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "LiveTranscript": {
+    "note": "The speech interface adds start and stop controls and a live view of recognised words.",
+    "status": "extension"
+  },
+  "MandatoryQualifierSelect": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "Confirmation remains unavailable until the user supplies the required qualifier.",
+    "page": 27,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-elaboration.md#extracted-text",
+    "reference": "§ 2.2.3.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Elaboration"
+  },
+  "MaoriDescentInput": {
+    "note": "The New Zealand control presents the Māori descent question in English and te reo Māori.",
+    "status": "extension"
+  },
+  "MeasureForm": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide uses bold text for calculated values and leaves the instrument and its scoring to the application.",
+    "page": 52,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1490",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "MeasureProfile": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The original graph distinguishes series with symbols and colours, while this profile compares ratings as bars.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-002",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "MeasureTrend": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The graph guidance leaves room around a reference range and does not define bands for outcome measures.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-070",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "MeasuredValueInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The entry control prompts for a measured value associated with a concept.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-elaboration.md#extracted-text",
+    "reference": "§ 2.3.2.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Elaboration"
+  },
+  "MedicareNumberDisplay": {
+    "note": "The library pairs an Australian Medicare card number with an individual reference number.",
+    "status": "extension"
+  },
+  "MedicareNumberInput": {
+    "note": "The library pairs an Australian Medicare card number with an individual reference number.",
+    "status": "extension"
+  },
+  "MedicationActionSummaryDialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 March 2009",
+    "note": "A summary shows the selected medications before the user acts on them together.",
+    "page": 64,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-medications-list.md#extracted-text",
+    "reference": "MEDv-203",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Medications List"
+  },
+  "MedicationLine": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 19 November 2008",
+    "note": "When both names appear, the generic name precedes the brand name.",
+    "page": 13,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-medication-line.md#extracted-text",
+    "reference": "MEDi-013",
+    "sourceId": "SRC-019",
+    "status": "direct",
+    "title": "Medication Line"
+  },
+  "MedicationsList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 March 2009",
+    "note": "Each medication occupies its own row in the list.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-medications-list.md#extracted-text",
+    "reference": "MEDv-020",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Medications List"
+  },
+  "MenuButton": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The guide uses menus as one way to reach list commands and the library supplies a general menu button.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0004",
+    "sourceId": "SRC-018",
+    "status": "related",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "Message": {
+    "note": "The library presents an inline status message with a word and an icon.",
+    "status": "extension"
+  },
+  "MhPatientBanner": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The guide places the banner at the top of the window and the React version adds mental health details.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0009",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "MhPersonRow": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The comparison covers the order of patient identifiers within the later mental health workflow.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0450",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "MicButton": {
+    "note": "The speech interface adds start and stop controls and a live view of recognised words.",
+    "status": "extension"
+  },
+  "MicroPatientBanner": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The compact banner omits clinical information to keep the focus on identity.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-micro-patient-banner.md#extracted-text",
+    "reference": "MPB-0005",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Micro Patient Banner"
+  },
+  "MissedRequiredFieldsPanel": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The form identifies required fields the user has missed.",
+    "page": 43,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1140",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "MobileDrugAgenda": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The chart uses filled icons for successful administrations and the phone version arranges doses as an agenda.",
+    "page": 75,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0117",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Drug Administration"
+  },
+  "MobileMedicationsList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 March 2009",
+    "note": "The guide uses a drop-down list for grouping medicines, while the phone version opens a sheet.",
+    "page": 55,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-medications-list.md#extracted-text",
+    "reference": "MEDv-084",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Medications List"
+  },
+  "MobileNavBar": {
+    "note": "The library groups destinations into navigation bars for phone screens.",
+    "status": "extension"
+  },
+  "MobilePatientHeader": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The compact banner allows full names to wrap and the phone layout adds a condensed view.",
+    "page": 20,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-micro-patient-banner.md#extracted-text",
+    "reference": "MPB-0054",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Micro Patient Banner"
+  },
+  "MobileSummary": {
+    "note": "The phone screen combines patient identity, observations and medicines in a single summary.",
+    "status": "extension"
+  },
+  "MobileTabBar": {
+    "note": "The library groups destinations into navigation bars for phone screens.",
+    "status": "extension"
+  },
+  "MultiSelect": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide uses independent check boxes and this component shows selected options as removable chips.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1970",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "MyHealthRecordStatus": {
+    "note": "The control shows the current access state for Australia’s My Health Record.",
+    "status": "extension"
+  },
+  "NaturalDateInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The form can capture a duration as well as a calendar date.",
+    "page": 25,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0520",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "NhiDisplay": {
+    "note": "The library adds the formats used for New Zealand National Health Index numbers.",
+    "status": "extension"
+  },
+  "NhiInput": {
+    "note": "The library adds the formats used for New Zealand National Health Index numbers.",
+    "status": "extension"
+  },
+  "NhsNumberDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "Spaces divide the ten digits of an NHS number into groups of three, three and four.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-identification-number-input-and-display.md#extracted-text",
+    "reference": "NUM-0002",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient Identification Number Input and Display"
+  },
+  "NhsNumberInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The user enters the whole NHS number in one field.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-identification-number-input-and-display.md#extracted-text",
+    "reference": "NUM-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient Identification Number Input and Display"
+  },
+  "NilByMouthBanner": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The nil by mouth indication extends across the top of the chart.",
+    "page": 90,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0163",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Drug Administration"
+  },
+  "NoMatchReport": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The figure shows two ways to start a report when a term has no match.",
+    "page": 47,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "Figure 37",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "NotGivenSheet": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The chart covers administration statuses and the later controls add regional reason codes.",
+    "page": 76,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0119",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Drug Administration"
+  },
+  "NoteEntryList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Selecting a note entry reveals its associated fields.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0040",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "NumberPad": {
+    "note": "The touch keypad provides large keys for digits, a decimal point and deletion.",
+    "status": "extension"
+  },
+  "ObservationGraph": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The graph plots observations as points at the times of measurement.",
+    "page": 12,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Graphs and Tables"
+  },
+  "ObservationKeypadEntry": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The guide displays target ranges and thresholds alongside normal ranges and does not define the scoring method.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-177",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "ObservationLevel": {
+    "note": "The mental health badge presents a level of engagement and observation in words.",
+    "status": "extension"
+  },
+  "ObservationRound": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The comparison covers the order of patient identifiers within the later mental health workflow.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0450",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "ObservationTable": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "In a table with time across the columns, the most recent values appear on the right.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-188",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Displaying Graphs and Tables"
+  },
+  "OrderCountdown": {
+    "note": "The mental health controls present legal status, orders and deadlines supplied by the application.",
+    "status": "extension"
+  },
+  "OutOfRangeMarker": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The example uses a red circle to mark an input outside the indicated range.",
+    "page": 54,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1610",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "PageHeader": {
+    "note": "The library groups a page title, supporting details and commands in a header.",
+    "status": "extension"
+  },
+  "Pagination": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The patient list uses vertical scrolling, while this component divides administrative lists into pages.",
+    "page": 28,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0360",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "Panel": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 March 2009",
+    "note": "The guide opens medication groups by default and the library also offers a general collapsible panel.",
+    "page": 56,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-medications-list.md#extracted-text",
+    "reference": "MEDv-191",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Medications List"
+  },
+  "PartialDateOfBirthDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "The display guide covers precise dates only, so the rendering of a partial birth date is a later choice.",
+    "page": 5,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-display.md#extracted-text",
+    "reference": "§ 1.2.1",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Date Display"
+  },
+  "PartialDateOfBirthInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "The guide discusses partial dates and leaves it to the application to decide when to accept them.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "§ 2.1",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Date and Time Input"
+  },
+  "PathwayTimeline": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 28 March 2007",
+    "note": "The conceptual wireframe shows completed, current and future stages from left to right.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-carepathways.md#extracted-text",
+    "reference": "§ 4.4.2",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Care pathways conceptual modelling"
+  },
+  "PatientBanner": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The five sections in the lower part of the patient banner expand and collapse together.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0006",
+    "sourceId": "SRC-020",
+    "status": "direct",
+    "title": "Patient Banner"
+  },
+  "PatientDetailsSheet": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The original banner expands to reveal details, while the phone version uses a separate screen.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0006",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "PatientIdentificationCell": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The cell presents the patient’s name, date of birth and identifier in sequence.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0450",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "PatientIdentifierDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The three groups of digits apply to the NHS number option only.",
+    "page": 7,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-identification-number-input-and-display.md#extracted-text",
+    "reference": "NUM-0002",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient Identification Number Input and Display"
+  },
+  "PatientIdentifierInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The guide covers single-field NHS number entry, one of the identifier types this control accepts.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-identification-number-input-and-display.md#extracted-text",
+    "reference": "NUM-0010",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient Identification Number Input and Display"
+  },
+  "PatientList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The patient list header stays visible whenever the list is on screen.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "PatientNameDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "Upper case distinguishes the family name from the given name.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-name-input-and-display.md#extracted-text",
+    "reference": "NID-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient Name Input and Display"
+  },
+  "PatientNameInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The form accepts the given name as free text.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-name-input-and-display.md#extracted-text",
+    "reference": "NID-0026",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient Name Input and Display"
+  },
+  "PatientSwitchGuard": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The guide explains how to confirm the open record from the banner, while the additional identity checks are later features.",
+    "page": 13,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "§ 2.2.3",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "PreferenceChoiceList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The example places each rating icon to the left of its option.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "§ 2.3.1",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "PreferenceIcon": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration assigns a distinct icon to each preference rating.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "§ 2.3.1.1",
+    "sourceId": "SRC-017",
+    "status": "direct",
+    "title": "Decision Support (exploration)"
+  },
+  "PrescriptionDetailForm": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The drug name stays visible as the user scrolls through the form.",
+    "page": 133,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1550",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "PrescriptionForm": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "A wide form can arrange the prescription fields as a sentence.",
+    "page": 126,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1450",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "PrescriptionPreview": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The preview includes all the values the user has defined.",
+    "page": 186,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-2190",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "PreviousValuesPopover": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The user can see recent values when a field receives focus.",
+    "page": 47,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1260",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ProgressBar": {
+    "note": "The library shows progress on a task in words and with a bar.",
+    "status": "extension"
+  },
+  "ProtectionFlagInput": {
+    "note": "The control marks personal details that the user records in confidence.",
+    "status": "extension"
+  },
+  "QuickList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "A short list makes a predefined set of drugs available for selection.",
+    "page": 30,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-0060",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "RadioGroup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Related radio buttons appear together in a logical order.",
+    "page": 65,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1890",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "ReasonCodePicker": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The chart covers administration statuses and the later controls add regional reason codes.",
+    "page": 76,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0119",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Drug Administration"
+  },
+  "RepeatableFieldGroup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration shows how a template can capture repeated measurements.",
+    "page": 77,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 77",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "RequiredFieldIndicator": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "A red asterisk identifies a required field.",
+    "page": 42,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1080",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "RequiredKey": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "A red asterisk identifies a required field.",
+    "page": 42,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1080",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "RestrictedContent": {
+    "note": "The library asks for a reason before revealing a restricted section.",
+    "status": "extension"
+  },
+  "RestrictivePracticeEpisode": {
+    "note": "The mental health example brings together the timing and authorisation of a restrictive practice.",
+    "status": "extension"
+  },
+  "RevealSection": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The form reveals a subset of fields when they become relevant.",
+    "page": 33,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0830",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "RiskAlertItem": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration shows high-priority alerts expanded and the React library adapts this idea to mental health risks.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 18",
+    "sourceId": "SRC-017",
+    "status": "related",
+    "title": "Decision Support (exploration)"
+  },
+  "RiskAlertList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration shows high-priority alerts expanded and the React library adapts this idea to mental health risks.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 18",
+    "sourceId": "SRC-017",
+    "status": "related",
+    "title": "Decision Support (exploration)"
+  },
+  "RiskFormulation": {
+    "note": "The mental health example organises risk factors and protective factors into a written formulation.",
+    "status": "extension"
+  },
+  "SafetyPlan": {
+    "note": "The mental health example records a safety plan in the person’s own words.",
+    "status": "extension"
+  },
+  "ScheduleGrid": {
+    "note": "The library lets users move or resize appointments on a time grid.",
+    "status": "extension"
+  },
+  "SearchHighlight": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The guide highlights similar patient names and the React search also handles approximate matches in other data.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0560",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "SearchInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide uses a search icon in place of a search button for clinical terms and this component generalises the pattern.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0080",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "SearchMatchNote": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The guide highlights similar patient names and the React search also handles approximate matches in other data.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0560",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  },
+  "SecondCheckField": {
+    "note": "The mobile flow adds a field to identify a second checker by badge or staff identifier.",
+    "status": "extension"
+  },
+  "SectionOrderToggle": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration compares a standard section order with the order in which users add sections.",
+    "page": 86,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 86",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "SectionSearch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The example orders sections by similarity to the search text.",
+    "page": 31,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 31",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "SegmentedControl": {
+    "note": "These touch controls show which options or modes are selected.",
+    "status": "extension"
+  },
+  "Select": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The choices in a drop-down list follow a logical order.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-2040",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "SelectionTrail": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The selection trail remains visible after the last choice in the cascading lists.",
+    "page": 106,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1060",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "SensitiveCharacteristicDisplay": {
+    "note": "The library adds region-specific questions and responses for sensitive personal characteristics.",
+    "status": "extension"
+  },
+  "SensitiveCharacteristicInput": {
+    "note": "The library adds region-specific questions and responses for sensitive personal characteristics.",
+    "status": "extension"
+  },
+  "SexGenderInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The historical guide labels the gender input ‘Current Gender’.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-sex-and-current-gender-input-and-display.md#extracted-text",
+    "reference": "CGS-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Sex and Current Gender Input and Display"
+  },
+  "SheetContainerProvider": {
+    "note": "The React library provides mobile task screens and controls where they open.",
+    "status": "extension"
+  },
+  "ShortcutProvider": {
+    "authority": "NHS CUI archive",
+    "edition": "v1.0.0.0 · 31 May 2006",
+    "note": "The NHS guide describes the risk of assigning conflicting functions to the same keys.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/nhs-archived-guidance-2016-keyshorts.md#extracted-text",
+    "reference": "§ 2.2.4.1",
+    "sourceId": "SRC-032",
+    "status": "direct",
+    "title": "Keyboard shortcuts"
+  },
+  "ShorthandResolver": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The guide considers a limited vocabulary of clinical shorthand.",
+    "page": 29,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.2.5.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "SideNav": {
+    "note": "The library adds navigation through an application’s page hierarchy.",
+    "status": "extension"
+  },
+  "SingleConceptEncoder": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The single-concept approach separates the input field from its matching results.",
+    "page": 20,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.2.2.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "Skeleton": {
+    "note": "The library reserves space in the shape of the content that is loading.",
+    "status": "extension"
+  },
+  "SmartLookup": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The guide calls for a clear indication when no term matches and the React lookup adds recent choices.",
+    "page": 23,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0340",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "SortDialog": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "Users can select one or more attributes to sort the list.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0076",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "SortIndicator": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "An indicator in the column heading identifies the sort order.",
+    "page": 41,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0099",
+    "sourceId": "SRC-018",
+    "status": "direct",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "SortableList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The guide allows users to reorder stacked graphs and the React component generalises reordering to lists.",
+    "page": 18,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-151",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "SpeechEngine": {
+    "note": "The gallery uses a scripted example of the library’s speech interface.",
+    "status": "extension"
+  },
+  "SpellCheckPopover": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The editor flags words absent from both the dictionary and the terminology.",
+    "page": 26,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.2.4.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "Stack": {
+    "note": "These React layout helpers arrange child elements horizontally or vertically.",
+    "status": "extension"
+  },
+  "StatTile": {
+    "note": "The library combines a count or rate with a label and an optional trend.",
+    "status": "extension"
+  },
+  "StatementList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration places context such as a family history heading before the clinical statement.",
+    "page": 49,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-display-of-clinical-statements.md#extracted-text",
+    "reference": "Slide 49",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Display of Clinical Statements (exploration)"
+  },
+  "Steps": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The guide limits navigation controls between prescription forms and the React tracker separately shows progress.",
+    "page": 120,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1440",
+    "sourceId": "SRC-021",
+    "status": "related",
+    "title": "Search and Prescribe"
+  },
+  "SubList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "Dividers between entries in a sublist are less prominent than those between patient rows.",
+    "page": 31,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0400",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "SubsetFilterControl": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The user can adjust which terminology subsets contribute matches.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-matching.md#extracted-text",
+    "reference": "§ 2.4.1.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Matching"
+  },
+  "SuggestedMatchList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 5 July 2007",
+    "note": "The display gives each suggested match a distinct visual boundary.",
+    "page": 13,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-terminology-display-standards-for-coded-information.md#extracted-text",
+    "reference": "§ 2.1.2.1",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Terminology – Display Standards for Coded Information"
+  },
+  "SupportPersonList": {
+    "note": "The library lists a person’s carers, whānau and other support contacts.",
+    "status": "extension"
+  },
+  "Switch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The original on or off control is a check box and the React switch adds an explicit state label.",
+    "page": 66,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1960",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "Tabs": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 27 March 2009",
+    "note": "The guide uses tabs for categories of filtered data and the library also uses them for general navigation.",
+    "page": 31,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-filtering-sorting-and-grouping.md#extracted-text",
+    "reference": "FSG-0068",
+    "sourceId": "SRC-018",
+    "status": "related",
+    "title": "Filtering, Sorting and Grouping"
+  },
+  "TelephoneNumberDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The domestic display of a UK number omits the UK country code.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-telephone-number-input-and-display.md#extracted-text",
+    "reference": "TID-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Telephone Number Input and Display"
+  },
+  "TelephoneNumberInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 28 January 2010",
+    "note": "The field accepts a phone number with or without formatting.",
+    "page": 15,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-telephone-number-input-and-display.md#extracted-text",
+    "reference": "TID-0012",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Telephone Number Input and Display"
+  },
+  "TemplateBrowseTree": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration lets users browse for templates as well as search for them.",
+    "page": 70,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 70",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "TemplatePrescriptionList": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The guide shows prescription templates in a list without column headings.",
+    "page": 109,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1110",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "TemplateReopenControl": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "A user can reopen the template list after making a choice.",
+    "page": 115,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-search-and-prescribe.md#extracted-text",
+    "reference": "MSP-1260",
+    "sourceId": "SRC-021",
+    "status": "direct",
+    "title": "Search and Prescribe"
+  },
+  "TemplateSearch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration updates template matches as the user types.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 17",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "TemplateSuggestionsPanel": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The exploration keeps suggestions clear of the area where the user writes notes.",
+    "page": 53,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 53",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "TemplateTriggerText": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 28 January 2010",
+    "note": "The example uses text in a note to suggest a template.",
+    "page": 62,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-noting-using-templates.md#extracted-text",
+    "reference": "Slide 62",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Noting Using Templates (exploration)"
+  },
+  "TerminologySearch": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The user can look up clinical phrases that match the text entered.",
+    "page": 17,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "TextArea": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Text wraps inside the field so that the user does not need to scroll horizontally.",
+    "page": 59,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-1770",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "TextInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "Each field has a label that identifies the information to enter.",
+    "page": 24,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-0440",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "TimeDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "The guide uses the 24-hour clock for time of day.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-time-display.md#extracted-text",
+    "reference": "D+Tb-0001",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Time Display"
+  },
+  "TimeInput": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "Users can edit the parts of a time separately.",
+    "page": 14,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0023",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Date and Time Input"
+  },
+  "TimeRangeDisplay": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 28 January 2010",
+    "note": "The display places the two labelled times of a range together.",
+    "page": 8,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-time-display.md#extracted-text",
+    "reference": "D+Tb-0013",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Time Display"
+  },
+  "TimelineView": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 23 September 2009",
+    "note": "The timeline groups the controls for navigation together.",
+    "page": 16,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-timeline-view.md#extracted-text",
+    "reference": "TLN-0010",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Timeline View"
+  },
+  "Toast": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration shows a service status pop-up and the library extends the idea to a stack of brief notices.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 4",
+    "sourceId": "SRC-017",
+    "status": "related",
+    "title": "Decision Support (exploration)"
+  },
+  "ToastProvider": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 21 May 2008",
+    "note": "The exploration shows a service status pop-up and the library extends the idea to a stack of brief notices.",
+    "page": 10,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-exploration-decision-support.md#extracted-text",
+    "reference": "Figure 4",
+    "sourceId": "SRC-017",
+    "status": "related",
+    "title": "Decision Support (exploration)"
+  },
+  "TopBar": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v4.0.0.0 · 28 January 2010",
+    "note": "The guide addresses where the patient banner sits within a window and leaves the rest of the application frame open.",
+    "page": 11,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-banner.md#extracted-text",
+    "reference": "PAB-0009",
+    "sourceId": "SRC-020",
+    "status": "related",
+    "title": "Patient Banner"
+  },
+  "TouchButton": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 22 September 2009",
+    "note": "The comparison concerns sentence case for the label and leaves button size and style open.",
+    "page": 68,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-clinical-noting-in-forms-admissions-clerking.md#extracted-text",
+    "reference": "CNA-2060",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Clinical Noting in Forms – Admissions Clerking"
+  },
+  "TouchDateTimePicker": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 26 January 2010",
+    "note": "The original control resolves ambiguous typed dates and the touch version adds shortcuts and speech input.",
+    "page": 9,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-date-and-time-input.md#extracted-text",
+    "reference": "D+Tc-0005",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Date and Time Input"
+  },
+  "TruncatedText": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 25 January 2010",
+    "note": "The exploration treats truncation of clinical terms as a last resort.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-groundwork-exploration-truncation-of-clinical-terms.md#extracted-text",
+    "reference": "Slide 19",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Truncation of Clinical Terms (exploration)"
+  },
+  "TypedReadBackConfirm": {
+    "note": "The mobile flow compares a value that the user retypes with the original value.",
+    "status": "extension"
+  },
+  "UndoToast": {
+    "note": "The library offers a brief opportunity to reverse an action and pause the timeout.",
+    "status": "extension"
+  },
+  "UpdateMarker": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "A marker identifies the cell whose value has changed.",
+    "page": 51,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0880",
+    "sourceId": "SRC-010",
+    "status": "direct",
+    "title": "Patient List View"
+  },
+  "VisuallyHidden": {
+    "note": "The React helper keeps text available to assistive technology when it is hidden from view.",
+    "status": "extension"
+  },
+  "VitalSignsChart": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v2.0.0.0 · 12 November 2008",
+    "note": "The guide displays target ranges and thresholds alongside normal ranges and does not define the scoring method.",
+    "page": 19,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-displaying-graphs-and-tables.md#extracted-text",
+    "reference": "GTAB-177",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Displaying Graphs and Tables"
+  },
+  "Worklist": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v3.0.0.0 · 20 January 2010",
+    "note": "The chart preserves overdue status for administration events and the worklist applies the idea to tasks across patients.",
+    "page": 79,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-drug-administration.md#extracted-text",
+    "reference": "MEDa-0281",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Drug Administration"
+  },
+  "WorklistTaskCard": {
+    "authority": "Microsoft Health CUI",
+    "edition": "v1.0.0.0 · 26 January 2010",
+    "note": "The list flags identical patient names and the mobile card applies that warning to a task.",
+    "page": 35,
+    "path": "derived/normalized-markdown/design-guidance/design-guidance-patient-list-view.md#extracted-text",
+    "reference": "PAL-0540",
+    "sourceId": "SRC-010",
+    "status": "related",
+    "title": "Patient List View"
+  }
+}

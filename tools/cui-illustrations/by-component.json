@@ -1,0 +1,2362 @@
+{
+  "Abbreviation": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/abbracs-p7-0.png",
+      "alt": "A pointer over ENT in a table reveals the words Ears Nose and Throat.",
+      "title": "Abbreviations and Acronyms",
+      "page": 7,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/abbreviations-and-acronyms/abbracs_assets/abbracs.pdf-6-0.png"
+    }
+  ],
+  "AbbreviationCheckedTextArea": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/abbracsfree-p5-0.png",
+      "alt": "Three views of a free text field show abbreviated notes, highlighted terms and expanded text.",
+      "title": "Abbreviations and Acronyms in Free Text Input",
+      "page": 5,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/abbreviations-and-acronyms/abbracsfree_assets/abbracsfree.pdf-4-0.png"
+    }
+  ],
+  "ActionBar": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p159-0.png",
+      "alt": "The full prescription form groups fields in labelled rows and puts Preview and Authorise at the bottom.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 159,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-158-0.png"
+    }
+  ],
+  "AddressDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p10-0.png",
+      "alt": "A UK address appears on separate lines without field labels.",
+      "title": "Address Input and Display",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-9-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p12-1.png",
+      "alt": "An ellipsis follows the visible part of a shortened address.",
+      "title": "Address Input and Display",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-11-1.png"
+    }
+  ],
+  "AddressInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p15-1.png",
+      "alt": "Address fields include town or city, county, postcode and a Find Postcode button.",
+      "title": "Address Input and Display",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-14-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p25-2.png",
+      "alt": "A postcode field and Find Address button support address lookup.",
+      "title": "Address Input and Display",
+      "page": 25,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-24-2.png"
+    }
+  ],
+  "AdministrationEventIcon": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p71-0.png",
+      "alt": "A menu of recorded administration events includes Given and Patient Refused, each with a time.",
+      "title": "Medications Management – Drug Administration",
+      "page": 71,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-70-0.png"
+    }
+  ],
+  "AdministrationRecordingForm": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p104-0.png",
+      "alt": "A diagram groups possible administration outcomes and shows where to record details.",
+      "title": "Medications Management – Drug Administration",
+      "page": 104,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-103-0.png"
+    }
+  ],
+  "AdrDetailsView": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p51-1.png",
+      "alt": "An expanded entry shows details of a recorded adverse drug reaction.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 51,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-50-1.png"
+    }
+  ],
+  "AdrRecordingDialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p14-3.png",
+      "alt": "A form collects details of an adverse drug reaction.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-13-3.png"
+    }
+  ],
+  "AdrRiskList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p9-0.png",
+      "alt": "An adverse drug reaction summary pairs each drug or substance with past reactions.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-8-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p65-3.png",
+      "alt": "An entry for an adverse drug reaction risk opens beside a menu of links, notes and history.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 65,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-64-3.png"
+    }
+  ],
+  "AdrSummaryList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p9-0.png",
+      "alt": "An adverse drug reaction summary pairs each drug or substance with past reactions.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-8-0.png"
+    }
+  ],
+  "AlertContainer": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p23-1.png",
+      "alt": "A high priority alert appears above two collapsed alerts.",
+      "title": "Decision Support",
+      "page": 23,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-22-1.png"
+    }
+  ],
+  "AlertIndicator": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p22-0.png",
+      "alt": "A high priority alert opens beside an alert symbol.",
+      "title": "Decision Support",
+      "page": 22,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-21-0.png"
+    }
+  ],
+  "AlertItem": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p26-2.png",
+      "alt": "An individual alert includes a summary and action buttons.",
+      "title": "Decision Support",
+      "page": 26,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-25-2.png"
+    }
+  ],
+  "AlertSymbol": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/alertsymbdes-p18-0.png",
+      "alt": "A yellow triangle with a black border signals a warning.",
+      "title": "Alert Symbol Design",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/alertsymbdes_assets/alertsymbdes.pdf-17-0.png"
+    }
+  ],
+  "AnnotatedGraphicCanvas": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/notinggraphics-p10-0.png",
+      "alt": "Callouts identify the toolbar, canvas and annotations on two body diagrams.",
+      "title": "Noting with Graphics",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/notinggraphics_assets/notinggraphics.pdf-9-0.png"
+    }
+  ],
+  "AxisModifierWarning": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termelab-p22-1.png",
+      "alt": "A dialogue asks for confirmation that “Mother” is the subject of a note about asthma.",
+      "title": "Terminology – Elaboration",
+      "page": 22,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termelab_assets/termelab.pdf-21-1.png"
+    }
+  ],
+  "Button": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p12-1.png",
+      "alt": "A decision support window includes Summary and Details tabs and buttons for actions.",
+      "title": "Decision Support",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-11-1.png"
+    }
+  ],
+  "CalculatedValue": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p57-2.png",
+      "alt": "An early warning score summary shows individual observations and a total.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 57,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-56-2.png"
+    }
+  ],
+  "CalendarPicker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p11-1.png",
+      "alt": "A calendar has month and year navigation and controls for Today and Close.",
+      "title": "Date and Time Input",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-10-1.png"
+    }
+  ],
+  "CascadeSelector": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p23-2.png",
+      "alt": "Adjacent columns present successive choices in a prescribing workflow.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 23,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-22-2.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p121-1.png",
+      "alt": "A selected drug appears beside a list of route options.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 121,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-120-1.png"
+    }
+  ],
+  "Checkbox": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p29-1.png",
+      "alt": "A checkbox beside Severe appears next to the text being entered.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 29,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-28-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p16-1.png",
+      "alt": "The Search tab lists suggested forms beneath a query and a checkbox for limiting results.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 16,
+      "edition": "2009-12-18",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-15-1.png"
+    }
+  ],
+  "CheckboxGroup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p18-1.png",
+      "alt": "A tooltip lists potential interactions for a rating. Two checkboxes above the list control what to include.",
+      "title": "Decision Support",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-17-1.png"
+    }
+  ],
+  "ClinicalCheckboxGroup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p18-1.png",
+      "alt": "A tooltip lists potential interactions for a rating. Two checkboxes above the list control what to include.",
+      "title": "Decision Support",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-17-1.png"
+    }
+  ],
+  "ClinicalRadioGroup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p36-0.png",
+      "alt": "A group of radio buttons offers Unknown, Yes and No above a collapsed Further details section.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 36,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-35-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p69-0.png",
+      "alt": "A radio group includes a separate Not known option.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 69,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-68-0.png"
+    }
+  ],
+  "ClinicalStatement": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/displaystandards-p11-1.png",
+      "alt": "The selected coded entry on the left corresponds to highlighted text on the right.",
+      "title": "Terminology – Display Standards for Coded Information",
+      "page": 11,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/displaystandards_assets/displaystandards.pdf-10-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termpostcoord-p23-0.png",
+      "alt": "A coded entry has a subordinate qualifier linked to the corresponding text in a note.",
+      "title": "Terminology – Post Coordination",
+      "page": 23,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termpostcoord_assets/termpostcoord.pdf-22-0.png"
+    }
+  ],
+  "ClinicalTermList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p22-0.png",
+      "alt": "A terminology search shows a selected result and a panel with related concepts.",
+      "title": "Terminology – Matching",
+      "page": 22,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-21-0.png"
+    }
+  ],
+  "ColumnChooser": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-4.png",
+      "alt": "A list of columns lets the user choose which columns appear and change their order.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-4.png"
+    }
+  ],
+  "Combobox": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p14-1.png",
+      "alt": "A list of matching terms opens beneath a medical history entry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-13-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p22-0.png",
+      "alt": "A terminology search shows a selected result and a panel with related concepts.",
+      "title": "Terminology – Matching",
+      "page": 22,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-21-0.png"
+    }
+  ],
+  "ConceptFlyout": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p22-0.png",
+      "alt": "A dark panel to the right of a list of terms shows details for one term.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 22,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-21-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p22-0.png",
+      "alt": "A terminology search shows a selected result and a panel with related concepts.",
+      "title": "Terminology – Matching",
+      "page": 22,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-21-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p15-3.png",
+      "alt": "A list of matching allergens sits beside a panel of details about the selected term.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-14-3.png"
+    }
+  ],
+  "DataTable": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p83-0.png",
+      "alt": "A table lists observations with separate columns for dates and times.",
+      "title": "Displaying Graphs and Tables",
+      "page": 83,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-82-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p21-0.png",
+      "alt": "A menu in a column heading offers less, greater and custom filter options.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 21,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-20-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p7-0.png",
+      "alt": "A patient list displays identifying details and clinical information in columns.",
+      "title": "Patient List View",
+      "page": 7,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-6-0.png"
+    }
+  ],
+  "DataToolbar": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p12-4.png",
+      "alt": "A toolbar groups controls for filtering, sorting and grouping records.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-11-4.png"
+    }
+  ],
+  "DateDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datedisplay-p8-0.png",
+      "alt": "The short date format uses an abbreviated month.",
+      "title": "Date Display",
+      "page": 8,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datedisplay_assets/datedisplay.pdf-7-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datedisplay-p8-1.png",
+      "alt": "The long date format spells out the month.",
+      "title": "Date Display",
+      "page": 8,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datedisplay_assets/datedisplay.pdf-7-1.png"
+    }
+  ],
+  "DateInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p9-0.png",
+      "alt": "A date field shows a format hint and a calendar button.",
+      "title": "Date and Time Input",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-8-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p11-1.png",
+      "alt": "A calendar has month and year navigation and controls for Today and Close.",
+      "title": "Date and Time Input",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-10-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p19-1.png",
+      "alt": "A yellow “Did you mean” prompt suggests dates for an ambiguous entry.",
+      "title": "Date and Time Input",
+      "page": 19,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-18-1.png"
+    }
+  ],
+  "DateTimeDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p51-1.png",
+      "alt": "A panel beside the current pulse rate shows three previous measurements with dates, times and a Graph button.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 51,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-50-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p83-0.png",
+      "alt": "A table lists observations with separate columns for dates and times.",
+      "title": "Displaying Graphs and Tables",
+      "page": 83,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-82-0.png"
+    }
+  ],
+  "DayNavigator": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p44-0.png",
+      "alt": "Previous and next arrows and a calendar surround the day selection.",
+      "title": "Medications Management – Drug Administration",
+      "page": 44,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-43-0.png"
+    }
+  ],
+  "DecisionSupportChangeToast": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p9-0.png",
+      "alt": "A notification beside the decision support indicator shows the date, time and two unavailable checks.",
+      "title": "Decision Support",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-8-0.png"
+    }
+  ],
+  "DecisionSupportStatusIndicator": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/decision-support.png",
+      "alt": "Three examples show a grey decision support control and two orange states, one with an exclamation mark.",
+      "title": "Decision Support",
+      "page": 8,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-7-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/decision-support-list.png",
+      "alt": "An expanded list shows the status of individual decision support services.",
+      "title": "Decision Support",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-9-2.png"
+    }
+  ],
+  "Dialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p33-0.png",
+      "alt": "A confirmation prompt with Yes and No options appears beside a history entry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 33,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-32-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p10-2.png",
+      "alt": "A filter dialogue combines several criteria with a choice of matching all or any.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-9-2.png"
+    }
+  ],
+  "DictatedObservationsCapture": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p56-0.png",
+      "alt": "A form groups observations under headings for blood pressure, temperature, pulse, respiration and oximetry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 56,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-55-0.png"
+    }
+  ],
+  "DisambiguationPrompt": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p19-1.png",
+      "alt": "A yellow “Did you mean” prompt suggests dates for an ambiguous entry.",
+      "title": "Date and Time Input",
+      "page": 19,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-18-1.png"
+    }
+  ],
+  "DoseAdministrationFlow": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p104-0.png",
+      "alt": "A diagram groups possible administration outcomes and shows where to record details.",
+      "title": "Medications Management – Drug Administration",
+      "page": 104,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-103-0.png"
+    }
+  ],
+  "DrugAdministrationChart": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p9-1.png",
+      "alt": "A drug administration chart shows scheduled events in columns for successive days.",
+      "title": "Medications Management – Drug Administration",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-8-1.png"
+    }
+  ],
+  "DrugSearch": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p101-0.png",
+      "alt": "A highlighted row identifies a match in a list of drugs.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 101,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-100-0.png"
+    }
+  ],
+  "DurationDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p17-0.png",
+      "alt": "Start and end times appear beside the duration in hours and minutes.",
+      "title": "Date and Time Input",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-16-0.png"
+    }
+  ],
+  "DurationInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p17-0.png",
+      "alt": "Start and end times appear beside the duration in hours and minutes.",
+      "title": "Date and Time Input",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-16-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetimeqig-p18-0.png",
+      "alt": "The hint for a duration field explains units from years to seconds.",
+      "title": "Date and Time Input Quick Implementation Guide",
+      "page": 18,
+      "edition": "2010-04-22",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetimeqig_assets/datetimeqig.pdf-17-0.png"
+    }
+  ],
+  "EarlyWarningScoreSummary": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p57-2.png",
+      "alt": "An early warning score summary shows individual observations and a total.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 57,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-56-2.png"
+    }
+  ],
+  "EncodableTextEditor": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p17-0.png",
+      "alt": "Suggested coded matches on the left correspond to highlighted phrases in free text on the right.",
+      "title": "Terminology – Matching",
+      "page": 17,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-16-0.png"
+    }
+  ],
+  "FactList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p11-1.png",
+      "alt": "An NHS number and a telephone number appear next to their labels.",
+      "title": "Telephone Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-10-1.png"
+    }
+  ],
+  "Fieldset": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p56-0.png",
+      "alt": "A form groups observations under headings for blood pressure, temperature, pulse, respiration and oximetry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 56,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-55-0.png"
+    }
+  ],
+  "FilterDialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p10-2.png",
+      "alt": "A filter dialogue combines several criteria with a choice of matching all or any.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-9-2.png"
+    }
+  ],
+  "FilterNotification": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p36-1.png",
+      "alt": "A message above the table describes active filters beside a Remove Filters button.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 36,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-35-1.png"
+    }
+  ],
+  "FormField": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p45-0.png",
+      "alt": "Red asterisks mark required fields. A key explains the symbol at the top of the form.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 45,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-44-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p17-0.png",
+      "alt": "A prompt beside the first address line explains what to enter.",
+      "title": "Address Input and Display",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-16-0.png"
+    }
+  ],
+  "FormGrid": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p15-1.png",
+      "alt": "Address fields include town or city, county, postcode and a Find Postcode button.",
+      "title": "Address Input and Display",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-14-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p56-0.png",
+      "alt": "A form groups observations under headings for blood pressure, temperature, pulse, respiration and oximetry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 56,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-55-0.png"
+    }
+  ],
+  "FormRow": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p15-1.png",
+      "alt": "Address fields include town or city, county, postcode and a Find Postcode button.",
+      "title": "Address Input and Display",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-14-1.png"
+    }
+  ],
+  "FreeTextAnnotation": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p64-0.png",
+      "alt": "An Additional text box opens beside the breathing description field.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 64,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-63-0.png"
+    }
+  ],
+  "GenderDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "alt": "A collapsed patient banner groups the name, date of birth, age, gender and NHS number in the first zone.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/sex-p5-0.png",
+      "alt": "Historical examples show Sex and Current Gender as distinct fields with radio buttons and dropdowns.",
+      "title": "Sex and Current Gender Input and Display",
+      "page": 5,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/sex_assets/sex.pdf-4-0.png"
+    }
+  ],
+  "GraphStack": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p39-1.png",
+      "alt": "Four charts in a stack share a vertical reference line.",
+      "title": "Displaying Graphs and Tables",
+      "page": 39,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-38-1.png"
+    }
+  ],
+  "GraphThumbnail": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p42-1.png",
+      "alt": "Two observation graphs have smaller overviews on the right.",
+      "title": "Displaying Graphs and Tables",
+      "page": 42,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-41-1.png"
+    }
+  ],
+  "GraphicPicker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/notinggraphics-p34-0.png",
+      "alt": "A search field and radio buttons support selection of a hand diagram.",
+      "title": "Noting with Graphics",
+      "page": 34,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/notinggraphics_assets/notinggraphics.pdf-33-0.png"
+    }
+  ],
+  "GraphicToolbar": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/notinggraphics-p10-0.png",
+      "alt": "Callouts identify the toolbar, canvas and annotations on two body diagrams.",
+      "title": "Noting with Graphics",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/notinggraphics_assets/notinggraphics.pdf-9-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/notinggraphics-p35-1.png",
+      "alt": "A menu of symbols opens from a graphics toolbar.",
+      "title": "Noting with Graphics",
+      "page": 35,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/notinggraphics_assets/notinggraphics.pdf-34-1.png"
+    }
+  ],
+  "HandoverTaskList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-1.png",
+      "alt": "A callout marks a sublist of clinical findings beside a column of tasks.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-1.png"
+    }
+  ],
+  "HeaderCellFilter": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p21-0.png",
+      "alt": "A menu in a column heading offers less, greater and custom filter options.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 21,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-20-0.png"
+    }
+  ],
+  "HierarchyBrowserDialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p72-0.png",
+      "alt": "A dialogue shows a hierarchy of related concepts in three columns.",
+      "title": "Terminology – Matching",
+      "page": 72,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-71-0.png"
+    }
+  ],
+  "HistoricalSnapshotBanner": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p15-2.png",
+      "alt": "A dark banner indicates a view of the patient list at an earlier time.",
+      "title": "Patient List View",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-14-2.png"
+    }
+  ],
+  "Icon": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/iconssymb-p5-0.png",
+      "alt": "Labels identify the parts of an icon button.",
+      "title": "Consistent Navigation – Icons and Symbology",
+      "page": 5,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/iconssymb_assets/iconssymb.pdf-4-0.png"
+    }
+  ],
+  "IconButton": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/iconssymb-p5-0.png",
+      "alt": "Labels identify the parts of an icon button.",
+      "title": "Consistent Navigation – Icons and Symbology",
+      "page": 5,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/iconssymb_assets/iconssymb.pdf-4-0.png"
+    }
+  ],
+  "IconToolbar": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/iconssymb-p18-0.png",
+      "alt": "A toolbar above a patient list shows available actions in colour and unavailable actions in grey.",
+      "title": "Consistent Navigation – Icons and Symbology",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/iconssymb_assets/iconssymb.pdf-17-0.png"
+    }
+  ],
+  "InformationWindow": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p12-1.png",
+      "alt": "A decision support window includes Summary and Details tabs and buttons for actions.",
+      "title": "Decision Support",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-11-1.png"
+    }
+  ],
+  "InfusionDetailView": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p87-0.png",
+      "alt": "A completed infusion appears as a bar with a control to open details.",
+      "title": "Medications Management – Drug Administration",
+      "page": 87,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-86-0.png"
+    }
+  ],
+  "KeyboardShortcutList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/keyshorts-p35-0.png",
+      "alt": "A shortcut reference lists keys alongside their functions.",
+      "title": "Keyboard Shortcuts",
+      "page": 35,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/keyshorts_assets/keyshorts.pdf-34-0.png"
+    }
+  ],
+  "LabelledValue": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p11-1.png",
+      "alt": "An NHS number and a telephone number appear next to their labels.",
+      "title": "Telephone Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-10-1.png"
+    }
+  ],
+  "LineChart": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p26-0.png",
+      "alt": "A line graph plots oxygen saturation over time with labels on the last readings.",
+      "title": "Displaying Graphs and Tables",
+      "page": 26,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-25-0.png"
+    }
+  ],
+  "ListSearch": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p14-1.png",
+      "alt": "A list of matching terms opens beneath a medical history entry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-13-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p101-0.png",
+      "alt": "A highlighted row identifies a match in a list of drugs.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 101,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-100-0.png"
+    }
+  ],
+  "MandatoryQualifierSelect": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termelab-p25-0.png",
+      "alt": "A highlighted “Please specify” selector asks for the side of a fracture.",
+      "title": "Terminology – Elaboration",
+      "page": 25,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termelab_assets/termelab.pdf-24-0.png"
+    }
+  ],
+  "MeasureTrend": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p39-1.png",
+      "alt": "Four charts in a stack share a vertical reference line.",
+      "title": "Displaying Graphs and Tables",
+      "page": 39,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-38-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p60-0.png",
+      "alt": "The vital signs chart combines several traces, shaded ranges and thumbnails.",
+      "title": "Displaying Graphs and Tables",
+      "page": 60,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-59-0.png"
+    }
+  ],
+  "MeasuredValueInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p163-1.png",
+      "alt": "A number field sits beside a unit selector with milligrams and grams.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 163,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-162-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termelab-p31-0.png",
+      "alt": "A temperature concept includes fields for a measured value and unit.",
+      "title": "Terminology – Elaboration",
+      "page": 31,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termelab_assets/termelab.pdf-30-0.png"
+    }
+  ],
+  "MedicationActionSummaryDialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlist-p15-4.png",
+      "alt": "Two shaded rows indicate a multiple selection in a medications list.",
+      "title": "Medications Management – Medications List",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlist_assets/medlist.pdf-14-4.png"
+    }
+  ],
+  "MedicationLine": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/medication-line.png",
+      "alt": "A medication line uses separate labels for strength, dose and route beneath the drug name.",
+      "title": "Medications Management – Medication Line",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medline_assets/medline.pdf-10-1.png"
+    }
+  ],
+  "MedicationsList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlistqig-p5-0.png",
+      "alt": "Four medication lines appear in alternating bands with status and date on the right.",
+      "title": "Medications List Quick Implementation Guide",
+      "page": 5,
+      "edition": "2010-05-20",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlistqig_assets/medlistqig.pdf-4-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlistqig-p42-0.png",
+      "alt": "A medication list groups entries under separate headings for inhaled and oral routes.",
+      "title": "Medications List Quick Implementation Guide",
+      "page": 42,
+      "edition": "2010-05-20",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlistqig_assets/medlistqig.pdf-41-0.png"
+    }
+  ],
+  "MenuButton": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p71-0.png",
+      "alt": "A menu of recorded administration events includes Given and Patient Refused, each with a time.",
+      "title": "Medications Management – Drug Administration",
+      "page": 71,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-70-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlistqig-p22-3.png",
+      "alt": "The Past button beside Current opens a menu of time periods.",
+      "title": "Medications List Quick Implementation Guide",
+      "page": 22,
+      "edition": "2010-05-20",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlistqig_assets/medlistqig.pdf-21-3.png"
+    }
+  ],
+  "Message": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p9-0.png",
+      "alt": "A notification beside the decision support indicator shows the date, time and two unavailable checks.",
+      "title": "Decision Support",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-8-0.png"
+    }
+  ],
+  "MhPatientBanner": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "alt": "A collapsed patient banner groups the name, date of birth, age, gender and NHS number in the first zone.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png"
+    }
+  ],
+  "MhPersonRow": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-2.png",
+      "alt": "A patient identification cell groups multiple identifying details in a single row.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-2.png"
+    }
+  ],
+  "MicroPatientBanner": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/micropatban-p13-0.png",
+      "alt": "A compact patient banner groups identifying details into two zones.",
+      "title": "Micro Patient Banner",
+      "page": 13,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/micropatban_assets/micropatban.pdf-12-0.png"
+    }
+  ],
+  "MissedRequiredFieldsPanel": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p47-1.png",
+      "alt": "A panel lists required fields beside the form. Yellow backgrounds identify the corresponding inputs.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 47,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-46-1.png"
+    }
+  ],
+  "MobileDrugAgenda": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p9-1.png",
+      "alt": "A drug administration chart shows scheduled events in columns for successive days.",
+      "title": "Medications Management – Drug Administration",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-8-1.png"
+    }
+  ],
+  "MobileMedicationsList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlistqig-p5-0.png",
+      "alt": "Four medication lines appear in alternating bands with status and date on the right.",
+      "title": "Medications List Quick Implementation Guide",
+      "page": 5,
+      "edition": "2010-05-20",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlistqig_assets/medlistqig.pdf-4-0.png"
+    }
+  ],
+  "MobilePatientHeader": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/micropatban-p13-0.png",
+      "alt": "A compact patient banner groups identifying details into two zones.",
+      "title": "Micro Patient Banner",
+      "page": 13,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/micropatban_assets/micropatban.pdf-12-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/micropatban-p15-0.png",
+      "alt": "A patient banner puts the family name first and shows a preferred name underneath.",
+      "title": "Micro Patient Banner",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/micropatban_assets/micropatban.pdf-14-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "alt": "A collapsed patient banner groups the name, date of birth, age, gender and NHS number in the first zone.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png"
+    }
+  ],
+  "MobileSummary": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p23-1.png",
+      "alt": "A high priority alert appears above two collapsed alerts.",
+      "title": "Decision Support",
+      "page": 23,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-22-1.png"
+    }
+  ],
+  "MultiSelect": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlist-p15-4.png",
+      "alt": "Two shaded rows indicate a multiple selection in a medications list.",
+      "title": "Medications Management – Medications List",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlist_assets/medlist.pdf-14-4.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-4.png",
+      "alt": "A list of columns lets the user choose which columns appear and change their order.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-4.png"
+    }
+  ],
+  "NaturalDateInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p28-1.png",
+      "alt": "A list suggests time units for an entry that begins with “past 22”.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 28,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-27-1.png"
+    }
+  ],
+  "NhsNumberDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p11-1.png",
+      "alt": "An NHS number and a telephone number appear next to their labels.",
+      "title": "Telephone Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-10-1.png"
+    }
+  ],
+  "NhsNumberInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/inputdisplay-p11-2.png",
+      "alt": "An NHS number input field shows digits in groups of three, three and four.",
+      "title": "NHS Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/inputdisplay_assets/inputdisplay.pdf-10-2.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/inputdisplay-p12-0.png",
+      "alt": "A tooltip explains the purpose and format of an NHS number.",
+      "title": "NHS Number Input and Display",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/inputdisplay_assets/inputdisplay.pdf-11-0.png"
+    }
+  ],
+  "NilByMouthBanner": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p92-0.png",
+      "alt": "A yellow banner draws attention to nil by mouth status.",
+      "title": "Medications Management – Drug Administration",
+      "page": 92,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-91-0.png"
+    }
+  ],
+  "NoMatchReport": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p48-1.png",
+      "alt": "Callouts identify the menu command and button for reporting a missing match.",
+      "title": "Terminology – Matching",
+      "page": 48,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-47-1.png"
+    }
+  ],
+  "NotGivenSheet": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p71-0.png",
+      "alt": "A menu of recorded administration events includes Given and Patient Refused, each with a time.",
+      "title": "Medications Management – Drug Administration",
+      "page": 71,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-70-0.png"
+    }
+  ],
+  "NoteEntryList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p22-2.png",
+      "alt": "A medical history list shows separate rows for coded entries with dates and annotations.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 22,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-21-2.png"
+    }
+  ],
+  "ObservationGraph": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p26-0.png",
+      "alt": "A line graph plots oxygen saturation over time with labels on the last readings.",
+      "title": "Displaying Graphs and Tables",
+      "page": 26,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-25-0.png"
+    }
+  ],
+  "ObservationKeypadEntry": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p56-0.png",
+      "alt": "A form groups observations under headings for blood pressure, temperature, pulse, respiration and oximetry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 56,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-55-0.png"
+    }
+  ],
+  "ObservationTable": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p83-0.png",
+      "alt": "A table lists observations with separate columns for dates and times.",
+      "title": "Displaying Graphs and Tables",
+      "page": 83,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-82-0.png"
+    }
+  ],
+  "OutOfRangeMarker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p57-3.png",
+      "alt": "Small red circles flag values outside the expected range in a vital signs form.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 57,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-56-3.png"
+    }
+  ],
+  "PathwayTimeline": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/timelineview-p12-0.png",
+      "alt": "A clinical timeline shows events and intervals across a shared time axis.",
+      "title": "Timeline View",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/timelineview_assets/timelineview.pdf-11-0.png"
+    }
+  ],
+  "PatientBanner": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "alt": "A collapsed patient banner groups the name, date of birth, age, gender and NHS number in the first zone.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner-expanded.png",
+      "alt": "An expanded banner groups further patient details into five sections.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-1.png"
+    }
+  ],
+  "PatientDetailsSheet": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner-expanded.png",
+      "alt": "An expanded banner groups further patient details into five sections.",
+      "title": "Patient Banner",
+      "page": 10,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-1.png"
+    }
+  ],
+  "PatientIdentificationCell": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-2.png",
+      "alt": "A patient identification cell groups multiple identifying details in a single row.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-2.png"
+    }
+  ],
+  "PatientIdentifierDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p11-1.png",
+      "alt": "An NHS number and a telephone number appear next to their labels.",
+      "title": "Telephone Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-10-1.png"
+    }
+  ],
+  "PatientIdentifierInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/inputdisplay-p11-2.png",
+      "alt": "An NHS number input field shows digits in groups of three, three and four.",
+      "title": "NHS Number Input and Display",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/inputdisplay_assets/inputdisplay.pdf-10-2.png"
+    }
+  ],
+  "PatientList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p7-0.png",
+      "alt": "A patient list displays identifying details and clinical information in columns.",
+      "title": "Patient List View",
+      "page": 7,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-6-0.png"
+    }
+  ],
+  "PatientNameDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/micropatban-p15-0.png",
+      "alt": "A patient banner puts the family name first and shows a preferred name underneath.",
+      "title": "Micro Patient Banner",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/micropatban_assets/micropatban.pdf-14-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patnamedispqig-p5-1.png",
+      "alt": "Braces mark the uppercase family name, given name and title in a single line.",
+      "title": "Patient Name Input and Display Quick Implementation Guide",
+      "page": 5,
+      "edition": "2010-04-22",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patnamedispqig_assets/patnamedispqig.pdf-4-1.png"
+    }
+  ],
+  "PatientNameInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patnamedisp-p16-0.png",
+      "alt": "Separate fields collect the parts of a patient name.",
+      "title": "Patient Name Input and Display",
+      "page": 16,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patnamedisp_assets/patnamedisp.pdf-15-0.png"
+    }
+  ],
+  "PreferenceChoiceList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p17-1.png",
+      "alt": "A choice list shows ratings as bars alongside a panel with an explanation.",
+      "title": "Decision Support",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-16-1.png"
+    }
+  ],
+  "PreferenceIcon": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p17-1.png",
+      "alt": "A choice list shows ratings as bars alongside a panel with an explanation.",
+      "title": "Decision Support",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-16-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p18-1.png",
+      "alt": "A tooltip lists potential interactions for a rating. Two checkboxes above the list control what to include.",
+      "title": "Decision Support",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-17-1.png"
+    }
+  ],
+  "PrescriptionDetailForm": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p159-0.png",
+      "alt": "The full prescription form groups fields in labelled rows and puts Preview and Authorise at the bottom.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 159,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-158-0.png"
+    }
+  ],
+  "PrescriptionForm": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p125-0.png",
+      "alt": "A prescription form shows a drug and route above controls for strength, form, dose and frequency.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 125,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-124-0.png"
+    }
+  ],
+  "PrescriptionPreview": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p190-0.png",
+      "alt": "The guide compares prescription previews and the placement of the buttons below them.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 190,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-189-0.png"
+    }
+  ],
+  "PreviousValuesPopover": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p51-1.png",
+      "alt": "A panel beside the current pulse rate shows three previous measurements with dates, times and a Graph button.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 51,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-50-1.png"
+    }
+  ],
+  "QuickList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p21-0.png",
+      "alt": "A diagram shows a list of commonly prescribed drugs and keyboard shortcuts beneath a search box.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 21,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-20-0.png"
+    }
+  ],
+  "RadioGroup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p69-0.png",
+      "alt": "A radio group includes a separate Not known option.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 69,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-68-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p36-0.png",
+      "alt": "A group of radio buttons offers Unknown, Yes and No above a collapsed Further details section.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 36,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-35-0.png"
+    }
+  ],
+  "ReasonCodePicker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p71-0.png",
+      "alt": "A menu of recorded administration events includes Given and Patient Refused, each with a time.",
+      "title": "Medications Management – Drug Administration",
+      "page": 71,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-70-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p104-0.png",
+      "alt": "A diagram groups possible administration outcomes and shows where to record details.",
+      "title": "Medications Management – Drug Administration",
+      "page": 104,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-103-0.png"
+    }
+  ],
+  "RepeatableFieldGroup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p76-0.png",
+      "alt": "Two views show how another set of blood pressure fields appears below the first.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 76,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-75-0.png"
+    }
+  ],
+  "RequiredFieldIndicator": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p45-0.png",
+      "alt": "Red asterisks mark required fields. A key explains the symbol at the top of the form.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 45,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-44-0.png"
+    }
+  ],
+  "RequiredKey": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p45-0.png",
+      "alt": "Red asterisks mark required fields. A key explains the symbol at the top of the form.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 45,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-44-0.png"
+    }
+  ],
+  "RevealSection": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p36-0.png",
+      "alt": "A group of radio buttons offers Unknown, Yes and No above a collapsed Further details section.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 36,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-35-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p40-0.png",
+      "alt": "An expanded Further details section provides a space for comments below three radio buttons.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 40,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-39-0.png"
+    }
+  ],
+  "RiskAlertItem": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/alertsymbdes-p18-0.png",
+      "alt": "A yellow triangle with a black border signals a warning.",
+      "title": "Alert Symbol Design",
+      "page": 18,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/alertsymbdes_assets/alertsymbdes.pdf-17-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p26-2.png",
+      "alt": "An individual alert includes a summary and action buttons.",
+      "title": "Decision Support",
+      "page": 26,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-25-2.png"
+    }
+  ],
+  "RiskAlertList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p23-1.png",
+      "alt": "A high priority alert appears above two collapsed alerts.",
+      "title": "Decision Support",
+      "page": 23,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-22-1.png"
+    }
+  ],
+  "ScheduleGrid": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/drugadmin-p9-1.png",
+      "alt": "A drug administration chart shows scheduled events in columns for successive days.",
+      "title": "Medications Management – Drug Administration",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/drugadmin_assets/drugadmin.pdf-8-1.png"
+    }
+  ],
+  "SearchHighlight": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p17-0.png",
+      "alt": "Suggested coded matches on the left correspond to highlighted phrases in free text on the right.",
+      "title": "Terminology – Matching",
+      "page": 17,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-16-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p26-0.png",
+      "alt": "A panel shows details of a matching form. A callout describes how matching terms would be highlighted.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 26,
+      "edition": "2009-12-18",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-25-0.png"
+    }
+  ],
+  "SearchInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p25-2.png",
+      "alt": "A postcode field and Find Address button support address lookup.",
+      "title": "Address Input and Display",
+      "page": 25,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-24-2.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p16-1.png",
+      "alt": "The Search tab lists suggested forms beneath a query and a checkbox for limiting results.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 16,
+      "edition": "2009-12-18",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-15-1.png"
+    }
+  ],
+  "SearchMatchNote": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p37-2.png",
+      "alt": "An optional list of extra search terms appears above the results.",
+      "title": "Terminology – Matching",
+      "page": 37,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-36-2.png"
+    }
+  ],
+  "SectionOrderToggle": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p89-0.png",
+      "alt": "Callouts identify the order of sections in an admission note and the control for changing it.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 89,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-88-0.png"
+    }
+  ],
+  "SectionSearch": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p46-0.png",
+      "alt": "A search for “pmh” suggests the Past Medical History section in an admission note.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 46,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-45-0.png"
+    }
+  ],
+  "SegmentedControl": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/medlistqig-p22-3.png",
+      "alt": "The Past button beside Current opens a menu of time periods.",
+      "title": "Medications List Quick Implementation Guide",
+      "page": 22,
+      "edition": "2010-05-20",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medlistqig_assets/medlistqig.pdf-21-3.png"
+    }
+  ],
+  "Select": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p27-1.png",
+      "alt": "A country dropdown sits above the address fields.",
+      "title": "Address Input and Display",
+      "page": 27,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-26-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p70-0.png",
+      "alt": "A dropdown shows five severity options.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 70,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-69-0.png"
+    }
+  ],
+  "SelectionTrail": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p121-2.png",
+      "alt": "A trail shows the selected drug and route above two templates with dose and frequency.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 121,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-120-2.png"
+    }
+  ],
+  "SexGenderInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/sex-p5-0.png",
+      "alt": "Historical examples show Sex and Current Gender as distinct fields with radio buttons and dropdowns.",
+      "title": "Sex and Current Gender Input and Display",
+      "page": 5,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/sex_assets/sex.pdf-4-0.png"
+    }
+  ],
+  "ShortcutProvider": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/keyshorts-p35-0.png",
+      "alt": "A shortcut reference lists keys alongside their functions.",
+      "title": "Keyboard Shortcuts",
+      "page": 35,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/keyshorts_assets/keyshorts.pdf-34-0.png"
+    }
+  ],
+  "ShorthandResolver": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p30-0.png",
+      "alt": "A menu offers several interpretations for the shorthand 3/12 in a note.",
+      "title": "Terminology – Matching",
+      "page": 30,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-29-0.png"
+    }
+  ],
+  "SingleConceptEncoder": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p12-1.png",
+      "alt": "A selected term appears above an editable note with OK and Cancel buttons.",
+      "title": "Terminology – Matching",
+      "page": 12,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-11-1.png"
+    }
+  ],
+  "SmartLookup": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p14-1.png",
+      "alt": "A list of matching terms opens beneath a medical history entry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-13-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/recdrugrisk-p15-3.png",
+      "alt": "A list of matching allergens sits beside a panel of details about the selected term.",
+      "title": "Recording Adverse Drug Reaction Risks",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/recdrugrisk_assets/recdrugrisk.pdf-14-3.png"
+    }
+  ],
+  "SortDialog": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p42-0.png",
+      "alt": "A two-level sort combines alphabetical order with most recent first.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 42,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-41-0.png"
+    }
+  ],
+  "SortIndicator": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p53-0.png",
+      "alt": "Numbered triangles distinguish the direction and sequence of multiple sort keys.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 53,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-52-0.png"
+    }
+  ],
+  "SortableList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-4.png",
+      "alt": "A list of columns lets the user choose which columns appear and change their order.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-4.png"
+    }
+  ],
+  "SpellCheckPopover": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p28-0.png",
+      "alt": "A spelling dialogue offers replacements for a word in a note.",
+      "title": "Terminology – Matching",
+      "page": 28,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-27-0.png"
+    }
+  ],
+  "StatementList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p22-2.png",
+      "alt": "A medical history list shows separate rows for coded entries with dates and annotations.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 22,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-21-2.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/displaystandards-p11-1.png",
+      "alt": "The selected coded entry on the left corresponds to highlighted text on the right.",
+      "title": "Terminology – Display Standards for Coded Information",
+      "page": 11,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/displaystandards_assets/displaystandards.pdf-10-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termpostcoord-p23-0.png",
+      "alt": "A coded entry has a subordinate qualifier linked to the corresponding text in a note.",
+      "title": "Terminology – Post Coordination",
+      "page": 23,
+      "edition": "2007-03-27",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termpostcoord_assets/termpostcoord.pdf-22-0.png"
+    }
+  ],
+  "SubList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-1.png",
+      "alt": "A callout marks a sublist of clinical findings beside a column of tasks.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-1.png"
+    }
+  ],
+  "SubsetFilterControl": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p66-0.png",
+      "alt": "A menu above the matches offers terminology filters and marks the selected subset.",
+      "title": "Terminology – Matching",
+      "page": 66,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-65-0.png"
+    }
+  ],
+  "SuggestedMatchList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p17-0.png",
+      "alt": "Suggested coded matches on the left correspond to highlighted phrases in free text on the right.",
+      "title": "Terminology – Matching",
+      "page": 17,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-16-0.png"
+    }
+  ],
+  "Tabs": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p12-1.png",
+      "alt": "A decision support window includes Summary and Details tabs and buttons for actions.",
+      "title": "Decision Support",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-11-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/filtering-p36-1.png",
+      "alt": "A message above the table describes active filters beside a Remove Filters button.",
+      "title": "Filtering, Sorting and Grouping",
+      "page": 36,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/consistent-navigation/filtering_assets/filtering.pdf-35-1.png"
+    }
+  ],
+  "TelephoneNumberDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p9-0.png",
+      "alt": "Three labelled rows display telephone numbers for home, work and next of kin.",
+      "title": "Telephone Number Input and Display",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-8-0.png"
+    }
+  ],
+  "TelephoneNumberInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p7-0.png",
+      "alt": "Home and work telephone fields show sample formats before data entry.",
+      "title": "Telephone Number Input and Display",
+      "page": 7,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-6-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/tele-p14-8.png",
+      "alt": "The work telephone number and its extension occupy adjacent fields.",
+      "title": "Telephone Number Input and Display",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/tele_assets/tele.pdf-13-8.png"
+    }
+  ],
+  "TemplateBrowseTree": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p70-0.png",
+      "alt": "A browse panel lists form sections and subsections in a tree.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 70,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-69-0.png"
+    }
+  ],
+  "TemplatePrescriptionList": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p121-2.png",
+      "alt": "A trail shows the selected drug and route above two templates with dose and frequency.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 121,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-120-2.png"
+    }
+  ],
+  "TemplateReopenControl": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/searchpres-p119-0.png",
+      "alt": "Examples compare controls for reopening template prescriptions after applying a template.",
+      "title": "Medications Management – Search and Prescribe",
+      "page": 119,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/searchpres_assets/searchpres.pdf-118-0.png"
+    }
+  ],
+  "TemplateSearch": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p16-1.png",
+      "alt": "The Search tab lists suggested forms beneath a query and a checkbox for limiting results.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 16,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-15-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p26-0.png",
+      "alt": "A panel shows details of a matching form. A callout describes how matching terms would be highlighted.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 26,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-25-0.png"
+    }
+  ],
+  "TemplateSuggestionsPanel": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p62-0.png",
+      "alt": "A Related panel suggests a blood pressure form beside a note that mentions blood pressure.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 62,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-61-0.png"
+    }
+  ],
+  "TemplateTriggerText": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/usingtemplates-p67-0.png",
+      "alt": "A marked phrase in free text opens a menu of related templates.",
+      "title": "Noting Using Templates – Design Consultation Document",
+      "page": 67,
+      "edition": "2009-12-18",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/usingtemplates_assets/usingtemplates.pdf-66-0.png"
+    }
+  ],
+  "TerminologySearch": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p14-1.png",
+      "alt": "A list of matching terms opens beneath a medical history entry.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-13-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p22-0.png",
+      "alt": "A terminology search shows a selected result and a panel with related concepts.",
+      "title": "Terminology – Matching",
+      "page": 22,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-21-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/termmatching-p37-2.png",
+      "alt": "An optional list of extra search terms appears above the results.",
+      "title": "Terminology – Matching",
+      "page": 37,
+      "edition": "2007-03-27",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/termmatching_assets/termmatching.pdf-36-2.png"
+    }
+  ],
+  "TextArea": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/clinicalnoting-p45-0.png",
+      "alt": "Red asterisks mark required fields. A key explains the symbol at the top of the form.",
+      "title": "Clinical Noting in Forms – Admissions Clerking",
+      "page": 45,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/clinicalnoting_assets/clinicalnoting.pdf-44-0.png"
+    }
+  ],
+  "TextInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p15-1.png",
+      "alt": "Address fields include town or city, county, postcode and a Find Postcode button.",
+      "title": "Address Input and Display",
+      "page": 15,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-14-1.png"
+    }
+  ],
+  "TimeDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetimedispqig-p11-0.png",
+      "alt": "The word Approx appears before a time on a 24-hour clock.",
+      "title": "Date and Time Display Quick Implementation Guide",
+      "page": 11,
+      "edition": "2010-04-22",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetimedispqig_assets/datetimedispqig.pdf-10-0.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetimedispqig-p9-0.png",
+      "alt": "A tooltip identifies a time in hours and minutes as a 24-hour clock reading.",
+      "title": "Date and Time Display Quick Implementation Guide",
+      "page": 9,
+      "edition": "2010-04-22",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetimedispqig_assets/datetimedispqig.pdf-8-0.png"
+    }
+  ],
+  "TimeInput": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p16-2.png",
+      "alt": "Three views of a time field show the selected minutes increasing with the arrow control.",
+      "title": "Date and Time Input",
+      "page": 16,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-15-2.png"
+    }
+  ],
+  "TimeRangeDisplay": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p17-0.png",
+      "alt": "Start and end times appear beside the duration in hours and minutes.",
+      "title": "Date and Time Input",
+      "page": 17,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-16-0.png"
+    }
+  ],
+  "TimelineView": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/timelineview-p12-0.png",
+      "alt": "A clinical timeline shows events and intervals across a shared time axis.",
+      "title": "Timeline View",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/timelineview_assets/timelineview.pdf-11-0.png"
+    }
+  ],
+  "Toast": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p9-0.png",
+      "alt": "A notification beside the decision support indicator shows the date, time and two unavailable checks.",
+      "title": "Decision Support",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-8-0.png"
+    }
+  ],
+  "ToastProvider": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/decsupport-p9-0.png",
+      "alt": "A notification beside the decision support indicator shows the date, time and two unavailable checks.",
+      "title": "Decision Support",
+      "page": 9,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-8-0.png"
+    }
+  ],
+  "TouchDateTimePicker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p11-1.png",
+      "alt": "A calendar has month and year navigation and controls for Today and Close.",
+      "title": "Date and Time Input",
+      "page": 11,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-10-1.png"
+    },
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/datetime-p16-2.png",
+      "alt": "Three views of a time field show the selected minutes increasing with the arrow control.",
+      "title": "Date and Time Input",
+      "page": 16,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/datetime_assets/datetime.pdf-15-2.png"
+    }
+  ],
+  "TruncatedText": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/address-p12-1.png",
+      "alt": "An ellipsis follows the visible part of a shortened address.",
+      "title": "Address Input and Display",
+      "page": 12,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/address_assets/address.pdf-11-1.png"
+    }
+  ],
+  "UpdateMarker": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p27-0.png",
+      "alt": "A yellow highlight draws attention to an updated cell.",
+      "title": "Patient List View",
+      "page": 27,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-26-0.png"
+    }
+  ],
+  "VitalSignsChart": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/dispgraphs-p60-0.png",
+      "alt": "The vital signs chart combines several traces, shaded ranges and thumbnails.",
+      "title": "Displaying Graphs and Tables",
+      "page": 60,
+      "edition": "2015-06-23",
+      "match": "direct",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/clinical-noting-and-terminology/dispgraphs_assets/dispgraphs.pdf-59-0.png"
+    }
+  ],
+  "Worklist": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p7-0.png",
+      "alt": "A patient list displays identifying details and clinical information in columns.",
+      "title": "Patient List View",
+      "page": 7,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-6-0.png"
+    }
+  ],
+  "WorklistTaskCard": [
+    {
+      "local_path": "raw/sources/references/cui-gallery-images/patlistview-p14-2.png",
+      "alt": "A patient identification cell groups multiple identifying details in a single row.",
+      "title": "Patient List View",
+      "page": 14,
+      "edition": "2015-06-23",
+      "match": "related",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patlistview_assets/patlistview.pdf-13-2.png"
+    }
+  ]
+}
