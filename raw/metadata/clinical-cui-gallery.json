@@ -1,0 +1,21 @@
+{
+  "title": "Clinical CUI gallery source inventory",
+  "repository": "https://github.com/giussepe198/common-user-interface",
+  "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "src_tree": "ab081fd98e91304531f09853aed1119762194792",
+  "retrieved_on": "2026-12-18",
+  "source_category": "Independent React controls, examples, styles and documentation",
+  "trust_note": "Each example documents one implementation. Counts of public exports, preview folders and composite examples differ. The source does not establish clinical suitability.",
+  "original_url": "https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src",
+  "file_url_prefix": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/",
+  "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src",
+  "manifest": "raw/manifests/clinical-cui-gallery.tsv",
+  "manifest_sha256": "ded0eefb4622501f1bcbf14aa238ecaffc3d4ee8e782411c43cf0dcb42acb92c",
+  "file_count": 1187,
+  "preview_files": 254,
+  "provenance": "Append the path in each TSV row to the file URL prefix and local directory. Earlier individually captured files at this revision keep their original acquisition records.",
+  "selection": "TypeScript, CSS, component READMEs and preview definitions. Excludes tests, installation scripts and the separately licensed mixed-case lettering tables.",
+  "terms": "Clinical CUI React code and documentation © 2026 Gabe Rijpma, Apache-2.0. The NHS illustrations have separate provenance and terms.",
+  "notice": "raw/sources/references/clinical-cui/NOTICE.md",
+  "licence": "raw/sources/references/clinical-cui/LICENSE"
+}
