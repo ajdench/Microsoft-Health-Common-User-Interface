@@ -57,6 +57,7 @@ Use Node 24.22.3, npm 11.21.3, uv 0.13.8, CPython 3.12.16, Git 2.41 or later and
 
 ```sh
 npm ci
+npm ci --ignore-scripts --prefix tools/clinical-cui-demo
 uv sync --frozen
 npm run browser:install
 npm run build
@@ -65,6 +66,10 @@ npm run service:status
 ```
 
 The service ID is `health-cui-wiki`. Its identity marker and registry must agree. Use `npm run service:preview` to open the verified local address. To remove this project's managed service use `npm run service:uninstall`. A foreground `npm run dev` serves the built site on the same port when no managed service owns it.
+
+### Illustrated examples
+
+The [NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md) preserves guide figures. [Clinical CUI](wiki/source-notes/clinical-cui.md) adds React code and worked screens. [Compare three interactive controls](wiki/mappings/clinical-cui-react.md) using fictional inputs. The example build uses the isolated lock under `tools/clinical-cui-demo/`. Both readers use the same local bundle. Run the root installation steps before building either reader. The offline integrity check for NHS illustrations is `uv run --frozen python scripts/acquire_cui_component_images.py --check`.
 
 ### Verification
 

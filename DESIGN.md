@@ -274,6 +274,12 @@ Use the native Search dialog and retain keyboard access and visible focus. Norma
 
 Use ordinary top-down Mermaid nodes with accessible titles and descriptions. Show the reader, agent and graph views as distinct siblings when depicting all three. Centre a diagram that fits. A three-view diagram may exceed a 390px phone’s content area by up to 60px in its own centred scrolling pane. Avoid custom node styling and intersecting labels.
 
+### Repository and component comparisons
+
+Keep both project links directly below Start here. Separate the historical guide, the preserved screenshots and the live React controls with visible labels. Screenshots open at their original resolution. Provide alternative text and a keyboard route back to the article. Keep the guide images and the example frames on light surfaces so that the original colours retain their meaning. The surrounding page follows the reader’s palette.
+
+Use the local GB component build with fictional data in sandboxed frames. Limit messages to height changes from the corresponding frame. The guide figures and source links remain available without JavaScript.
+
 ## Do's and Don'ts
 
 - Maintain independent reader preferences for width and appearance.

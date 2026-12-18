@@ -1576,3 +1576,9 @@
 
 - Rewrote the homepage introduction and both source notes. Added the ten worked screens, guide illustrations, licence credits and controls to the reading paths. Updated the bundle, overview, component comparison and programme examples. Reused the existing source identities for the two repositories.
 - Recorded the shared origin of the images, the differences between static screens and working components, and the limits of the synthetic cases in the evidence matrix, research status and VAL-006. The wider clinical and host workflow questions remain open. The live controls still need integration checks in both readers.
+
+## 2026-12-18 09:28 UTC — Integrated the interactive component comparisons
+
+- Added two direct repository notes and a comparison entry beneath Start here. The homepage pairs restored NHS figures with sandboxed components using a shared image viewer, keyboard navigation and an accessible data selector. Updated the Starlight sidebar and moved the source maintenance block below the featured articles.
+- Compiled the selected React sources with an isolated dependency lock. The British examples exclude three optional regional data imports. They use fictional GB inputs and load no third-party runtime. Included the licence and adaptation notices. The new dependency audit passed.
+- Checked the initial strict build, 290 articles, 753 local destinations, 89 citations and the new controls. Chromium and WebKit passed the keyboard, mobile, state change and image checks in the primary reader. The Starlight build also passed. Fine spacing adjustments and the full production receipt remain to be checked.

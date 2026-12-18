@@ -39,6 +39,7 @@ jobs:
           cache: npm
           cache-dependency-path: |
             package-lock.json
+            tools/clinical-cui-demo/package-lock.json
             msh-cui-wiki/package-lock.json
             prototypes/ehr-shadcn-pwa/package-lock.json
 
@@ -54,6 +55,7 @@ jobs:
           npm install --global --ignore-scripts --no-audit --no-fund npm@11.21.3
           test "$(npm --version)" = "11.21.3"
           npm ci
+          npm ci --ignore-scripts --prefix tools/clinical-cui-demo
           uv sync --frozen
 
       - name: Build Pages bundle

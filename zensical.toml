@@ -4,10 +4,13 @@ site_description = "Microsoft Health Common User Interface guidance, archival ev
 site_url = "http://127.0.0.1:8247/"
 docs_dir = "docs"
 site_dir = "site"
-extra_css = ["assets/graph.css", "assets/content.css", "assets/layout-width.css", "assets/theme.css", "assets/health-cui.css"]
-extra_javascript = ["assets/vendor/mermaid.min.js", "assets/mermaid-adapter.js", "assets/wiki.js", "assets/layout-width.js"]
+extra_css = ["assets/graph.css", "assets/content.css", "assets/layout-width.css", "assets/theme.css", "assets/health-cui.css", "assets/cui-examples.css"]
+extra_javascript = ["assets/vendor/mermaid.min.js", "assets/mermaid-adapter.js", "assets/wiki.js", "assets/layout-width.js", "assets/cui-examples.js"]
 nav = [
   {"Start here" = "index.md"},
+  {"NHS CUI restoration" = "wiki/source-notes/nhs-cui-restoration.md"},
+  {"Clinical CUI for React" = "wiki/source-notes/clinical-cui.md"},
+  {"Compare components" = "wiki/mappings/clinical-cui-react.md"},
   {"Read the evidence" = [
     {"Knowledge bundle" = "wiki/index.md"},
     "wiki/evidence-matrix.md",
@@ -70,7 +73,6 @@ nav = [
   ]},
   {"Modern applications" = [
     {"Mappings" = [
-      "wiki/mappings/clinical-cui-react.md",
       "wiki/mappings/current-relevance-matrix.md",
       "wiki/mappings/health-cui-to-component-contracts.md",
       "wiki/mappings/health-cui-to-design-system-principles.md",
@@ -102,7 +104,6 @@ nav = [
     {"Source notes" = [
       "wiki/source-notes/bundled-design-guidance-corpus.md",
       "wiki/source-notes/civica-care-records-cui-reference.md",
-      "wiki/source-notes/clinical-cui.md",
       "wiki/source-notes/codeplex-archive-mscui.md",
       "wiki/source-notes/cui-caps-compliance-artefacts.md",
       "wiki/source-notes/cui-distribution-mechanism-user-guide.md",
@@ -124,7 +125,6 @@ nav = [
       "wiki/source-notes/microsoft-health-cui-v1-3-2008.md",
       "wiki/source-notes/modern-equivalents-source-set-2026.md",
       "wiki/source-notes/nhs-archived-user-interface-guidance-2016.md",
-      "wiki/source-notes/nhs-cui-restoration.md",
       "wiki/source-notes/nhs-cui-restored-guidance.md",
       "wiki/source-notes/nhs-digital-cui-deprecation-notice-2019.md",
       "wiki/source-notes/nhs-digital-withdrawal-blog-2019.md",
@@ -303,6 +303,9 @@ nav = [
       "derived/normalized-markdown/reference-context/telerik-pjd-primarycare-reference-2010.md"
     ]},
     {"Metadata" = [
+      "raw/metadata/clinical-cui-components.md",
+      "raw/metadata/clinical-cui-screens.md",
+      "raw/metadata/cui-component-images.md",
       "raw/metadata/clinical-cui.md",
       "raw/metadata/cui-programme-distribution-archive.md",
       "raw/metadata/design-guidance-bundled-from-toolkit.md",
@@ -322,6 +325,9 @@ nav = [
       "raw/metadata/toolkit-mscui.md"
     ]},
     {"Manifests" = [
+      "raw/manifests/clinical-cui-components.md",
+      "raw/manifests/clinical-cui-screens.md",
+      "raw/manifests/cui-component-images.md",
       "raw/manifests/cui-repository-comparison.md",
       "raw/manifests/design-guidance-manifest.md"
     ]}

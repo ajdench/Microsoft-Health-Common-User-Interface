@@ -1,0 +1,21 @@
+Health CUI interactive examples
+
+This independent example site uses selected Clinical CUI React source files.
+Copyright 2026 Gabe Rijpma. Licensed under the Apache License, Version 2.0.
+https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react
+
+The wiki compiles and minifies the selected code and styles with React and React
+DOM. The component sources are unchanged. The wiki supplies the synthetic data,
+the example selectors and the surrounding layout. The example styles keep the
+expanded service list and definition tips within the available frame.
+
+These are GB examples. The build excludes the Australian and New Zealand
+mixed-case lettering, medication terminology and demographic data tables.
+A local adapter supplies empty data for those imports. The GB medication lists
+are empty in the original source. The GB display uses separate gender labels.
+
+The upstream project credits nhs-number-js for the Scottish CHI check algorithm.
+https://github.com/ohtf/nhs-number-js/blob/24aa83488787c908dac25ff10b4f91af28ba5767/LICENSE
+
+The following notices include the original project notice and licences.
+The examples use no real patient records. For demonstration only.

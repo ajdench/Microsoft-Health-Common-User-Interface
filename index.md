@@ -1,8 +1,8 @@
 # Microsoft Health Common User Interface
 
-Microsoft and the NHS developed [Health CUI](wiki/overview/health-cui-overview.md) to make clinical interfaces more consistent. Microsoft published [design guidance and a toolkit](wiki/overview/history-and-context.md) in 2007. The NHS deprecated the nine formal standards in 2019. [SRC-029](wiki/sources.md#src-029), [SRC-033](wiki/sources.md#src-033)
+Microsoft and the NHS developed [Health CUI](wiki/overview/health-cui-overview.md) together. Microsoft published the [guidance and toolkit](wiki/overview/history-and-context.md) in 2007. [SRC-029](wiki/sources.md#src-029) The NHS deprecated the nine formal standards in 2019. [SRC-033](wiki/sources.md#src-033)
 
-## Two independent CUI projects
+## From the NHS archive to React
 
 <div class="cui-projects" markdown="1">
 
@@ -10,7 +10,7 @@ Microsoft and the NHS developed [Health CUI](wiki/overview/health-cui-overview.m
 
 **[NHS CUI restoration](wiki/source-notes/nhs-cui-restoration.md)**
 
-Marcus Baw restored the NHS archive. Read the original PDFs alongside 50 illustrated transcriptions.
+Marcus Baw restored the NHS editions of the CUI guidance as 50 PDFs with illustrated transcriptions.
 
 [pacharanero/nhs-cui](https://github.com/pacharanero/nhs-cui)
 
@@ -20,7 +20,7 @@ Marcus Baw restored the NHS archive. Read the original PDFs alongside 50 illustr
 
 **[Clinical CUI for React](wiki/source-notes/clinical-cui.md)**
 
-Gabe Rijpma’s project includes 45 pages from the restoration and implements the guidance in React.
+Gabe Rijpma’s independent project reuses 45 pages from the restoration and implements CUI controls in React.
 
 [giussepe198/common-user-interface](https://github.com/giussepe198/common-user-interface)
 
@@ -30,7 +30,7 @@ Gabe Rijpma’s project includes 45 pages from the restoration and implements th
 
 ## Compare the components
 
-The 2015 NHS illustrations show the design intent. Try the React controls with fictional data. These are interface examples only. [SRC-003](wiki/sources.md#src-003), [SRC-004](wiki/sources.md#src-004)
+Compare the 2015 NHS figures with live React controls using fictional data. [SRC-003](wiki/sources.md#src-003), [SRC-004](wiki/sources.md#src-004)
 
 <div class="cui-gallery" markdown="1">
 

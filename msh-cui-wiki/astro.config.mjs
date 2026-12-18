@@ -54,6 +54,9 @@ export default defineConfig({
 				}),
 			],
 			sidebar: [
+				{ label: 'NHS CUI restoration', slug: 'wiki/source-notes/nhs-cui-restoration' },
+				{ label: 'Clinical CUI for React', slug: 'wiki/source-notes/clinical-cui' },
+				{ label: 'Compare components', slug: 'wiki/mappings/clinical-cui-react' },
 				{
 					label: 'Core',
 					items: [
