@@ -1,5 +1,6 @@
 // Bundle reviewed sources as static assets. No upstream installers or build scripts run.
 import { build } from 'esbuild';
+import { buildGallery } from './build-gallery.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { copyFileSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
@@ -80,3 +81,4 @@ for (const file of result.outputFiles) writeFileSync(join(output, basename(file.
 copyFileSync(join(here, 'public/index.html'), join(output, 'index.html'));
 writeFileSync(join(output, 'NOTICES.txt'), licences.join('\n\n'));
 console.log('Verified ' + inputs.size + ' source files and built three Clinical CUI examples.');
+await buildGallery({root, source, here, modules, output, banner});

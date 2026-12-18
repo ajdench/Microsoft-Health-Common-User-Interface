@@ -1,18 +1,24 @@
 Health CUI interactive examples
 
-This independent example site uses selected Clinical CUI React source files.
+This independent wiki uses the Clinical CUI React source and preview definitions.
 Copyright 2026 Gabe Rijpma. Licensed under the Apache License, Version 2.0.
 https://github.com/giussepe198/common-user-interface/tree/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react
 
 The wiki compiles and minifies the selected code and styles with React and React
-DOM. The component sources are unchanged. The wiki supplies the synthetic data,
-the example selectors and the surrounding layout. The example styles keep the
-expanded service list and definition tips within the available frame.
+DOM. It adapts the examples for isolated, local demonstration with fictional
+data. The wiki supplies selectors, layout, some example data and additional
+demonstrations of controls that share an example in the source project.
 
-These are GB examples. The build excludes the Australian and New Zealand
-mixed-case lettering, medication terminology and demographic data tables.
-A local adapter supplies empty data for those imports. The GB medication lists
-are empty in the original source. The GB display uses separate gender labels.
+The three quick examples use GB settings. They omit regional lettering,
+medication terminology and demographic data tables. A local adapter supplies
+empty data for those imports. GB gender labels come from a separate module.
+
+The full gallery includes Australian and New Zealand examples. It omits the
+separately licensed mixed-case medication lettering tables and marks affected
+captions. It removes the browser speech adapter. Voice examples use scripted
+text. File selection uses empty examples. It adapts the initial focus behaviour,
+validation events, selected command responses and layout for the sandbox.
+It replaces the emergency access step with a local simulation.
 
 The upstream project credits nhs-number-js for the Scottish CHI check algorithm.
 https://github.com/ohtf/nhs-number-js/blob/24aa83488787c908dac25ff10b4f91af28ba5767/LICENSE

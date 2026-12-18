@@ -1,0 +1,39 @@
+html { color-scheme: light; background: var(--surface-sunken); }
+html[data-theme="dark"] { color-scheme: dark; }
+body { margin: 0; font-family: var(--font-sans); color: var(--ink); }
+a { color: var(--accent); }
+#standalone { background: var(--surface); border-bottom: 1px solid var(--border); padding: 12px; font-size: 14px; }
+#root { display: flow-root; padding: clamp(8px, 2.5vw, 16px); margin-inline: auto; background: var(--surface-sunken); }
+#root[data-component="BreakGlassDialog"]:has([aria-expanded="true"]) { min-height: 700px; }
+#root[data-component="ToastProvider"] { min-height: 240px; }
+#root > :first-child { margin-top: 0; }
+#root > :last-child { margin-bottom: 0; }
+#root .cui-app-shell { min-height: 340px; }
+.cui-gallery-tip { margin: 0 0 12px; color: var(--ink-muted); font-size: 13px; line-height: 1.5; }
+.cui-gallery-group { display: grid; min-width: 0; gap: 12px; justify-items: start; }
+.cui-gallery-group label { display: grid; gap: 4px; max-width: 100%; }
+.cui-gallery-group input, .cui-gallery-group select {
+  min-width: 0; max-width: 100%; padding: 6px; border: 1px solid var(--border-strong);
+  font: inherit; color: var(--ink); background: var(--surface); border-radius: var(--radius-md);
+}
+.cui-gallery-group output { color: var(--ink-muted); }
+.cui-gallery-group .cui-button { height: auto; }
+#feedback:not(:empty) {
+  position: fixed; inset: auto 12px 12px; z-index: 9999; pointer-events: none;
+  width: fit-content; max-width: calc(100% - 24px); margin-inline: auto; padding: 8px 12px;
+  color: var(--surface); background: var(--ink); font-size: 14px; border-radius: var(--radius-md);
+}
+#root[data-component="FormGridSpan"] > button { margin-bottom: 12px; }
+#root[data-component="FormGridSpan"] [aria-pressed="true"] { box-shadow: inset 0 -3px var(--accent); }
+
+/* Preserve horizontal scrolling inside wide tables. Let short labels wrap on
+   small frames and use a single column for the address finder. */
+#root[data-component="ObservationTable"] > div { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 460px) {
+  #root div:has(> [data-slot]) { grid-template-columns: 1fr !important; gap: 6px !important; }
+  #root [data-slot] { min-height: 64px !important; }
+  #root[data-component="AddressInput"] .cui-address-input { grid-template-columns: 0 minmax(0, 1fr); gap: 4px 0; }
+  #root[data-component="AddressInput"] .cui-address-input__label { grid-column: 2; text-align: left; }
+  #root[data-component="AddressInput"] .cui-address-input__box { box-sizing: border-box; max-width: 100%; }
+  #root[data-component="GenderDisplay"] .cui-labelled-value { white-space: normal; flex-wrap: wrap; }
+}
