@@ -1,0 +1,19 @@
+{
+  "title": "Clinical CUI component selection",
+  "metadata": "raw/metadata/clinical-cui-components.json",
+  "metadata_sha256": "2835a44dc9d6717e7b9eb5c30ac84ec63d45c85d1e02eb2ee814fb9b487427bc",
+  "source_revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "source_tree": "ab081fd98e91304531f09853aed1119762194792",
+  "captured_files": 69,
+  "components": [
+    "PatientBanner",
+    "MedicationLine",
+    "DecisionSupportStatusIndicator"
+  ],
+  "region": "GB",
+  "exclusions": [
+    "No application, installation scripts or upstream sample data.",
+    "Excluded optional regional mixed-case lettering lists. The British example uses the empty GB list."
+  ],
+  "verification": "For each file compare its bytes with the Git blob at the source revision and its SHA-256 with the metadata record."
+}

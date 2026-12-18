@@ -1,0 +1,107 @@
+{
+  "title": "Historical NHS CUI component illustrations",
+  "retrieved_on": "2026-12-18",
+  "source_category": "Historical NHS CUI design guidance illustrations recovered from two community repositories",
+  "trust_note": "The five PNGs match in both repositories and in the restoration revision named by Clinical CUI. Each image represents one underlying example. The guide PDFs establish the date, page and meaning. These are historical mock-ups and extracted figure details. They do not establish application behaviour, current clinical practice or prescribing advice.",
+  "copyright": "Copyright ©2013 Health and Social Care Information Centre",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "rights_review": "Each named PDF explicitly permits reuse under the Open Government Licence excluding logos. The Patient Banner statement applies to the named PDF inside patident.zip. Logos, third-party material and unrelated archive members are outside this selection.",
+  "edition_date": "2015-06-23",
+  "page_numbering": "Physical PDF pages counted from 1, including the cover.",
+  "manifest": "raw/manifests/cui-component-images.json",
+  "files": [
+    {
+      "title": "Figure 1. The default collapsed patient banner, with zones 1 and 2.",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png",
+      "mirror_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png",
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "sha256": "0a005e8e359347b051ed03587ed6641be380db76cb615f48b364c41dde81fba1",
+      "guide": {
+        "title": "Patient Banner",
+        "version": "4.0.0.0",
+        "original_url": "http://systems.digital.nhs.uk/data/cui/uig/patident.zip",
+        "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/patident.zip",
+        "local_path": "raw/sources/design-guidance/nhs-archived-guidance-2016/patident.zip",
+        "zip_member": "Patient Banner.pdf",
+        "pdf_sha256": "11e0e40bf21c9d587ed527c06798f2e900d955f428eb6e47cf7326a102d371f4",
+        "pdf_page": 10,
+        "licence_pdf_page": 30
+      },
+      "trust_note": "Page 9 of the Patient Banner guide identifies its mock screenshots as illustrative. Treat all displayed patient and contact fields as part of the published mock-up."
+    },
+    {
+      "title": "Figure 2. The five sections in zone 2 of the expanded banner.",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-1.png",
+      "mirror_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-1.png",
+      "local_path": "raw/sources/references/cui-component-images/patient-banner-expanded.png",
+      "sha256": "86dc99012601335335fb8aa51f1ede8a0615a7e7a607202728f53af0eab87d27",
+      "guide": {
+        "title": "Patient Banner",
+        "version": "4.0.0.0",
+        "original_url": "http://systems.digital.nhs.uk/data/cui/uig/patident.zip",
+        "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/patident.zip",
+        "local_path": "raw/sources/design-guidance/nhs-archived-guidance-2016/patident.zip",
+        "zip_member": "Patient Banner.pdf",
+        "pdf_sha256": "11e0e40bf21c9d587ed527c06798f2e900d955f428eb6e47cf7326a102d371f4",
+        "pdf_page": 10,
+        "licence_pdf_page": 30
+      },
+      "trust_note": "Page 9 of the Patient Banner guide identifies its mock screenshots as illustrative. Treat all displayed patient and contact fields as part of the published mock-up."
+    },
+    {
+      "title": "Visual summary for section 3.3.8. Text labels for strength, dose and route.",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/medications-management/medline_assets/medline.pdf-10-1.png",
+      "mirror_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/guidance/medications-management/medline_assets/medline.pdf-10-1.png",
+      "local_path": "raw/sources/references/cui-component-images/medication-line.png",
+      "sha256": "b32404a9397443a40aba9e9882a690e2b906fcc6a1ce4a8a92262fe872701d0b",
+      "guide": {
+        "title": "Medications Management – Medication Line",
+        "version": "2.0.0.0",
+        "original_url": "http://systems.digital.nhs.uk/data/cui/uig/medline.pdf",
+        "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/medline.pdf",
+        "local_path": "raw/sources/design-guidance/nhs-cui-restored/medline.pdf",
+        "pdf_sha256": "5109fd10c2a19a5be062cbea87993cb969c801f368ac67fd43bcb186217e8c0a",
+        "pdf_page": 11,
+        "licence_pdf_page": 47
+      },
+      "trust_note": "The worked example illustrates text labels in a historical layout. No medication instruction is intended."
+    },
+    {
+      "title": "Figure 3. Three examples of the decision support capability indicator.",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-7-0.png",
+      "mirror_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-7-0.png",
+      "local_path": "raw/sources/references/cui-component-images/decision-support.png",
+      "sha256": "85b6a9eb707740215c0e9d2e6334fa2e260aa5dcd37a930ad61de2e68bc1f97a",
+      "guide": {
+        "title": "Decision Support",
+        "version": "1.0.0.0",
+        "original_url": "http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+        "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+        "local_path": "raw/sources/design-guidance/nhs-cui-restored/decsupport.pdf",
+        "pdf_sha256": "4797c4a3e7d046d33d86bb832277e7ffab27df6f7b016b7e09aa4836123f6351",
+        "pdf_page": 8,
+        "licence_pdf_page": 34
+      },
+      "trust_note": "The PNG retains callout lines from a larger illustration. Read the PDF for the full explanatory text. On page 9 the guide classifies the overview as initial guidance with low confidence."
+    },
+    {
+      "title": "Figure 5. Service availability, running state and a tooltip in the detailed view.",
+      "original_url": "https://github.com/pacharanero/nhs-cui/blob/fd6833b95e8461832f2b46bca33783759ee20cc1/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-9-2.png",
+      "mirror_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/docs/guidance/decision-support/decsupport_assets/decsupport.pdf-9-2.png",
+      "local_path": "raw/sources/references/cui-component-images/decision-support-list.png",
+      "sha256": "3580bb7e9f2b1f5e327762f85af730dc07b1ee45d26a955f1f2fbe50d173526d",
+      "guide": {
+        "title": "Decision Support",
+        "version": "1.0.0.0",
+        "original_url": "http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+        "archive_url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20160921150545mp_/http://systems.digital.nhs.uk/data/cui/uig/decsupport.pdf",
+        "local_path": "raw/sources/design-guidance/nhs-cui-restored/decsupport.pdf",
+        "pdf_sha256": "4797c4a3e7d046d33d86bb832277e7ffab27df6f7b016b7e09aa4836123f6351",
+        "pdf_page": 10,
+        "licence_pdf_page": 34
+      },
+      "trust_note": "The PNG retains callout lines from a larger illustration. Read the PDF for the full explanatory text. On page 9 the guide classifies the overview as initial guidance with low confidence."
+    }
+  ]
+}

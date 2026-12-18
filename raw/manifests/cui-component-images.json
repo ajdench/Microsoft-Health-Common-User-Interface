@@ -1,0 +1,81 @@
+{
+  "title": "Historical NHS CUI component image checksums",
+  "retrieved_on": "2026-12-18",
+  "metadata": "raw/metadata/cui-component-images.json",
+  "source_manifest": "raw/sources/references/clinical-cui/docs/source-manifest.json",
+  "scope": "The PNG path, bytes and Git blob match at all three revisions. Each SHA-256 matches the Clinical CUI source manifest. Line numbers refer to the two current pinned transcriptions.",
+  "revisions": [
+    {
+      "role": "restoration",
+      "repository": "https://github.com/pacharanero/nhs-cui",
+      "revision": "fd6833b95e8461832f2b46bca33783759ee20cc1"
+    },
+    {
+      "role": "clinical_cui",
+      "repository": "https://github.com/giussepe198/common-user-interface",
+      "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2"
+    },
+    {
+      "role": "restoration_at_import",
+      "repository": "https://github.com/pacharanero/nhs-cui",
+      "revision": "c982f69afd7a81c519056f1af460978871e15c9f"
+    }
+  ],
+  "files": [
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner.png",
+      "repository_path": "docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-0.png",
+      "transcription_path": "docs/guidance/patient-identification-and-information-entry-and-display/patben.md",
+      "transcription_line": 361,
+      "git_blob": "83f3c44716560e43d60e4e274d64d717f792aaef",
+      "sha256": "0a005e8e359347b051ed03587ed6641be380db76cb615f48b364c41dde81fba1",
+      "bytes": 33279,
+      "width": 921,
+      "height": 181
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/patient-banner-expanded.png",
+      "repository_path": "docs/guidance/patient-identification-and-information-entry-and-display/patben_assets/patben.pdf-9-1.png",
+      "transcription_path": "docs/guidance/patient-identification-and-information-entry-and-display/patben.md",
+      "transcription_line": 363,
+      "git_blob": "bcbbf64c506716bb46e7af580ea29f324c34fbe3",
+      "sha256": "86dc99012601335335fb8aa51f1ede8a0615a7e7a607202728f53af0eab87d27",
+      "bytes": 63426,
+      "width": 920,
+      "height": 240
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/medication-line.png",
+      "repository_path": "docs/guidance/medications-management/medline_assets/medline.pdf-10-1.png",
+      "transcription_path": "docs/guidance/medications-management/medline.md",
+      "transcription_line": 576,
+      "git_blob": "63e024e8bcdb0499ae919a09bda2525d87765696",
+      "sha256": "b32404a9397443a40aba9e9882a690e2b906fcc6a1ce4a8a92262fe872701d0b",
+      "bytes": 15170,
+      "width": 427,
+      "height": 149
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/decision-support.png",
+      "repository_path": "docs/guidance/decision-support/decsupport_assets/decsupport.pdf-7-0.png",
+      "transcription_path": "docs/guidance/decision-support/decsupport.md",
+      "transcription_line": 342,
+      "git_blob": "4fef0e0afbf1f0b06c27c80e4e80c8be264de8f9",
+      "sha256": "85b6a9eb707740215c0e9d2e6334fa2e260aa5dcd37a930ad61de2e68bc1f97a",
+      "bytes": 17674,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "local_path": "raw/sources/references/cui-component-images/decision-support-list.png",
+      "repository_path": "docs/guidance/decision-support/decsupport_assets/decsupport.pdf-9-2.png",
+      "transcription_path": "docs/guidance/decision-support/decsupport.md",
+      "transcription_line": 449,
+      "git_blob": "2e9e4f7d67a6074068c79e900aa300a6bce7805d",
+      "sha256": "3580bb7e9f2b1f5e327762f85af730dc07b1ee45d26a955f1f2fbe50d173526d",
+      "bytes": 86122,
+      "width": 370,
+      "height": 675
+    }
+  ]
+}

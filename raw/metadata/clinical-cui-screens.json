@@ -1,0 +1,104 @@
+{
+  "title": "Clinical CUI worked screens",
+  "repository": "https://github.com/giussepe198/common-user-interface",
+  "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "retrieved_on": "2026-12-18",
+  "source_category": "Independent React library documentation, seven desktop and three mobile examples",
+  "trust_note": "Unmodified British light-theme screenshots at one revision. The authors identify their patient examples as fictional. These images document their demonstrations only. They do not show the Microsoft toolkit or operational NHS software.",
+  "data_note": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/examples/data/patients.ts#L1-L5",
+  "copyright": "Copyright 2026 Gabe Rijpma",
+  "licence": "Apache-2.0",
+  "notice": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/NOTICE.md",
+  "files": [
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-clinical-note-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-clinical-note-gb.png",
+      "git_blob": "968fb7e9cc8c46e08e8051529dbb0c18c4ec4f37",
+      "sha256": "8bf4efa949f42e411eb593df16a225e6a9f4cca82645d1019376b0ff2def19be",
+      "bytes": 132971,
+      "width": 1440,
+      "height": 2435
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-drug-round-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-drug-round-gb.png",
+      "git_blob": "54896cd2c2609df8525e98a78d9b567f85a70146",
+      "sha256": "7fe0767abdf07473350f73be0beb75dcbd448c77dacb38c023b8d0b3abb5f7c2",
+      "bytes": 134312,
+      "width": 1440,
+      "height": 2857
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-observations-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-observations-gb.png",
+      "git_blob": "7b8e632459c3b0df2a46e6564d516bf97b0d196e",
+      "sha256": "30df74f1ef7015be02d81e258f4be30ccde27be2eaea48fca1e0a132b81445b5",
+      "bytes": 189665,
+      "width": 1440,
+      "height": 3014
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-patient-record-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-patient-record-gb.png",
+      "git_blob": "fe3d80c206ab1d8fdcea908600d8e2395d274b8c",
+      "sha256": "ce7ba0bdda8362314016df940d3eb6747acb33c3b5ed19cf39107e6df1483a4d",
+      "bytes": 138553,
+      "width": 1440,
+      "height": 1922
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-prescribing-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-prescribing-gb.png",
+      "git_blob": "55073d5abfdc40a159b6663d05778c8556da7352",
+      "sha256": "b844b58a1bbe99ec528e68a886e8ecc3084d2288b3219bfe9f0af0f88c8de048",
+      "bytes": 88891,
+      "width": 1440,
+      "height": 1507
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-registration-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-registration-gb.png",
+      "git_blob": "e747efc16351165ee1038f91a8c6d7dc48caee81",
+      "sha256": "80fd036e78c8c9af1535e6f64f023aafc44c3985b18d3de5f88dab12aaf506cf",
+      "bytes": 55722,
+      "width": 1440,
+      "height": 992
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/desktop-ward-list-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/desktop-ward-list-gb.png",
+      "git_blob": "8df214111cb3d41762c06b63a4d0917cc012ad60",
+      "sha256": "727cfb27859eafdc42b30a0f47d982ec5ae658a3be50c066832b1483220e3f6c",
+      "bytes": 181991,
+      "width": 1440,
+      "height": 2940
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/mobile-nurse-round-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/mobile-nurse-round-gb.png",
+      "git_blob": "9bc0ecd73ceb73bfc3381bf92e8db76d6ec36340",
+      "sha256": "03043248b6af3549689328f74dc48960a71b8266380cafc3dde3f127f79e3821",
+      "bytes": 106898,
+      "width": 1760,
+      "height": 920
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/mobile-patient-review-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/mobile-patient-review-gb.png",
+      "git_blob": "90518f061d214d00b79f21c85e1e35abc5c973bb",
+      "sha256": "eb64006bc398a2e0f3626f9b62abe0f09ebb090e2c8f894ee7303b9ae2c1ccd8",
+      "bytes": 105311,
+      "width": 1760,
+      "height": 920
+    },
+    {
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/docs/screens/mobile-voice-capture-gb.png",
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/docs/screens/mobile-voice-capture-gb.png",
+      "git_blob": "f695b45ded425b64d84e2fbf63d4f3294d41bcb1",
+      "sha256": "842176634ecb6bef9c5065a7be98001dec6eb8cde90770b0f8436e5555bf6c77",
+      "bytes": 87600,
+      "width": 1760,
+      "height": 920
+    }
+  ]
+}

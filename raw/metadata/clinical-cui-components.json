@@ -1,0 +1,496 @@
+{
+  "title": "Clinical CUI component source files",
+  "repository": "https://github.com/giussepe198/common-user-interface",
+  "revision": "e110b278cb7663bc6ffba12c279e2fa1049b84f2",
+  "retrieved_on": "2026-12-18",
+  "source_category": "Independent React implementation, selected source and style files",
+  "trust_note": "Unmodified upstream inputs for three isolated British examples. The repository declares version 0.2.0. This subset cannot establish the behaviour of a packaged release or a clinical system.",
+  "licence": "Apache-2.0 for the React implementation. See the project notice for other sources.",
+  "notice": "raw/sources/references/clinical-cui/NOTICE.md",
+  "licence_file": "raw/sources/references/clinical-cui/LICENSE",
+  "files": [
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/DecisionSupportChangeToast/DecisionSupportChangeToast.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/DecisionSupportChangeToast/DecisionSupportChangeToast.css",
+      "bytes": 1786,
+      "sha256": "39ee42b3f2cbf4a670589e4c9627d55ab24bdb5c5ce665acac4c479382c97bde",
+      "git_blob": "f6bab1a50d6c567d5a11aee04df46b38c649b6d6"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/DecisionSupportChangeToast/DecisionSupportChangeToast.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/DecisionSupportChangeToast/DecisionSupportChangeToast.tsx",
+      "bytes": 4019,
+      "sha256": "e5e96b411e74faf0f7d174560498e2002ca5e12f25cdda0ff5415c581c39af4b",
+      "git_blob": "f6c6e44b0838b58774581500a06b544ea1bde4d7"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/DecisionSupportStatusIndicator.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/DecisionSupportStatusIndicator.css",
+      "bytes": 3388,
+      "sha256": "4fd6ccbce40990fe5a8a525eb06980c5d33ecf6402bc6e0c7ab834a561a5f57f",
+      "git_blob": "b8bcdd2eed5be43fb30cbe1b1ab3f8e76eaf5afd"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/DecisionSupportStatusIndicator.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/DecisionSupportStatusIndicator/DecisionSupportStatusIndicator.tsx",
+      "bytes": 6964,
+      "sha256": "7739e19e0c7135f6aca154d49054b8fa7c2fe48e3813cab164738abfe7d11e60",
+      "git_blob": "12fbd335b0f1ad5e49842a90ccbf2d3ff3f0df31"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/NilByMouthBanner/NilByMouthBanner.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/NilByMouthBanner/NilByMouthBanner.css",
+      "bytes": 676,
+      "sha256": "c068ac52995f178beb81a730db6ea8b17e5d1713bda13bb2e5fc25f0f9b68578",
+      "git_blob": "2f4914e730cc36e7aa109e2856f7caa66c449d4d"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/NilByMouthBanner/NilByMouthBanner.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/NilByMouthBanner/NilByMouthBanner.tsx",
+      "bytes": 2229,
+      "sha256": "e71c6d317bdd0d9878061842e92d51104d8b1467aa0b10c1054e9a304d9c9f7f",
+      "git_blob": "66c08e731c64daa5c45609415c2e785c6fa867f9"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/administration/utils/decisionSupport.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/administration/utils/decisionSupport.ts",
+      "bytes": 3842,
+      "sha256": "b5b25e3681fa89b13d8af2c7f3b312e8b8d0592cc90668addd8150fcf835e365",
+      "git_blob": "c4f66c42c57c5743af18c56c31cc719c11edf7bd"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/Button/Button.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/Button/Button.css",
+      "bytes": 1292,
+      "sha256": "1bb0b54aeae3cd6c1afbe1f0b3dc7b576b5120d0e766d8fdfa7c097f92e533cb",
+      "git_blob": "2562380ceb012a62484faea82e9d6e177b13e5e4"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/Button/Button.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/Button/Button.tsx",
+      "bytes": 1373,
+      "sha256": "d2199f062d2ec9f98f79a89f6a03eb0d2b8932ba9586b76fa936ea8832045127",
+      "git_blob": "93e2ed8b462e8b64786d4b793bb72fba7e21c54c"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/Icon/Icon.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/Icon/Icon.css",
+      "bytes": 73,
+      "sha256": "2d91480e0bb0ea5b3a4eb74bc1f92172c4b8b1f0f47e790a3a93d021529f4afb",
+      "git_blob": "47a468fb28e29ed8a3078c357027644d3e38e44d"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/Icon/Icon.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/Icon/Icon.tsx",
+      "bytes": 1321,
+      "sha256": "385b1d6af00a45e72fe70d54ae6d963b2ecfed73bc0f245eee050187e8b34648",
+      "git_blob": "d965e941f0ca319bb0b64026827dc636e19662c4"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/Icon/icons.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/Icon/icons.ts",
+      "bytes": 1861,
+      "sha256": "c11173979c024410c87c2f2f814b561da482daa15a927314cbaa53dc761cd796",
+      "git_blob": "2101b41e9aadf161a36cae7b970243860b423124"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/VisuallyHidden/VisuallyHidden.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/VisuallyHidden/VisuallyHidden.tsx",
+      "bytes": 387,
+      "sha256": "1bd7f6166d4171ae960ea724da774cf8c832493b077b2e61035b64eb7bee3432",
+      "git_blob": "64138e59f6cafb264f4017d9a27adf3ca9de0c52"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/base.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/base.css",
+      "bytes": 3415,
+      "sha256": "cc3b76d76924943539150daf0d16cbd39d5f1cb48ef879c611b3483306325934",
+      "git_blob": "16076255f6fb554431bff3ffa6893b3e0a70de89"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/cx.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/cx.ts",
+      "bytes": 173,
+      "sha256": "c039cd6a8d8d84765b646530cdbbd901ec6b3b97ac58a92917fc9f615424d9db",
+      "git_blob": "aff0f8947633f4df4c48cbd52f3c1317646be047"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/format.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/format.ts",
+      "bytes": 5853,
+      "sha256": "17633e2297773fd511b5a5f9c8549334382fa920f50ef87c1cfb2f2763130fba",
+      "git_blob": "d302e389f3e1b2ceec32569770f485079ab68174"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/hooks.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/hooks.ts",
+      "bytes": 1750,
+      "sha256": "92c22ab01dadb78a130a32eff17e47265b8d2c41b52c73648d5d3f1abd3fb1e6",
+      "git_blob": "087b6ff0aeeb1fee1a0d4c04a516ea596fd397ed"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/index.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/index.ts",
+      "bytes": 811,
+      "sha256": "450562cff3319ad9f73c77ae20b2356c784301e086d0da14e1e205ab1db533c8",
+      "git_blob": "363ac512bb654cf3b17f2f7dcc05f530659a960d"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/core/locale.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/core/locale.tsx",
+      "bytes": 3623,
+      "sha256": "f1168af0b949e185aa33e20244f8929892453cd1ac332fddfd387af54ed1d710",
+      "git_blob": "ea93fe80d211f9de19419cc9f68863e59da7b96f"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/MedicationLine/MedicationLine.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/MedicationLine/MedicationLine.css",
+      "bytes": 2397,
+      "sha256": "c9b5940e9227b9d17356c9575860645abcb8d43d675dabd929aba52b56d11180",
+      "git_blob": "cb864b8a29431f042adcdd32de5c232305944073"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/MedicationLine/MedicationLine.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/MedicationLine/MedicationLine.tsx",
+      "bytes": 6747,
+      "sha256": "3365a12c72752dcf579fb5408627843a5610a6f0ceb154edaa8d08ae69159f55",
+      "git_blob": "43527e2b3a62dcfcf6e2a67815bec2bc33026738"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/MedicationLine/MedicationStatus.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/MedicationLine/MedicationStatus.tsx",
+      "bytes": 1291,
+      "sha256": "08bd017804604fc4fb69dbdab4d3babe9369ba4041c59d2f83e9940adcc41dad",
+      "git_blob": "79922776f21a0609fec5485c08fc46b4ce14c176"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/medicationLine.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/medicationLine.ts",
+      "bytes": 18384,
+      "sha256": "de97f18577395d8e042998baba1f216914c5b1106d6611330db0102444c8d4e3",
+      "git_blob": "c4bee2f642f90e9d507b4e97c91739babc5fd656"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/medicationsList.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/medicationsList.ts",
+      "bytes": 11671,
+      "sha256": "8354ddd9e5e7f3eb3a57da88350009a0e3ad99d2616c190a0e8e95abd9d99cac",
+      "git_blob": "21f3853891c6ce22e5fc95cf1bebe09240621977"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/names.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/names.ts",
+      "bytes": 2337,
+      "sha256": "3d907b074fb40c9e8d313f381052006b963ad88ed7d755485bb403e3c6f7c3a3",
+      "git_blob": "d8578b645fb73a95227e56082f1f2cb982029bbc"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/numbers.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/numbers.ts",
+      "bytes": 8897,
+      "sha256": "5b86051410f433e360961b37dc241812f4b2717cc5c0d5d7384cd1164a8c9720",
+      "git_blob": "a512408d7bcc370f908a0ea4b21ae36b44a71751"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/regionalText.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/regionalText.ts",
+      "bytes": 8806,
+      "sha256": "417df8387ec8257f321509e67174d748ee707cbbeb952523feb813aa35eda943",
+      "git_blob": "c0cb41a36d4bd17146a0563c388403755a1b109b"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/regions/medicineTerms.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/regions/medicineTerms.ts",
+      "bytes": 12554,
+      "sha256": "37174eabb874a097a111db2c9f08c863d79d16f9516ec74938c63e9fd1409579",
+      "git_blob": "13d021cb96c049ff7a05070edafe4e3b19fbe443"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/medications/utils/tallMan.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/medications/utils/tallMan.ts",
+      "bytes": 3343,
+      "sha256": "1bb5110844fe2837257431997874c36cf37cea518044493b8be4a600d76bdece",
+      "git_blob": "98dd1af4a97f33d165490603b6d2ce61d4f9b023"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/AddressDisplay/AddressDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/AddressDisplay/AddressDisplay.css",
+      "bytes": 975,
+      "sha256": "9dab45844f5865402fb4cb6b40bc534c9d996957ff591470c39949533b330254",
+      "git_blob": "b2903a0dc876352da489ee887bc82f9eeef898be"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/AddressDisplay/AddressDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/AddressDisplay/AddressDisplay.tsx",
+      "bytes": 5427,
+      "sha256": "b07e95e3a7e215a4754f69ae5fb331e19b01eda9d04176b1389c8a60c6166a3f",
+      "git_blob": "d1b7968417e45deb55702d6ee9ef6c4df95574fd"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/ChiDisplay/ChiDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/ChiDisplay/ChiDisplay.tsx",
+      "bytes": 1933,
+      "sha256": "283590ba47b842ee4451df47bb4479e4c78b3103f4951d686cedcf1b29046369",
+      "git_blob": "5df9b0fbd711a579a310248301c52d7613b23588"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/GenderDisplay/GenderDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/GenderDisplay/GenderDisplay.css",
+      "bytes": 114,
+      "sha256": "26840d6527d7130f86e1be3a928a925dac77a5f55ebde0920da5e79b09018753",
+      "git_blob": "0258d910da12a889c470c93e565dce58c4211e0b"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/GenderDisplay/GenderDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/GenderDisplay/GenderDisplay.tsx",
+      "bytes": 6060,
+      "sha256": "c4212ef83f7478794a7efb58ee811a40db6a88916baed159392325f7783d448a",
+      "git_blob": "f236f1a5116406c4d0e4213bc5a7fd36e95af57b"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/IhiDisplay/IhiDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/IhiDisplay/IhiDisplay.tsx",
+      "bytes": 2933,
+      "sha256": "9e9ffdb092ba5d6f8f7d1c9bf66325da7fd0c56a5efd20bcf138e9b6bf4b1fc2",
+      "git_blob": "af063527f028a7c56eed0796cd9898a68eb6473f"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/LabelledValue/DefinitionTip.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/LabelledValue/DefinitionTip.tsx",
+      "bytes": 1197,
+      "sha256": "1db16d610a63b5c931fefba02dca77e585bae45d1fc4bfc6376fcd6d07d01841",
+      "git_blob": "56081b74f3f7d3e689855b260d71f16ab75f4dde"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/LabelledValue/LabelledValue.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/LabelledValue/LabelledValue.css",
+      "bytes": 1814,
+      "sha256": "49e79624c9231c6a2d1564edd09b34aaf8e7986b8b663af082f63dd0c439f408",
+      "git_blob": "dc0517e2340cfd9d9b1ef84b772483e35a1c1617"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/LabelledValue/LabelledValue.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/LabelledValue/LabelledValue.tsx",
+      "bytes": 2688,
+      "sha256": "922033cd70a3af22c01989c6588639f3dbd5b64cd1e35e9d21b37ea63f351cbf",
+      "git_blob": "f37145f41925181414ccd8c7f47db6aba9d6369d"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/MedicareNumberDisplay/MedicareNumberDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/MedicareNumberDisplay/MedicareNumberDisplay.tsx",
+      "bytes": 3858,
+      "sha256": "8f88f48612807bf537a496ffda89511ec1b4927c9e043585b8fa98305691f92c",
+      "git_blob": "9b33e74fc25e25cbfc1cacb62f4f787e53ac04f0"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/MyHealthRecordStatus/MyHealthRecordStatus.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/MyHealthRecordStatus/MyHealthRecordStatus.css",
+      "bytes": 6489,
+      "sha256": "85ee4a2afbd1bb4be00eb260589a2a37d969d9953482e695822f6d38dda21830",
+      "git_blob": "970b154408a0ed8b05a4b1f841efd164dc536930"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/MyHealthRecordStatus/MyHealthRecordStatus.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/MyHealthRecordStatus/MyHealthRecordStatus.tsx",
+      "bytes": 15691,
+      "sha256": "d9004cf3ee53805f558d6eb6c7f6c2cf378c453b0b9d762be01bbe0d9095e724",
+      "git_blob": "6f1d2a4cb577ea85237eea0afa552e919df47d68"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/NhiDisplay/NhiDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/NhiDisplay/NhiDisplay.tsx",
+      "bytes": 4026,
+      "sha256": "2395273d0096a9cfa13a4a5e5826f299c4882fbb4cccc08e5fef08d9b6cc1891",
+      "git_blob": "0d0a2c5a3cb77eb2226c392ba8903eb5937b37f9"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/NhsNumberDisplay/NhsNumberDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/NhsNumberDisplay/NhsNumberDisplay.css",
+      "bytes": 511,
+      "sha256": "17bf0d487be3289d1320ed9b5f9b15cd8c6e85ee3cc4ea392065d6f1c988532d",
+      "git_blob": "e0e21d8b13be6986bb806aaf4b3545a881a5de43"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/NhsNumberDisplay/NhsNumberDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/NhsNumberDisplay/NhsNumberDisplay.tsx",
+      "bytes": 2670,
+      "sha256": "a28e64670d712c1eab2eccce277c25ca3a3bdb538a615dba296b46f0f59b0515",
+      "git_blob": "d112b0c9102d297383bac97783baf80c0085665f"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientBanner/PatientBanner.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientBanner/PatientBanner.css",
+      "bytes": 20422,
+      "sha256": "0e66e0d944fd08bac250781edf3aefda1e96ff97adec368ee641d14f105585b5",
+      "git_blob": "c97c3f257f639dbd84f3b8a1345f8ed9bc490c3e"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientBanner/PatientBanner.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientBanner/PatientBanner.tsx",
+      "bytes": 36058,
+      "sha256": "e48b589a03b6eabdd381b34a1923fc22918b069e1d85a5a7826ae1a70be8a246",
+      "git_blob": "84e7f10037ab3394a1fe41286d8d644e46a067b7"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientIdentifierDisplay/IdentifierDisplayBase.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientIdentifierDisplay/IdentifierDisplayBase.tsx",
+      "bytes": 3023,
+      "sha256": "3c686ce41a6d6feafc983e6520777870752d0ee543f2847dd5edf9654da0d70b",
+      "git_blob": "d6aea38474b3436471fac9bcacf311629a63a80e"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientIdentifierDisplay/PatientIdentifierDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientIdentifierDisplay/PatientIdentifierDisplay.css",
+      "bytes": 1972,
+      "sha256": "b2b63497f1fd854f888ac4f828b22dd06ae6d8b600ecbbba62e03259820aee6a",
+      "git_blob": "d18afb102c6d29f9a51d548c5efb0e60e2b3402d"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientIdentifierDisplay/PatientIdentifierDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientIdentifierDisplay/PatientIdentifierDisplay.tsx",
+      "bytes": 5844,
+      "sha256": "cfbc2b79c00504d6a60b6982711857d3bf3c2cdcdfa00a849f9bed817138e24c",
+      "git_blob": "cf38c2080ff5e5fa0508382181da0cefac47a409"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientNameDisplay/PatientNameDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientNameDisplay/PatientNameDisplay.css",
+      "bytes": 927,
+      "sha256": "0a1d81428a96057e3b5bc8da216ec85051a59b3f94dab9356b8669233f0faa2f",
+      "git_blob": "81fe5290a02f8cc3e3e1c5a8af4d4ba7e7ca0f93"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/PatientNameDisplay/PatientNameDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/PatientNameDisplay/PatientNameDisplay.tsx",
+      "bytes": 5703,
+      "sha256": "4efe566abeb1887f8ee5291dbd473697802a8828eea714991183718090eb4d89",
+      "git_blob": "cca337aeda40b55c74dcc3f7d6f5ae5edc31a248"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/ProtectionFlagInput/ProtectedReveal.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/ProtectionFlagInput/ProtectedReveal.tsx",
+      "bytes": 5084,
+      "sha256": "30faa6cdcd155a449a328c2ede8bc5b6d6711cf244746ac25088cf9ba83a653c",
+      "git_blob": "b5326fcb7eb2d4c36ad47d227193d8b620a95679"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/ProtectionFlagInput/ProtectionFlagInput.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/ProtectionFlagInput/ProtectionFlagInput.css",
+      "bytes": 3053,
+      "sha256": "a85d63f82085861d61a816885f659e2b459178b831b62ccba5bf0c2074799979",
+      "git_blob": "fa696d66d3df32c9cfb53d9efe34ec9af7567dc4"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/TelephoneNumberDisplay/TelephoneNumberDisplay.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/TelephoneNumberDisplay/TelephoneNumberDisplay.css",
+      "bytes": 459,
+      "sha256": "6b8a79d3073c28508a34daba5ef980b21c181a24d6abafe0e78a9ced2c622b2d",
+      "git_blob": "b94dcb250384abcfd50080e124ad6c1da40e4f1a"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/TelephoneNumberDisplay/TelephoneNumberDisplay.tsx",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/TelephoneNumberDisplay/TelephoneNumberDisplay.tsx",
+      "bytes": 2635,
+      "sha256": "99d9bc0536081d58b307723b0b7a72a09caa623f9fa8fb73fdd27e028430a1b5",
+      "git_blob": "6095cdcddaf720035ead7c37e8f988538e58d400"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/age.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/age.ts",
+      "bytes": 2628,
+      "sha256": "b007678ed27e929e844b03b520ffc1d85eb6c550f51a542179bc955226781da5",
+      "git_blob": "bdb2552b4baba90d8e1b98c6cd6b73051beaa7f5"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/countries.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/countries.ts",
+      "bytes": 6416,
+      "sha256": "4ba3d1f47bbd33a0b910a4289e86af88400c28cffa90db7c37f07753778b138c",
+      "git_blob": "71461800cda5b9741b68f83a78eff356eb943508"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/identifiers.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/identifiers.ts",
+      "bytes": 16083,
+      "sha256": "3bea29696e7cdb091660c3a113ad409043099a869dc43fcad7aea84c0823730b",
+      "git_blob": "5661d2d4be41f503e4999576258d719b25cf5be9"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/medicareCard.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/medicareCard.ts",
+      "bytes": 4454,
+      "sha256": "3043b875c6808de2cb9824b40910d4f7b0e243e97cdd0bab6626f0b101325eeb",
+      "git_blob": "1056d8e88f2c954fb5c1337477959e0e438234d4"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/partialDate.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/partialDate.ts",
+      "bytes": 7953,
+      "sha256": "20c359015bb42e43b937ca1cfb7f5562fe221290d05b6d822a566a0a2f58d5ae",
+      "git_blob": "0c61a21e2a2735e46e0fb5a34cd0a62f0cd204da"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/patient.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/patient.ts",
+      "bytes": 21090,
+      "sha256": "cfec2f75d6c64c66aac13c731cead04161e0f3dd4dcc57aa4495632530eab1dc",
+      "git_blob": "b9145339ac78b28eefbbe60ce49a4f55ed7cf324"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/address.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/address.ts",
+      "bytes": 2705,
+      "sha256": "d085a5a3c0215baa61260f5debe050cdb8861798a88c39ac7e50c79235286610",
+      "git_blob": "ac284e5762877ef6ab0967a8e934a1ed711c4e38"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/banner.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/banner.ts",
+      "bytes": 5403,
+      "sha256": "8546df0535929a71cc6f022da290a91207055441bce3eea8e39ab92e8cd616b1",
+      "git_blob": "03ee6a3cacb1d6222c59aaa3935f59336bd4591b"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/demographics.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/demographics.ts",
+      "bytes": 13427,
+      "sha256": "3f483821775d221f3369d9c09376aee0ac940299287b29dd833ac68aa23d1da9",
+      "git_blob": "52c7458578391a9175c8b95b950b881c51a49dfa"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/identifiers.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/identifiers.ts",
+      "bytes": 8203,
+      "sha256": "27680c7025bf99183859f6170ada235e2de1c308683b7b72fdd47a5a0e015ff7",
+      "git_blob": "7df7c4198ecdda316f4d93a5db202b1b1d7b6601"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/myHealthRecord.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/myHealthRecord.ts",
+      "bytes": 8024,
+      "sha256": "4e2690aabfe6ab026a35f87cee2873c15c6364082cde9110576eca38b9b9884a",
+      "git_blob": "8017748c851aadb10562a05130075ad0ac8d6d32"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/regions/protection.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/regions/protection.ts",
+      "bytes": 2455,
+      "sha256": "6e27e856d878a5e3ef122cd6b8f386cf91ba235e2bbf0632feb89f6f4e5750e8",
+      "git_blob": "9674944f964f3aae03887cfa7b314fbd1d98b465"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/patient/utils/telephone.ts",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/patient/utils/telephone.ts",
+      "bytes": 15240,
+      "sha256": "80559f25d8922ce17fe8cb096a617d080e3097608ce38dd405d074bbb35d5282",
+      "git_blob": "512fb02417de3f7c02c572bba98e9c3f6b348e9f"
+    },
+    {
+      "original_url": "https://github.com/giussepe198/common-user-interface/blob/e110b278cb7663bc6ffba12c279e2fa1049b84f2/nhs-cui-react/src/styles/tokens.css",
+      "local_path": "raw/sources/references/clinical-cui/nhs-cui-react/src/styles/tokens.css",
+      "bytes": 8258,
+      "sha256": "b7baab606fe94199af77f9c0358e12cb1064924c1bb314e18ce5b7abde03aa91",
+      "git_blob": "989b9e5901c6a70a9b2189a05d02f804aff42da5"
+    }
+  ]
+}
